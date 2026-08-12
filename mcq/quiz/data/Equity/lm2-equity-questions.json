@@ -1,0 +1,1234 @@
+[
+  {
+    "topic": "Conditions for DDM suitability",
+    "stem": "Which of the following best describes the set of conditions under which the dividend discount model is most suitable for valuing a company's common stock?",
+    "options": [
+      "The company is dividend-paying, its dividend policy bears an understandable and consistent relationship to profitability, and the investor takes a non-control perspective",
+      "The company is not dividend-paying, its free cash flows align with profitability, and the investor takes a control perspective",
+      "The company is dividend-paying, its dividends significantly exceed free cash flow to equity, and the investor takes a control perspective"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The dividend discount model is most suitable when the company is dividend-paying so the analyst has a dividend record to analyze, the board has established a dividend policy that bears an understandable and consistent relationship to the company's profitability, and the investor takes a non-control perspective in which dividend policy is taken as a given.</p><p>Why the other options are wrong</p><p><strong>B:</strong> These are conditions suited to a free cash flow model, not a DDM; a non-dividend-paying company and a control perspective point away from the DDM. <strong>C:</strong> When dividends significantly exceed or fall short of FCFE, a free cash flow model is preferred, and a control perspective also favors FCF over DDM.</p>"
+  },
+  {
+    "topic": "Why DDM values reflect long-run intrinsic value",
+    "stem": "Analysts often view dividend discount model values as reflecting long-run intrinsic value. What is the primary reason given in the source for this view?",
+    "options": [
+      "Dividends incorporate all reinvested earnings immediately, so DDM values capture current profitability directly",
+      "Dividends are less volatile than earnings and other return concepts, making DDM values less sensitive to short-run fluctuations in underlying value",
+      "Dividends are paid only by mature companies, so DDM values are inherently conservative"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> Because dividends are less volatile than earnings and other return concepts, the relative stability of dividends may make DDM values less sensitive to short-run fluctuations in underlying value than alternative DCF models, so analysts often view DDM values as reflecting long-run intrinsic value.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Reinvested earnings are accounted for through increased future dividends, not through immediate incorporation, so this does not explain the long-run intrinsic value view. <strong>C:</strong> The source notes that mature profitable companies tend to pay dividends, but it does not claim DDM values are inherently conservative for that reason.</p>"
+  },
+  {
+    "topic": "Valuation approach for non-dividend-paying companies",
+    "stem": "A company pays no dividends, has no prior dividend data, and provides no specifics about dividend policy. According to the source, which type of model do analysts usually prefer for valuing this company?",
+    "options": [
+      "A model that defines returns at the company level, such as free cash flow or residual income",
+      "A dividend discount model, because in theory it can be applied to non-dividend-paying shares",
+      "A dividend discount model, because predicting dividend initiation timing is straightforward for profitable companies"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For a non-dividend-paying company, predicting the timing of dividend initiation and the magnitude of future dividends without any prior dividend data or specifics about dividend policy is generally not practical, so analysts usually prefer a model that defines returns at the company level, such as free cash flow or residual income, rather than at the stockholder level as dividends.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Although the DDM can in theory be applied to non-dividend-paying shares, in practice it generally is not, because predicting dividend initiation without prior data is impractical. <strong>C:</strong> The source states the opposite: predicting the timing of dividend initiation without prior dividend data is generally not practical.</p>"
+  },
+  {
+    "topic": "Conditions for free cash flow model suitability",
+    "stem": "Which of the following best describes a situation in which defining returns as free cash flow and using the FCFE or FCFF model is most suitable?",
+    "options": [
+      "The company is dividend-paying with a dividend policy that bears an understandable and consistent relationship to profitability, and the investor takes a non-control perspective",
+      "The company is not dividend-paying, or it is dividend-paying but dividends significantly differ from FCFE, and the investor takes a control perspective",
+      "The company has negative expected free cash flows far into the future due to intense capital demands"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> Free cash flow models are most suitable when the company is not dividend-paying, when dividends significantly exceed or fall short of FCFE, when free cash flows align with profitability within a comfortable forecast horizon, and when the investor takes a control perspective.</p><p>Why the other options are wrong</p><p><strong>A:</strong> These are the conditions that make the DDM most suitable, not a free cash flow model. <strong>C:</strong> When a company has negative expected free cash flows far into the future, a free cash flow model is problematic and the analyst may prefer residual income valuation.</p>"
+  },
+  {
+    "topic": "Choosing FCFF over FCFE when leverage changes",
+    "stem": "A company's leverage, or debt in its capital structure, is expected to change significantly over time. According to the source, which free cash flow model may be easier to apply in this case, even though it is not the baseline model for equity?",
+    "options": [
+      "The FCFE model, because it is the baseline free cash flow valuation model for equity",
+      "The dividend discount model, because dividends are unaffected by leverage changes",
+      "The FCFF model, because it is a predebt free cash flow concept"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The FCFE model is the baseline free cash flow valuation model for equity, but the FCFF model may be easier to apply in several cases, such as when the company's leverage is expected to change significantly over time. FCFF is a predebt free cash flow concept, while FCFE is a postdebt concept that requires netting payments to debtholders.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Although FCFE is the baseline model for equity, it is a postdebt concept that becomes harder to apply when leverage is changing significantly. <strong>B:</strong> The DDM is not a free cash flow model, and the source does not state that dividends are unaffected by leverage changes.</p>"
+  },
+  {
+    "topic": "Residual income for companies with negative free cash flow",
+    "stem": "A retailer is constantly constructing new outlets and is far from saturating even its domestic market. Even though it is currently very profitable, its free cash flow may be negative indefinitely because of the level of capital expenditures. According to the source, which approach may the analyst have more confidence using in this case?",
+    "options": [
+      "The free cash flow model, because the company is very profitable and free cash flow can be calculated for any company",
+      "The dividend discount model, because the company is profitable and mature companies tend to pay dividends",
+      "Residual income valuation, because the present value of a series of negative free cash flows is a negative number and the uncertainty of distant forecasts may be considerable"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> When a company has intense capital demands and negative expected free cash flows far into the future, the present value of a series of negative free cash flows is a negative number, and the use of a free cash flow model may entail a long forecast horizon with considerable uncertainty, so the analyst may have more confidence using residual income valuation.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Although free cash flow can be calculated for any company, the source explicitly notes that applying the free cash flow approach is a problem when negative expected free cash flows persist far into the future. <strong>B:</strong> The source does not describe this expanding retailer as mature or dividend-paying; a constantly expanding retailer is not the typical DDM candidate.</p>"
+  },
+  {
+    "topic": "Calculating residual income",
+    "stem": "A company has beginning-of-period common stockholders' equity of 200 million USD and a required rate of return on the stock of 8 percent. The company earns 18 million USD in the course of the year. What is the company's residual income for the period?",
+    "options": [
+      "2 million USD",
+      "16 million USD",
+      "18 million USD"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> Residual income for a given period is the earnings for that period in excess of the investors' required return on beginning-of-period investment. The required return is 8 percent of 200 million USD, which equals 16 million USD. The residual or excess amount is 18 million USD minus 16 million USD, which equals 2 million USD, representing value added to shareholders.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 16 million USD is the required return on beginning-of-period equity, not the residual income; it is the amount that just meets what investors could have earned in an equivalent-risk investment. <strong>C:</strong> 18 million USD is the total earnings for the period, not the residual income; residual income is the excess over the required return, not total earnings.</p>"
+  },
+  {
+    "topic": "Single holding period DDM valuation",
+    "stem": "A stock is expected to pay a dividend of 2.00 next year and to trade at 20.00 in one year. The required rate of return is 10%. Using the single holding period dividend discount model, the value of the stock today is closest to:",
+    "options": [
+      "20.00",
+      "20.18",
+      "22.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For a one-year holding period, value is the present value of the expected dividend plus the present value of the expected selling price: V0 = (D1 + P1)/(1 + r). With D1 = 2.00, P1 = 20.00, and r = 10%, V0 = (2.00 + 20.00)/1.10 = 22.00/1.10 = 20.00.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 20.18 discounts only the selling price (20.00/1.10 = 18.18) and adds the dividend undiscounted (18.18 + 2.00 = 20.18), failing to discount D1 back to today. <strong>C:</strong> 22.00 sums D1 and P1 without any discounting, ignoring the time value of money.</p>"
+  },
+  {
+    "topic": "Two holding period DDM valuation",
+    "stem": "A stock is expected to pay a dividend of 1.00 in Year 1 and 1.10 in Year 2, and to trade at 11.00 at the end of Year 2. The required rate of return is 10%. Using the dividend discount model for a two-year holding period, the value of the stock today is closest to:",
+    "options": [
+      "10.91",
+      "10.00",
+      "12.10"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For a two-year holding period, value is the present value of the Year 1 dividend plus the present value of the Year 2 dividend and selling price: V0 = D1/(1 + r) + (D2 + P2)/(1 + r)^2. With D1 = 1.00, D2 = 1.10, P2 = 11.00, and r = 10%, V0 = 1.00/1.10 + 12.10/1.21 = 0.91 + 10.00 = 10.91.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 10.00 captures only the terminal cash flows (D2 + P2)/(1 + r)^2 = 12.10/1.21 = 10.00, omitting the present value of the Year 1 dividend. <strong>C:</strong> 12.10 sums D2 and P2 without discounting, ignoring the time value of money.</p>"
+  },
+  {
+    "topic": "Selling price reflects subsequent dividends",
+    "stem": "In the single holding period dividend discount model, the expected selling price P1 is best justified by which statement?",
+    "options": [
+      "It reflects expectations about dividends subsequent to the sale",
+      "It equals the sum of all dividends paid before the sale",
+      "It is determined independently of any future dividend expectations"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The cash flows to a shareholder are the dividends paid while holding the stock and the market price when sold; the future selling price should in turn reflect expectations about dividends subsequent to the sale.</p><p>Why the other options are wrong</p><p><strong>B:</strong> P1 reflects dividends expected after the sale, not the dividends paid before it; dividends before the sale are received directly by the holder. <strong>C:</strong> P1 is not independent of future dividends; it is derived from expectations of dividends after the sale.</p>"
+  },
+  {
+    "topic": "n-period DDM value composition",
+    "stem": "For an n-period dividend discount model, the value of a stock today is best described as:",
+    "options": [
+      "The present value of expected dividends for the n periods plus the present value of the expected price at t = n",
+      "The present value of the expected price at t = n minus the present value of dividends",
+      "The expected price at t = n plus the undiscounted dividends for the n periods"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For an n-period model, the value of a stock is the present value of the expected dividends for the n periods plus the present value of the expected price in n periods (at t = n): V0 equals the sum of D1 through Dn discounted plus Pn discounted.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The terminal price and dividends are both added, not subtracted; subtracting dividends understates value. <strong>C:</strong> Both the dividends and the terminal price must be discounted to today; using undiscounted cash flows ignores the time value of money.</p>"
+  },
+  {
+    "topic": "Five-year holding period DDM total value",
+    "stem": "For the next five years, the annual dividends of a stock are expected to be 2.00, 2.10, 2.20, 3.50, and 3.75. The stock price is expected to be 40.00 in five years. If the required return on equity is 10%, the value of the stock today is closest to:",
+    "options": [
+      "34.76",
+      "9.93",
+      "40.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The value is the sum of the present values of the five expected dividends plus the present value of the expected terminal price. Discounting each cash flow at 10% gives 1.818 + 1.736 + 1.653 + 2.391 + 2.328 for the dividends and 24.837 for the terminal price, totaling 34.76.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 9.93 is the present value of only the five dividends (9.926), omitting the present value of the terminal stock price. <strong>C:</strong> 40.00 is the undiscounted terminal price, ignoring both the dividend present values and the discounting of the terminal price.</p>"
+  },
+  {
+    "topic": "Indefinite horizon DDM",
+    "stem": "According to the general form of the dividend discount model for an indefinite holding period, the value of a stock today equals:",
+    "options": [
+      "The present value of all expected future dividends",
+      "The present value of dividends received only during the investor's holding period",
+      "The expected selling price at the end of the holding period undiscounted"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> In the limit as the holding period extends into the indefinite future, the stock's value is the present value of all expected future dividends, the general form first presented by John Burr Williams (1938). Even for an investor with a finite horizon, value depends directly on dividends before the sale and indirectly on dividends after the sale through the expected selling price.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A finite-horizon investor's value also depends indirectly on dividends after the sale, because those dividends determine the expected selling price; restricting value to dividends during the holding period omits this indirect dependence. <strong>C:</strong> The selling price is itself the present value of subsequent dividends and must be discounted; using it undiscounted ignores the time value of money.</p>"
+  },
+  {
+    "topic": "Present value of the terminal stock price",
+    "stem": "For the next five years, the annual dividends of a stock are expected to be 2.00, 2.10, 2.20, 3.50, and 3.75. The stock price is expected to be 40.00 in five years. If the required return on equity is 10%, the present value of the expected terminal stock price is closest to:",
+    "options": [
+      "24.84",
+      "9.93",
+      "34.76"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The terminal stock price is discounted back five years at the required return: PV(Pn) = Pn/(1 + r)^n. With P5 = 40.00, r = 10%, and n = 5, PV = 40.00/1.10^5 = 40.00/1.61051 = 24.84, which is the terminal-stock-value component reported in the source.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 9.93 is the present value of the five dividends (9.926), not the terminal price. <strong>C:</strong> 34.76 is the total stock value (dividends plus terminal price), not the terminal-price component alone.</p>"
+  },
+  {
+    "topic": "Gordon growth model value calculation",
+    "stem": "A company has just paid an annual dividend of €5 (D0 = €5). The expected long-term dividend growth rate is 5% and the required return on equity is 8%. Using the Gordon growth model, the value per share is closest to:",
+    "options": [
+      "€166.67",
+      "€175.00",
+      "€105.00"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model values a stock as V0 = D0(1+g)/(r-g) = D1/(r-g). With D0 = €5, g = 5%, and r = 8%, V0 = (€5 × 1.05)/(0.08 - 0.05) = €5.25/0.03 = €175.00.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Uses D0/(r-g) = €5/0.03 = €166.67, placing D0 rather than D1 in the numerator. The source warns to be careful to use D1 and not D0 in the numerator. <strong>C:</strong> Uses D1/g = €5.25/0.05 = €105.00, substituting g for (r-g) in the denominator.</p>"
+  },
+  {
+    "topic": "Gordon growth model constant growth assumption",
+    "stem": "What is the key assumption of the Gordon growth model regarding dividends?",
+    "options": [
+      "Dividends grow indefinitely at a constant rate",
+      "Dividends grow at a varying rate that reverts to the economy's nominal growth rate",
+      "Dividends are fixed at a constant level with no growth"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The Gordon growth model assumes that dividends grow indefinitely at a constant rate. This assumption leads to the compact valuation formula V0 = D1/(r-g).</p><p>Why the other options are wrong</p><p><strong>B:</strong> A varying growth rate that reverts to the economy's nominal growth rate describes a multistage DDM, not the Gordon growth model. The source states that analysts should use a multistage DDM when growth is far above the economy's nominal rate. <strong>C:</strong> A fixed dividend with no growth describes perpetual preferred stock (g = 0), not the Gordon growth model for common stock.</p>"
+  },
+  {
+    "topic": "Gordon growth model r greater than g requirement",
+    "stem": "The Gordon growth model formula V0 = D1/(r-g) is valid only under which condition?",
+    "options": [
+      "The dividend growth rate must be zero (g = 0)",
+      "The required return on equity must equal the expected dividend growth rate (r = g)",
+      "The required return on equity must be greater than the expected dividend growth rate (r > g)"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The Gordon growth model formula V0 = D1/(r-g) requires that the required return on equity be greater than the expected growth rate: r > g. If r = g or r < g, the formula is not valid.</p><p>Why the other options are wrong</p><p><strong>A:</strong> g = 0 is the special case for perpetual preferred stock (V0 = D/r), not the general validity condition for the Gordon growth model. <strong>B:</strong> If r = g, dividends grow at the same rate at which they are discounted, so the value is infinite and the formula is not valid.</p>"
+  },
+  {
+    "topic": "Gordon growth model appropriateness criteria",
+    "stem": "The Gordon growth model is most appropriate for valuing which type of company?",
+    "options": [
+      "A company with earnings expected to grow far above the economy's nominal growth rate indefinitely",
+      "A company with earnings expected to grow at a rate comparable to or lower than the economy's nominal growth rate",
+      "A company that pays no dividends and is in a rapid growth phase"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model is most appropriate for companies with earnings expected to grow at a rate comparable to or lower than the economy's nominal growth rate, because the model assumes perpetual constant growth.</p><p>Why the other options are wrong</p><p><strong>A:</strong> An earnings growth rate far above the nominal GDP growth rate is not sustainable in perpetuity; the source states analysts should use a multistage DDM in such cases. <strong>C:</strong> The Gordon growth model applies to dividend-paying stocks where dividends bear an understandable and consistent relation to profitability.</p>"
+  },
+  {
+    "topic": "Gordon growth model sensitivity to r-g spread",
+    "stem": "Holding other inputs constant, how does the Gordon growth model value change as the spread between the required return (r) and the dividend growth rate (g) narrows?",
+    "options": [
+      "The model value increases, becoming infinite as the spread approaches zero",
+      "The model value decreases, becoming zero as the spread approaches zero",
+      "The model value is unaffected by the spread between r and g"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The Gordon growth model value is inversely related to the spread (r - g): when the spread is widest the value is smallest, and when the spread is narrowest the value is largest. As the spread goes to zero, the model value increases without bound.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This reverses the relationship; the value increases, not decreases, as the spread narrows. <strong>C:</strong> The source states that model values are very sensitive to both the required rate of return and the expected dividend growth rate, so the value is affected by the spread.</p>"
+  },
+  {
+    "topic": "Gordon growth model with negative dividend growth",
+    "stem": "A company is expected to pay a dividend of USD 4.25 next year (D1 = USD 4.25). Because it is depleting its assets, dividends are expected to decline forever at a rate of 4% per year. The required rate of return is 9%. Using the Gordon growth model, the value per share is closest to:",
+    "options": [
+      "USD 47.22",
+      "USD 31.38",
+      "USD 32.69"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The Gordon growth model accommodates negative growth. With D1 = USD 4.25, g = -4%, and r = 9%, V0 = D1/(r - g) = 4.25/(0.09 - (-0.04)) = 4.25/0.13 = USD 32.69.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Uses D1/r = 4.25/0.09 = USD 47.22, treating the stock as a perpetuity and ignoring the growth rate in the denominator. <strong>B:</strong> Treats the given D1 as D0 and grows it: 4.25 × 0.96/0.13 = USD 31.38, incorrectly applying the D0 form when D1 is already given.</p>"
+  },
+  {
+    "topic": "Gordon growth model g as capital gains yield",
+    "stem": "In the Gordon growth model, the growth rate g represents which of the following?",
+    "options": [
+      "The rate of growth in the required return on equity",
+      "The rate of value or capital appreciation (the capital gains yield)",
+      "The rate of growth in the company's total assets"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> In the Gordon growth model, g is the rate of value or capital appreciation (sometimes also called the capital gains yield). With dividends growing at rate g, stock value also grows at g.</p><p>Why the other options are wrong</p><p><strong>A:</strong> g is the expected dividend growth rate, not the rate of growth in the required return on equity. <strong>C:</strong> g relates to dividends, earnings, and stock value, not to the growth in total assets.</p>"
+  },
+  {
+    "topic": "Perpetual preferred stock valuation with the Gordon growth model",
+    "stem": "A non-callable fixed-rate perpetual preferred stock pays an annual dividend of USD 2.00 per share. The required return is 8 percent. What is the estimated value per share?",
+    "options": [
+      "USD 25.00",
+      "USD 16.00",
+      "USD 20.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For non-callable fixed-rate perpetual preferred stock, dividends are level so g = 0, and the Gordon growth model reduces to V0 = D/r. With D = 2.00 and r = 0.08, V0 = 2.00/0.08 = 25.00 dollars per share.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 16.00 results from dividing 2.00 by 0.125, using an incorrect required return of 12.5 percent. <strong>C:</strong> 20.00 results from dividing 2.00 by 0.10, using an incorrect required return of 10 percent.</p>"
+  },
+  {
+    "topic": "Computing the annual dividend from par value and dividend rate",
+    "stem": "A fixed-rate perpetual preferred stock has a par value of USD 50 per share and a specified dividend rate of 5 percent. What is the annual dividend per share?",
+    "options": [
+      "USD 2.50",
+      "USD 5.00",
+      "USD 2.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The annual dividend on fixed-rate perpetual preferred stock equals the dividend rate multiplied by the par value. With a 5 percent rate on USD 50 par, the annual dividend is 0.05 times 50 = 2.50 dollars.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 5.00 is the par value itself, not the dividend amount; it ignores the dividend rate. <strong>C:</strong> 2.00 would result from applying a 4 percent rate instead of the stated 5 percent.</p>"
+  },
+  {
+    "topic": "Why the growth rate is zero for perpetual preferred stock",
+    "stem": "In the Gordon growth model, why is the growth rate g set to zero when valuing non-callable fixed-rate perpetual preferred stock?",
+    "options": [
+      "Because the dividend is level (fixed) and does not grow",
+      "Because the required return equals the dividend yield",
+      "Because the stock has no par value"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> A perpetual preferred stock has a level dividend, so its dividend growth rate is zero. Because dividends are fixed, g = 0, which simplifies the Gordon growth model to V0 = D/r.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The required return equalling the dividend yield is a consequence of g = 0, not the reason for it. <strong>C:</strong> Perpetual preferred stock does have a par value; the absence of par value is not the reason g is set to zero.</p>"
+  },
+  {
+    "topic": "The discount rate as a capitalization rate for perpetuities",
+    "stem": "In the valuation formula V0 = D/r for non-callable fixed-rate perpetual preferred stock, what is the discount rate r often called?",
+    "options": [
+      "A capitalization rate",
+      "A dividend yield",
+      "A growth premium"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The discount rate r capitalizes the amount D in the perpetuity formula V0 = D/r, so it is often called a capitalization rate in this and any other expression for the value of a perpetuity.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The dividend yield D/V0 equals r when g = 0, but the source calls r a capitalization rate, not a dividend yield. <strong>C:</strong> A growth premium is not a term used for r in the perpetuity valuation context.</p>"
+  },
+  {
+    "topic": "Solving for the required return given dividend and value",
+    "stem": "A non-callable fixed-rate perpetual preferred stock pays an annual dividend of USD 3.00 per share and has an estimated value of USD 50.00. What is the implied required return?",
+    "options": [
+      "6.0 percent",
+      "5.0 percent",
+      "7.5 percent"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> Rearranging V0 = D/r gives r = D/V0. With D = 3.00 and V0 = 50.00, r = 3.00/50.00 = 0.06, or 6.0 percent.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 5.0 percent would result from dividing 2.50 by 50.00 instead of 3.00 by 50.00. <strong>C:</strong> 7.5 percent would result from dividing 3.75 by 50.00 instead of 3.00 by 50.00.</p>"
+  },
+  {
+    "topic": "The effect of a call option on perpetual preferred stock valuation",
+    "stem": "Generally, perpetual preferred stock issues have been callable by the issuer after a certain period. How must valuation account for this call feature?",
+    "options": [
+      "Valuation must take account of the issuer's call option",
+      "The call option increases the value above D/r because it benefits the investor",
+      "The call option has no effect on valuation because the stock is perpetual"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that such issues have generally been callable by the issuer after a certain period, so valuation must take account of the issuer's call option. The straightforward V0 = D/r applies only to the non-callable form.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A call option benefits the issuer, not the investor, so it would reduce, not increase, the value relative to D/r. <strong>C:</strong> The source explicitly says valuation must account for the call option; it does not ignore it.</p>"
+  },
+  {
+    "topic": "Defining characteristics of fixed-rate perpetual preferred stock",
+    "stem": "Which of the following best describes fixed-rate perpetual preferred stock?",
+    "options": [
+      "Stock with a specified dividend rate, a claim on earnings senior to common stock, and no maturity date",
+      "Stock with a variable dividend rate and a fixed maturity date",
+      "Stock with dividends that grow at a constant rate forever"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source defines fixed-rate perpetual preferred stock as stock with a specified dividend rate that has a claim on earnings senior to the claim of common stock, and no maturity date.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A variable dividend rate and fixed maturity date describe neither fixed-rate nor perpetual stock. <strong>C:</strong> Dividends growing at a constant rate forever describes the Gordon growth model assumption for common stock, not fixed-rate perpetual preferred stock whose dividend is level.</p>"
+  },
+  {
+    "topic": "Gordon growth model justified P/E as a communication tool",
+    "stem": "An analyst uses the Gordon growth model to derive a justified P/E for a stock and then presents the valuation conclusion in terms of this justified P/E rather than as a model-assigned price. According to the reading, what is the primary reason this approach may be effective?",
+    "options": [
+      "The P/E is so widely recognized that stating value in those terms may be an effective way to communicate the analysis",
+      "The justified P/E removes the need to estimate the required return on equity, simplifying the analysis",
+      "The justified P/E automatically adjusts for multistage growth assumptions without added complexity"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The Gordon growth model can develop an expression for P/E in terms of fundamentals, yielding a justified P/E. Because P/E is so widely recognized, stating value in terms of the justified P/E may be an effective way to communicate the analysis.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The justified P/E still requires a required return estimate because r appears in the denominator (r minus g), so it does not eliminate that input. <strong>C:</strong> The reading notes that for multistage DDMs, P/E expressions have complexity not commensurate with their usefulness; the Gordon growth model justified P/E assumes a single constant growth rate, not automatic multistage adjustment.</p>"
+  },
+  {
+    "topic": "Gordon growth model to assess implied growth rate in market price",
+    "stem": "An analyst observes that a stock's actual market P/E is high relative to its fundamentals. Using the Gordon growth model expression for P/E, which question can the analyst usefully ask to evaluate whether the market price is reasonable?",
+    "options": [
+      "What is the company's book value per share implied by the actual market P/E?",
+      "What expected earnings growth rate is implied by the actual market P/E, and is that growth rate plausible?",
+      "What is the company's cost of debt implied by the actual market P/E?"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model P/E expression can be used to weigh whether the forecasts of earnings growth built into the current stock price are reasonable. The analyst asks what expected earnings growth rate is implied by the actual market P/E and whether that growth rate is plausible.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The Gordon growth model P/E expression relates price to earnings, required return, growth, and payout ratio; it does not imply a book value per share. <strong>C:</strong> The model's inputs are the required return on equity, dividend growth rate, and payout ratio, not the cost of debt; no cost of debt is implied by the market P/E through this expression.</p>"
+  },
+  {
+    "topic": "Gordon growth model required return decomposition",
+    "stem": "When the Gordon growth model is solved for r under the assumption of efficient prices, the resulting required rate of return is technically an internal rate of return. According to the reading, which two parts compose this rate?",
+    "options": [
+      "The earnings yield (E1/P0) and the retention ratio (b)",
+      "The dividend yield (D1/P0) and the capital gains yield (g)",
+      "The risk-free rate and the equity risk premium"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> Solving the Gordon growth model for r gives r = D1/P0 + g. The reading explains that r is technically an IRR composed of two parts: the dividend yield (D1/P0) and the capital gains (or appreciation) yield (g).</p><p>Why the other options are wrong</p><p><strong>A:</strong> The earnings yield and retention ratio are not the two components of r in the Gordon growth model; the decomposition is dividend yield plus capital gains yield. <strong>C:</strong> The risk-free rate and equity risk premium are components of the CAPM required return estimate, not the Gordon growth model IRR decomposition described in the reading.</p>"
+  },
+  {
+    "topic": "Gordon growth model assumption of fixed dividend payout ratio",
+    "stem": "When developing the leading and trailing justified P/E expressions from the Gordon growth model, which assumption does the reading state about the dividend payout ratio?",
+    "options": [
+      "The dividend payout ratio must equal the retention rate",
+      "The dividend payout ratio must decline over time as the company matures",
+      "The dividend payout ratio is considered fixed"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The reading states that assuming the Gordon growth model can be applied for a particular stock's valuation, the dividend payout ratio is considered fixed. The retention rate b is defined so that the payout ratio equals (1 minus b).</p><p>Why the other options are wrong</p><p><strong>A:</strong> The payout ratio equals (1 minus b), not b itself; they are complementary quantities that sum to 1 but are not equal unless both are 0.5. <strong>B:</strong> The reading assumes the payout ratio is fixed, not that it declines over time; a declining payout would violate the constant-growth framework.</p>"
+  },
+  {
+    "topic": "Gordon growth model required return estimation assumes efficient prices",
+    "stem": "An analyst wants to use the Gordon growth model to estimate a stock's required rate of return from its market price. According to the reading, under what assumption can the Gordon growth model be used this way?",
+    "options": [
+      "Under the assumption of efficient prices",
+      "Under the assumption that the company pays no dividends",
+      "Under the assumption that the growth rate exceeds the required return"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The reading states that under the assumption of efficient prices, the Gordon growth model has been used to estimate a stock's required rate of return, or equivalently, the market-price-implied expected return.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The Gordon growth model requires dividends to estimate return because r = D1/P0 + g; a company paying no dividends cannot be valued this way. <strong>C:</strong> The Gordon growth model requires that the growth rate g be less than the required return r; if g exceeds r, the model is not valid.</p>"
+  },
+  {
+    "topic": "Gordon growth model decomposition of value into no-growth value and PVGO",
+    "stem": "According to the reading, the actual value per share of any company can be expressed as the sum of which two components?",
+    "options": [
+      "The book value per share and the market value of growth opportunities",
+      "The no-growth value per share (E1/r) and the present value of growth opportunities (PVGO)",
+      "The trailing earnings per share and the leading earnings per share"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The reading states that for any company, the actual value per share is the sum of the no-growth value per share (E1/r) and the present value of growth opportunities (PVGO): V0 = E1/r + PVGO. The no-growth value is the present value of a perpetuity of E1 at rate r.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The reading defines the no-growth value as E1/r, the present value of a perpetuity of earnings capitalized at r, not book value per share. <strong>C:</strong> Trailing and leading earnings per share are different earnings timing measures, not the two components of value in this decomposition.</p>"
+  },
+  {
+    "topic": "Gordon growth model to judge over/undervaluation using justified P/E",
+    "stem": "An analyst calculates a justified trailing P/E for a stock using the Gordon growth model and compares it with the stock's actual trailing P/E. If the actual P/E is smaller than the justified trailing P/E, what conclusion does the reading's example support?",
+    "options": [
+      "The stock appears to be undervalued",
+      "The stock appears to be overvalued",
+      "The stock appears to be fairly valued"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> In the reading's example, the actual P/E of 34.3 is smaller than the justified trailing P/E of 42.0, and the conclusion is that the stock appears to be undervalued. The Gordon growth model value also exceeds the current market price, confirming undervaluation.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Overvaluation would require the actual P/E to exceed the justified P/E; here the actual P/E is smaller. <strong>C:</strong> Fair valuation would require the actual P/E to equal the justified P/E, but they differ (34.3 versus 42.0).</p>"
+  },
+  {
+    "topic": "Forward dividend yield as next dividend divided by current price",
+    "stem": "A stock sells for EUR 50.00 and is expected to pay a dividend of EUR 1.00 over the next 12 months. The forward dividend yield is closest to:",
+    "options": [
+      "5.50%",
+      "2.00%",
+      "7.50%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The forward dividend yield is D1/P0 at t = 0, the anticipated dividend over the next 12 months divided by the current price. With D1 = 1.00 and P0 = 50.00, the yield is 1.00/50.00 = 0.0200 = 2.00%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 5.50% is the capital gains yield (the growth rate g) from the same example, which is the price-appreciation component of return, not the dividend-yield component. <strong>C:</strong> 7.50% is the total return (dividend yield plus capital gains yield) from the same example, not the dividend-yield component alone.</p>"
+  },
+  {
+    "topic": "Total return as dividend yield plus capital gains yield",
+    "stem": "For a constant-growth stock, the forward dividend yield is 2.00% and the implied dividend growth rate (the capital gains yield) is 5.50%. Under the Gordon growth model, the expected total return is closest to:",
+    "options": [
+      "7.50%",
+      "5.50%",
+      "3.50%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> Under the constant-growth model, total return is the sum of the dividend yield and the capital gains yield, and these components stay constant through time. With a dividend yield of 2.00% and a capital gains yield (g) of 5.50%, the total return is 2.00% + 5.50% = 7.50%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 5.50% is the capital gains yield (growth rate) alone, which omits the dividend-yield component of total return. <strong>C:</strong> 3.50% subtracts the dividend yield from the capital gains yield (5.50% - 2.00% = 3.50%) instead of adding the two components.</p>"
+  },
+  {
+    "topic": "Condition for DDM validity when a company repurchases shares",
+    "stem": "A company makes regular share repurchases. According to the source, the dividend discount model remains a valid approach to valuing this company's common stock provided that:",
+    "options": [
+      "the company commits to maintaining share repurchases at a specified level each year",
+      "the analyst forecasts repurchases only as total distributions rather than through per-share dividends",
+      "the analyst takes account of the effect of expected repurchases on the per-share growth rates of dividends"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> Focusing on cash dividends, DDMs supply accurate valuations consistent with a total-distributions approach if the analyst takes account of the effect of expected repurchases on the per-share growth rates of dividends; correctly applied, the DDM is valid even when the company engages in share repurchases.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The source states corporations generally do not view themselves as committed to maintaining share repurchases at any specified level, so such a commitment is not the condition for DDM validity. <strong>B:</strong> The source notes an alternative that forecasts total earnings, total distributions, and shares outstanding, but states the cash-dividend DDM is valid when the per-share dividend growth effect of repurchases is accounted for, not only when repurchases are forecast as total distributions.</p>"
+  },
+  {
+    "topic": "Interpreting a model value below market price as a higher implied growth rate",
+    "stem": "Using the Gordon growth model with an assumed dividend growth rate of 5.00%, an analyst estimates a stock's value at USD 29.17. The stock's current market price is USD 40.00. Assuming the model and required return are appropriate, the market price is implying a dividend growth rate:",
+    "options": [
+      "below 5.00%",
+      "above 5.00%",
+      "exactly equal to 5.00%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> In the Gordon growth model V0 = D1/(r - g), value increases with g, so a market price above the model estimate (40.00 versus 29.17) can only be justified by a growth rate higher than the assumed 5.00%; the source concludes the market price must be forecasting a growth rate above the assumed 5%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Saying the market implies a growth rate below 5.00% reverses the relationship; a lower g would produce a value below 29.17, not the higher observed price of 40.00. <strong>C:</strong> If the market agreed with 5.00%, the model value and the price would coincide at 29.17, not differ at 40.00.</p>"
+  },
+  {
+    "topic": "Implied dividend growth rate that justifies the market price",
+    "stem": "A company's required return on equity is 12.20%. Its current (just-paid) dividend is USD 2.00, and the next dividend is expected to be USD 2.10. The current stock price is USD 40.00. Solving the Gordon growth model for the growth rate that justifies this market price gives an implied g closest to:",
+    "options": [
+      "6.95%",
+      "7.20%",
+      "5.25%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> Rearranging the Gordon growth model P0 = D1/(r - g) gives g = r - D1/P0. With r = 12.20%, D1 = 2.10, and P0 = 40.00, the forward dividend yield is 2.10/40.00 = 5.25%, so the implied growth rate is 12.20% - 5.25% = 6.95%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 7.20% results from using the current dividend D0/P0 = 2.00/40.00 = 5.00%, giving 12.20% - 5.00% = 7.20%; the model uses the next (forward) dividend D1, not the just-paid D0. <strong>C:</strong> 5.25% is the forward dividend yield D1/P0 itself, which is the amount subtracted from r, not the implied growth rate.</p>"
+  },
+  {
+    "topic": "Required return from risk-free rate, beta, and equity risk premium",
+    "stem": "A company has a beta of 1.10. The risk-free rate is 5.60% and the equity risk premium is 6.00%. The required rate of return on the company's equity is closest to:",
+    "options": [
+      "6.60%",
+      "11.60%",
+      "12.20%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The required return on equity is the risk-free rate plus beta times the equity risk premium. With a risk-free rate of 5.60%, beta of 1.10, and equity risk premium of 6.00%, the required return is 5.60% + 1.10 x 6.00% = 5.60% + 6.60% = 12.20%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 6.60% is beta times the equity risk premium (1.10 x 6.00% = 6.60%), which omits the risk-free rate. <strong>B:</strong> 11.60% is the risk-free rate plus the equity risk premium (5.60% + 6.00% = 11.60%), which fails to scale the equity risk premium by beta.</p>"
+  },
+  {
+    "topic": "Gordon growth model value as next dividend divided by required return minus growth",
+    "stem": "A stock's current dividend is USD 2.00, expected to grow at 5.00% indefinitely. The required return on equity is 12.20%. Using the Gordon growth model, the estimated value per share is closest to:",
+    "options": [
+      "27.78",
+      "29.17",
+      "17.21"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model values a share as the next dividend divided by the required return minus the growth rate: V0 = D1/(r - g). With D0 = 2.00 and g = 5.00%, D1 = 2.00 x 1.05 = 2.10; with r = 12.20%, V0 = 2.10/(0.122 - 0.05) = 2.10/0.072 = 29.17.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 27.78 is D0/(r - g) = 2.00/0.072 = 27.78, which uses the current dividend D0 in the numerator instead of growing it to the next dividend D1 = 2.10. <strong>C:</strong> 17.21 is D1/r = 2.10/0.122 = 17.21, which omits the growth deduction in the denominator by using r instead of (r - g).</p>"
+  },
+  {
+    "topic": "PVGO as the residual of price over the no-growth value",
+    "stem": "A company has a required return on equity of 10%, expected next-year earnings per share (E1) of 2.00, and a current market price per share of 50.00. Using the decomposition P0 = E1/r + PVGO, the present value of growth opportunities (PVGO) is closest to:",
+    "options": [
+      "20.00",
+      "30.00",
+      "48.00"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> A stock's value is the sum of the no-growth value per share, E1/r (the present value of a perpetuity of E1 at the required return r), and the present value of growth opportunities: P0 = E1/r + PVGO, so PVGO = P0 - E1/r. With E1 = 2.00 and r = 10%, E1/r = 2.00/0.10 = 20.00, so PVGO = 50.00 - 20.00 = 30.00.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 20.00 equals E1/r, the no-growth value per share (assets in place); it is the amount subtracted from price, not the PVGO remainder. <strong>C:</strong> 48.00 comes from subtracting one year of earnings from price (50 - 2 = 48), but the decomposition subtracts capitalized earnings E1/r, not a single year of E1.</p>"
+  },
+  {
+    "topic": "PVGO as a percentage of market price",
+    "stem": "A company has a required return on equity of 10%, expected next-year earnings per share (E1) of 3.00, and a current market price per share of 50.00. The portion of the company's market value attributable to growth, measured as PVGO divided by price, is closest to:",
+    "options": [
+      "60%",
+      "40%",
+      "6%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The share of value attributable to growth is PVGO divided by price. First, E1/r = 3.00/0.10 = 30.00, so PVGO = P0 - E1/r = 50.00 - 30.00 = 20.00. Then PVGO/Price = 20.00/50.00 = 0.40, or 40%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 60% is E1/r divided by price (30/50 = 60%), the no-growth (assets-in-place) share of value, which is the complement of the growth share, not the growth share itself. <strong>C:</strong> 6% is the earnings yield E1/P0 (3/50 = 6%), which measures earnings relative to price, not the value of growth opportunities.</p>"
+  },
+  {
+    "topic": "No-growth leading P/E equals 1/r",
+    "stem": "A company has a required return on equity of 8% and no profitable growth opportunities. The value of the leading P/E for this no-growth company (the multiple at which it should sell) is closest to:",
+    "options": [
+      "12.5",
+      "13.5",
+      "0.08"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For a no-growth company, the leading P/E equals 1/r, the multiple at which the stock should sell if it has no growth opportunities. With r = 8%, 1/r = 1/0.08 = 12.5.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 13.5 equals (1+r)/r = 1.08/0.08, which capitalizes grown earnings E1(1+r) rather than E1; the no-growth P/E capitalizes the constant no-growth earnings E1, so the (1+r) factor does not belong. <strong>C:</strong> 0.08 is the required return r itself as a decimal, not its reciprocal; a P/E must be a multiple, not a rate.</p>"
+  },
+  {
+    "topic": "Leading P/E decomposition into no-growth and growth components",
+    "stem": "A company has a required return on equity of 10%, expected next-year earnings per share (E1) of 5.00, and a present value of growth opportunities (PVGO) of 25.00. Using the leading P/E decomposition P0/E1 = 1/r + PVGO/E1, the leading P/E is closest to:",
+    "options": [
+      "10.0",
+      "15.0",
+      "5.0"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The leading P/E decomposes into the no-growth P/E plus the growth component: P0/E1 = 1/r + PVGO/E1. With r = 10%, 1/r = 10.0; with PVGO = 25.00 and E1 = 5.00, PVGO/E1 = 25/5 = 5.0. Total leading P/E = 10.0 + 5.0 = 15.0.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 10.0 is 1/r, the no-growth P/E only; it omits the growth component PVGO/E1. <strong>C:</strong> 5.0 is PVGO/E1, the growth component only; it omits the no-growth P/E of 1/r.</p>"
+  },
+  {
+    "topic": "Growth component of the leading P/E equals PVGO/E1",
+    "stem": "A company has a present value of growth opportunities (PVGO) of 12.00 and expected next-year earnings per share (E1) of 4.00. The component of the leading P/E related to PVGO (the growth component) is closest to:",
+    "options": [
+      "3.0",
+      "0.33",
+      "12.0"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The component of the leading P/E related to PVGO is PVGO/E1, the second term of the decomposition P0/E1 = 1/r + PVGO/E1. With PVGO = 12.00 and E1 = 4.00, PVGO/E1 = 12/4 = 3.0.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 0.33 inverts the ratio as E1/PVGO (4/12 = 0.33); the P/E component places E1 in the denominator, not the numerator. <strong>C:</strong> 12.0 is the dollar value of PVGO, not a price-to-earnings multiple; dividing by E1 is required to express growth value as a P/E component.</p>"
+  },
+  {
+    "topic": "Per-share NPV of a one-year reinvestment growth opportunity",
+    "stem": "A company has earned 1.00 per share. Its required return on equity is 10%. The company can reinvest this year's earnings at a 25% return for one year and then distribute the ending value. The per-share net present value (NPV) of this growth opportunity is closest to:",
+    "options": [
+      "0.25",
+      "0.14",
+      "0.15"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> Reinvestment adds value only when the return exceeds the opportunity cost of funds. The per-share NPV of a one-year reinvestment is E1(1+ROE)/(1+r) - E1. With E1 = 1.00, ROE = 25%, and r = 10%, NPV = 1.25/1.10 - 1.00 = 1.1364 - 1.00 = 0.14 (approximately).</p><p>Why the other options are wrong</p><p><strong>A:</strong> 0.25 is the one-year gain 1.25 - 1.00, which ignores discounting the 1.25 payoff back one period at r. <strong>C:</strong> 0.15 is the spread (ROE - r) times E1 = 0.15; this shortcut ignores the time value of the reinvested earnings and does not equal the discounted NPV.</p>"
+  },
+  {
+    "topic": "Interpretation of negative PVGO",
+    "stem": "An analyst calculates a company's present value of growth opportunities (PVGO) and finds it is negative. According to the discounted dividend valuation framework, this result is most likely explained by which of the following?",
+    "options": [
+      "The market may expect reinvestment to destroy value, or the no-growth value per share (E1/r) is overstated because the earnings estimate is too high and/or the required return estimate is too low",
+      "The company has no profitable growth opportunities, so PVGO is zero and the company should distribute all earnings as dividends",
+      "The required return on equity estimate is too high, which overstates the no-growth value per share and drives PVGO below zero"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> Because PVGO = P0 - E1/r, a negative PVGO means the market price is below the no-growth value per share. The source explains this can reflect expected value destruction from reinvesting (projects earning less than the opportunity cost of funds), or it can indicate the no-growth value E1/r is overstated because the earnings estimate is too high and/or the required return estimate is too low.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A company without profitable growth opportunities is a no-growth company whose PVGO is zero (E1/r fully explains price), not negative; negative PVGO implies value destruction, not an absence of opportunities. <strong>C:</strong> The source identifies a required return estimate that is too low (not too high) as a cause of an overstated E1/r, because E1/r is inversely related to r; a too-high r would shrink E1/r, not inflate it.</p>"
+  },
+  {
+    "topic": "Justified leading P/E from the Gordon growth model",
+    "stem": "A company has a dividend payout ratio of 40 percent, a required return on equity of 10 percent, and a sustainable dividend growth rate of 5 percent. Using the Gordon growth model, the justified leading P/E is closest to:",
+    "options": [
+      "8.0",
+      "4.0",
+      "8.4"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The Gordon growth model gives the justified leading P/E as (1 - b)/(r - g), where (1 - b) is the dividend payout ratio. With a payout of 0.40, required return r of 0.10, and growth g of 0.05, the justified leading P/E is 0.40/(0.10 - 0.05) = 0.40/0.05 = 8.0.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 4.0 results from dividing the payout by r alone, 0.40/0.10, omitting the subtraction of g from r in the denominator. <strong>C:</strong> 8.4 is the justified trailing P/E, which multiplies the payout by (1 + g); using the trailing formula 0.40(1.05)/0.05 instead of the leading formula produces 8.4.</p>"
+  },
+  {
+    "topic": "Justified trailing P/E from the Gordon growth model",
+    "stem": "A company has a dividend payout ratio of 60 percent, a required return on equity of 12 percent, and a sustainable dividend growth rate of 4 percent. Using the Gordon growth model, the justified trailing P/E is closest to:",
+    "options": [
+      "7.5",
+      "7.8",
+      "5.2"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model gives the justified trailing P/E as (1 - b)(1 + g)/(r - g). With a payout of 0.60, growth g of 0.04, and required return r of 0.12, the justified trailing P/E is 0.60(1.04)/(0.12 - 0.04) = 0.624/0.08 = 7.8.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 7.5 is the justified leading P/E, 0.60/0.08, which omits the (1 + g) factor that distinguishes trailing from leading. <strong>C:</strong> 5.2 results from dividing by r rather than (r - g), 0.60(1.04)/0.12, omitting the subtraction of g from r.</p>"
+  },
+  {
+    "topic": "Relationship between justified trailing and leading P/E",
+    "stem": "A company's justified leading P/E based on the Gordon growth model is 12.0, and its sustainable dividend growth rate is 5 percent. The justified trailing P/E is closest to:",
+    "options": [
+      "12.0",
+      "11.4",
+      "12.6"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The justified trailing P/E equals the justified leading P/E multiplied by (1 + g), because the trailing formula (1 - b)(1 + g)/(r - g) is the leading formula (1 - b)/(r - g) times (1 + g). With a leading P/E of 12.0 and g of 0.05, the trailing P/E is 12.0(1.05) = 12.6.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 12.0 simply repeats the leading P/E, ignoring the (1 + g) factor that makes the trailing P/E larger. <strong>B:</strong> 11.4 divides the leading P/E by (1 + g), 12.0/1.05, reversing the relationship so that trailing is smaller than leading.</p>"
+  },
+  {
+    "topic": "Dividend payout ratio as the input to justified P/E",
+    "stem": "A company pays current annual dividends of 3.00 per share and has current-year earnings per share of 7.50. The dividend payout ratio (1 - b) is closest to:",
+    "options": [
+      "0.40",
+      "0.60",
+      "2.50"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The dividend payout ratio is (1 - b) = dividend per share divided by earnings per share, Dt/Et. With current dividends of 3.00 and current earnings of 7.50, the payout ratio is 3.00/7.50 = 0.40.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 0.60 is the retention rate b, equal to 1 minus the payout ratio; it is the fraction of earnings reinvested rather than paid out. <strong>C:</strong> 2.50 inverts the ratio as E0/D0, 7.50/3.00, which is the earnings-to-dividend multiple rather than the payout ratio.</p>"
+  },
+  {
+    "topic": "Interpreting actual P/E against justified P/E",
+    "stem": "A company's justified trailing P/E based on the Gordon growth model is 42.0. Its current stock price is 242.70 and trailing earnings per share are 7.08. Based on the actual trailing P/E relative to the justified trailing P/E, the stock is:",
+    "options": [
+      "Overvalued",
+      "Undervalued",
+      "Fairly valued"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The actual trailing P/E is price divided by trailing earnings, 242.70/7.08 = 34.3. Because the actual P/E of 34.3 is smaller than the justified trailing P/E of 42.0, the stock appears to be undervalued.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Calling the stock overvalued reverses the comparison; overvaluation would require the actual P/E to exceed the justified P/E. <strong>C:</strong> Fairly valued would require the actual P/E to equal the justified P/E, but 34.3 is well below 42.0.</p>"
+  },
+  {
+    "topic": "Sensitivity of justified leading P/E to the growth rate",
+    "stem": "A company has a dividend payout ratio of 40 percent and a required return on equity of 10 percent. If the sustainable dividend growth rate increases from 4 percent to 5 percent, the justified leading P/E based on the Gordon growth model:",
+    "options": [
+      "It decreases (from 8.00 to 6.67)",
+      "It increases (from 6.67 to 8.00)",
+      "It is unchanged"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The justified leading P/E is (1 - b)/(r - g), so a higher g shrinks the denominator (r - g) and raises the P/E, holding the payout and required return fixed. At g of 0.04 the P/E is 0.40/(0.10 - 0.04) = 6.67, and at g of 0.05 it is 0.40/(0.10 - 0.05) = 8.00, so it increases.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The decrease reverses the direction of g's effect; the larger P/E of 8.00 corresponds to the higher growth rate of 0.05, not to 0.04. <strong>C:</strong> Unchanged ignores that g enters the denominator (r - g), so changing g must change the justified P/E.</p>"
+  },
+  {
+    "topic": "Earnings denominator of the justified leading P/E",
+    "stem": "According to the Gordon growth model expressions for justified P/E, the justified leading P/E divides the current price by which of the following?",
+    "options": [
+      "Current-year earnings per share (E0)",
+      "Next year's earnings per share (E1)",
+      "The dividend growth rate g"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The justified leading P/E is current price divided by next year's earnings, P0/E1, obtained by dividing P0 = D1/(r - g) by E1; the leading P/E uses a forecast of the next 12 months' earnings per share.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Current-year earnings E0 is the denominator of the justified trailing P/E, P0/E0, not the leading P/E. <strong>C:</strong> The dividend growth rate g is an input to the denominator (r - g), not the earnings measure that price is divided by.</p>"
+  },
+  {
+    "topic": "Gordon growth model required return",
+    "stem": "A security has a current price of USD 10, an expected dividend of USD 0.50 next year, and expected dividend growth of 8%. Using the Gordon growth model, what is the required return estimate?",
+    "options": [
+      "5.0%",
+      "8.0%",
+      "13.0%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> In the Gordon growth model, the required return estimate equals the dividend yield plus the expected dividend growth rate, r = D1/P0 + g. Here, r = 0.50/10 + 0.08 = 0.05 + 0.08 = 0.13, or 13.0%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 5.0% is only the dividend yield (D1/P0 = 0.50/10 = 5%), omitting the expected growth rate. <strong>B:</strong> 8.0% is only the expected dividend growth rate, omitting the dividend yield.</p>"
+  },
+  {
+    "topic": "H-model expected rate of return",
+    "stem": "A security has a current dividend of USD 1, a current price of USD 20, an expected short-term growth rate of 10% declining over 10 years (H = 5) to a long-term growth rate of 6%. Using the H-model, what is the expected rate of return?",
+    "options": [
+      "11.3%",
+      "12.3%",
+      "13.3%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The H-model expected return is r = (D0/P0)[(1 + gL) + H(gS - gL)] + gL. Here, r = (1/20)[(1.06) + 5(0.10 - 0.06)] + 0.06 = (0.05)(1.26) + 0.06 = 0.063 + 0.06 = 0.123, or 12.3%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 11.3% omits the H(gS - gL) term inside the brackets, giving (1/20)(1.06) + 0.06 = 0.053 + 0.06 = 0.113. <strong>C:</strong> 13.3% uses H = 10 (the full decline period) instead of H = 5 (half the decline period), giving (1/20)[1.06 + 10(0.04)] + 0.06 = 0.133.</p>"
+  },
+  {
+    "topic": "Gordon growth model as a first approximation for a two-stage DDM",
+    "stem": "An analyst estimates a company's dividend of USD 3.60 will grow by 7.0% for six years and then by 5% into perpetuity. The recent price is USD 136.61. Using the Gordon growth model with the long-term growth rate to find a first approximation, the required return is closest to:",
+    "options": [
+      "7.8%",
+      "7.6%",
+      "9.8%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> As a first approximation, the analyst applies the Gordon growth model using the forward dividend and the long-term growth rate: r = (3.60)(1.07)/136.61 + 0.05 = 3.852/136.61 + 0.05 = 0.0282 + 0.05 = 0.0782, or about 7.8%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 7.6% uses the current dividend D0 directly rather than the forward dividend, giving 3.60/136.61 + 0.05 = 0.076. <strong>C:</strong> 9.8% adds the short-term growth rate of 7% instead of the long-term 5%, giving 3.852/136.61 + 0.07 = 0.098.</p>"
+  },
+  {
+    "topic": "H-model when short-term and long-term growth rates are equal",
+    "stem": "A security has a current dividend of USD 1, a current price of USD 20, a short-term growth rate of 10% declining over 8 years (H = 4) to a long-term growth rate of 10%. Using the H-model, what is the expected rate of return?",
+    "options": [
+      "10.0%",
+      "15.0%",
+      "15.5%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> When the short-term and long-term growth rates are equal, the H-model reduces to the Gordon growth model because H(gS - gL) = 0. So r = (D0/P0)(1 + gL) + gL = (1/20)(1.10) + 0.10 = 0.055 + 0.10 = 0.155, or 15.5%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 10.0% is only the growth rate, omitting the dividend yield entirely. <strong>B:</strong> 15.0% uses the current dividend yield D0/P0 = 1/20 = 5% plus the growth rate but omits the (1 + gL) factor that converts D0 to D1, giving 0.05 + 0.10 = 0.15.</p>"
+  },
+  {
+    "topic": "Locating the IRR by comparing model value to market price",
+    "stem": "For a stock, using a discount rate of 8% produces a value estimate of USD 140.07 versus a market price of USD 136.61, while a discount rate of 8.5% produces a value estimate of USD 119.92. Based on these two results, the IRR is best described as:",
+    "options": [
+      "slightly above 8%",
+      "slightly above 8.5%",
+      "slightly below 8%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> At an 8% discount rate, the value estimate of USD 140.07 exceeds the market price of USD 136.61, which indicates the IRR is greater than 8%. At 8.5%, the value of USD 119.92 is below the market price, so the IRR is less than 8.5%. Therefore, the IRR is slightly above 8%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The 8.5% rate gives a value below the market price, which means the IRR is below 8.5%, not above it. <strong>C:</strong> The 8% rate gives a value above the market price, which means the IRR is above 8%, not below it.</p>"
+  },
+  {
+    "topic": "Reusing a DDM-implied IRR as the required return in the same DDM",
+    "stem": "An analyst computes the IRR implied by a stock's current market price using a dividend discount model and then uses that same IRR as the required return to value the stock with the same DDM. According to the source, what is the problem with this practice?",
+    "options": [
+      "It is appropriate because the IRR equals the efficient-market expected return",
+      "It risks circularity",
+      "It is appropriate only when the dividend growth rate is adjusted for mispricing"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The IRR implied by the market price can be used as a required return estimate, but reusing that same IRR as the required return in the same DDM is not appropriate because it risks circularity.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Although the IRR can be interpreted as an efficient-market expected return, the source explicitly warns that reusing it in a DDM risks circularity, so it is not simply appropriate. <strong>C:</strong> The source discusses adjusting the expected return, not the dividend growth rate, when price differs from intrinsic value, and this adjustment is separate from the circularity warning.</p>"
+  },
+  {
+    "topic": "Adjusting the expected return when price differs from intrinsic value",
+    "stem": "When a stock's market price does not equal its intrinsic value, the source states that the expected return implied by the DDM must be adjusted to reflect:",
+    "options": [
+      "the additional component of return that accrues when the mispricing is corrected",
+      "the difference between the short-term and long-term dividend growth rates",
+      "the sustainable growth rate based on the retention ratio and ROE"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> If price does not equal intrinsic value, the expected return will need to be adjusted to reflect the additional component of return that accrues when the mispricing is corrected.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The difference between short-term and long-term growth rates is an input to the H-model formula, not the adjustment for mispricing. <strong>C:</strong> The sustainable growth rate based on the retention ratio and ROE is a method for estimating the growth rate g, not the mispricing adjustment to the expected return.</p>"
+  },
+  {
+    "topic": "DDM value above market price indicates undervaluation",
+    "stem": "A discounted dividend valuation model estimates a stock's intrinsic value at USD 52. The stock's current market price is USD 45. Based on the DDM estimate of value, the stock is:",
+    "options": [
+      "overvalued by the market",
+      "undervalued by the market",
+      "fairly valued by the market"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> When a DDM estimate of intrinsic value exceeds the current market price, the market is pricing the stock below its estimated worth, so the stock is undervalued. Here the DDM value of USD 52 is greater than the market price of USD 45, mirroring the source's conclusion that a model value above the market price indicates undervaluation.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Overvaluation would require the DDM value to be below the market price, not above it. <strong>C:</strong> Fair valuation would require the DDM value to equal the market price, which is not the case here.</p>"
+  },
+  {
+    "topic": "DDM value equal to market price indicates fair valuation",
+    "stem": "A discounted dividend valuation model estimates a stock's intrinsic value at USD 45. The stock's current market price is USD 45. Based on the DDM estimate of value, the stock is:",
+    "options": [
+      "undervalued by the market",
+      "overvalued by the market",
+      "fairly valued by the market"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> When a DDM estimate of intrinsic value equals the current market price, the market price reflects the model's estimate of worth, so the stock is fairly valued. Here both the DDM value and the market price are USD 45. The source describes this condition as the stock being correctly valued at the market price.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Undervaluation would require the DDM value to exceed the market price, not equal it. <strong>B:</strong> Overvaluation would require the DDM value to be below the market price, not equal it.</p>"
+  },
+  {
+    "topic": "Actual P/E above justified P/E indicates overvaluation",
+    "stem": "An analyst derives a justified trailing P/E of 15 from the Gordon growth model. The stock's actual trailing P/E is 20. Based on this comparison, the stock is:",
+    "options": [
+      "undervalued by the market",
+      "fairly valued by the market",
+      "overvalued by the market"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> When the actual P/E exceeds the justified P/E derived from a DDM, the market is paying more per unit of earnings than the model warrants, so the stock is overvalued. The source shows the inverse case: an actual P/E of 34.3 below the justified P/E of 42.0 implies undervaluation. Here the actual P/E of 20 is greater than the justified P/E of 15, so the stock is overvalued.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Undervaluation would require the actual P/E to be below the justified P/E, as when the source finds an actual P/E of 34.3 below a justified P/E of 42.0. <strong>B:</strong> Fair valuation would require the actual P/E to equal the justified P/E, which is not the case here.</p>"
+  },
+  {
+    "topic": "Gordon growth model value compared to market price",
+    "stem": "An analyst values a stock using the Gordon growth model with a current dividend D0 = EUR 3.85, a dividend growth rate of 4.25%, and a required return of 5.6%. The stock's current market price is EUR 242.70. Based on the DDM estimate of value, the stock is:",
+    "options": [
+      "overvalued by the market",
+      "fairly valued by the market",
+      "undervalued by the market"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The Gordon growth model value is V0 = D0(1+g)/(r-g) = (EUR 3.85 × 1.0425)/(0.056 − 0.0425) = EUR 4.013625/0.0135 = EUR 297.31. Because the DDM value of EUR 297.31 exceeds the market price of EUR 242.70, the stock is undervalued, exactly as the source concludes for the same inputs.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Overvaluation would require the DDM value to be below the market price, but EUR 297.31 is above EUR 242.70. <strong>B:</strong> Fair valuation would require the DDM value to equal the market price, but EUR 297.31 does not equal EUR 242.70.</p>"
+  },
+  {
+    "topic": "Actual trailing P/E compared to justified trailing P/E",
+    "stem": "A stock trades at EUR 242.70 with trailing earnings per share of EUR 7.08. The Gordon growth model implies a justified trailing P/E of 42.0. Based on comparing the actual trailing P/E to the justified trailing P/E, the stock is:",
+    "options": [
+      "overvalued by the market",
+      "fairly valued by the market",
+      "undervalued by the market"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The actual trailing P/E is price divided by trailing earnings: EUR 242.70/EUR 7.08 = 34.3. Because the actual P/E of 34.3 is smaller than the justified trailing P/E of 42.0, the stock is undervalued, exactly as the source concludes for L'Oréal.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Overvaluation would require the actual P/E to exceed the justified P/E, but 34.3 is below 42.0. <strong>B:</strong> Fair valuation would require the actual P/E to equal the justified P/E, but 34.3 does not equal 42.0.</p>"
+  },
+  {
+    "topic": "DDM value below market price indicates overvaluation",
+    "stem": "A stock has a current dividend D0 = USD 2.00, a projected dividend growth rate of 5.0%, a required return of 12.2%, and a current market price of USD 40. Using the Gordon growth model, the stock is:",
+    "options": [
+      "undervalued by the market",
+      "overvalued by the market",
+      "fairly valued by the market"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The Gordon growth model value is V0 = D0(1+g)/(r-g) = (USD 2.00 × 1.05)/(0.122 − 0.05) = USD 2.10/0.072 = USD 29.17. Because the DDM value of USD 29.17 is below the market price of USD 40, the stock is overvalued. The source shows that a model value below the market price is the mirror of the undervalued case.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Undervaluation would require the DDM value to exceed the market price, but USD 29.17 is below USD 40. <strong>C:</strong> Fair valuation would require the DDM value to equal the market price, but USD 29.17 does not equal USD 40.</p>"
+  },
+  {
+    "topic": "Implied dividend growth rate for fair valuation",
+    "stem": "A stock has a current market price of USD 40, a current dividend D0 = USD 2.00, and a required return of 12.2%. For the Gordon growth model value to equal the market price (so the stock is fairly valued), the required dividend growth rate is closest to:",
+    "options": [
+      "5.00%",
+      "6.86%",
+      "12.20%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> For the Gordon growth model value to equal the market price, solve 40 = 2.00(1+g)/(0.122 − g). Rearranging gives 4.88 − 40g = 2 + 2g, so 42g = 2.88 and g = 0.0686 or 6.86%. The source derives this same rate as the growth required for the stock to be correctly valued at the market price of USD 40.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A 5.00% growth rate gives V0 = 2.00(1.05)/(0.122 − 0.05) = USD 29.17, which is below USD 40, indicating overvaluation rather than fair valuation. <strong>C:</strong> A 12.20% growth rate equals the required return, making the denominator (r − g) zero and the model undefined, so it cannot be the fair-valuation growth rate.</p>"
+  },
+  {
+    "topic": "Growth phase defining characteristics",
+    "stem": "According to the source, which set of attributes most accurately describes a company in its growth phase?",
+    "options": [
+      "Rapidly expanding markets, high profit margins, and an abnormally high growth rate in earnings per share",
+      "Market saturation, declining profit margins, and earnings growth slowing toward the economy-wide rate",
+      "Investment opportunities that on average just earn their opportunity cost of capital, with return on equity approaching the required return on equity"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source defines the growth phase as a stage in which a company typically enjoys rapidly expanding markets, high profit margins, and an abnormally high growth rate in earnings per share (supernormal growth).</p><p>Why the other options are wrong</p><p><strong>B:</strong> This describes the transition phase, in which earnings growth slows as competition puts pressure on prices and profit margins or as sales growth slows because of market saturation. <strong>C:</strong> This describes the mature phase, in which investment opportunities on average just earn their opportunity cost of capital and return on equity approaches the required return on equity.</p>"
+  },
+  {
+    "topic": "Growth phase negative free cash flow to equity",
+    "stem": "The source states that growth-phase companies often have negative free cash flow to equity. What reason does the source give for this?",
+    "options": [
+      "The company invests heavily in expanding operations",
+      "The company faces saturation of its markets",
+      "The company's investment opportunities on average just earn their opportunity cost of capital"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that companies in the growth phase often have negative free cash flow to equity because the company invests heavily in expanding operations.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Market saturation is associated with the transition phase, where sales growth slows because of market saturation; it is not the cause of negative FCFE in the growth phase. <strong>C:</strong> Investment opportunities just earning their opportunity cost of capital describes the mature phase equilibrium, not the cause of negative FCFE in the growth phase.</p>"
+  },
+  {
+    "topic": "Growth phase dividend payout ratio",
+    "stem": "According to the source, why are the dividend payout ratios of growth-phase companies often low or even zero?",
+    "options": [
+      "Because of high prospective returns on equity",
+      "Because earnings growth has declined to the overall economy's growth rate",
+      "Because return on equity approaches the required return on equity"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that given high prospective returns on equity, the dividend payout ratios of growth-phase companies are often low or even zero.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Earnings growth declining toward the overall economy's growth rate is a feature of the transition phase, not the rationale for low payout in the growth phase. <strong>C:</strong> Return on equity approaching the required return on equity describes the mature phase, not the growth phase.</p>"
+  },
+  {
+    "topic": "Transition phase earnings growth slowdown",
+    "stem": "In the transition phase, what does the source identify as the reasons earnings growth slows?",
+    "options": [
+      "Competition puts pressure on prices and profit margins, or sales growth slows because of market saturation",
+      "The company invests heavily in expanding operations, causing negative free cash flow to equity",
+      "Investment opportunities on average just earn their opportunity cost of capital"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that in the transition phase, earnings growth slows as competition puts pressure on prices and profit margins or as sales growth slows because of market saturation.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Heavy investment in expanding operations causing negative FCFE is a growth-phase characteristic, not a cause of the transition-phase slowdown. <strong>C:</strong> Investment opportunities just earning their opportunity cost of capital describes the mature-phase equilibrium, not the transition-phase slowdown.</p>"
+  },
+  {
+    "topic": "Transition phase capital requirements and payout",
+    "stem": "According to the source, what typically happens to capital requirements, free cash flow, and dividend payout in the transition phase?",
+    "options": [
+      "Capital requirements typically decline, often resulting in positive free cash flow and increasing dividend payout ratios (or the initiation of dividends)",
+      "Capital requirements typically rise, resulting in negative free cash flow and zero dividend payout ratios",
+      "Capital requirements, free cash flow, and the dividend payout ratio stabilize at levels that can be sustained long term"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that capital requirements typically decline in the transition phase, often resulting in positive free cash flow and increasing dividend payout ratios (or the initiation of dividends).</p><p>Why the other options are wrong</p><p><strong>B:</strong> Rising capital requirements with negative free cash flow and zero payout describe the growth phase, not the transition phase. <strong>C:</strong> Stabilization of these variables at sustainable long-term levels describes the mature phase, not the transition phase.</p>"
+  },
+  {
+    "topic": "Mature phase equilibrium",
+    "stem": "According to the source, what characterizes the equilibrium a company reaches in maturity?",
+    "options": [
+      "Investment opportunities on average just earn their opportunity cost of capital, and return on equity approaches the required return on equity",
+      "Earnings growth rates are above average but declining toward the growth rate for the overall economy",
+      "The company enjoys rapidly expanding markets and an abnormally high growth rate in earnings per share"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that in maturity, the company reaches an equilibrium in which investment opportunities on average just earn their opportunity cost of capital, and return on equity approaches the required return on equity.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Above-average earnings growth declining toward the economy-wide rate describes the transition phase, not the mature phase. <strong>C:</strong> Rapidly expanding markets and abnormally high EPS growth describe the growth phase, not the mature phase.</p>"
+  },
+  {
+    "topic": "Mature phase valuation model",
+    "stem": "According to the source, which valuation model is identified as appropriate for valuing a company in its mature phase?",
+    "options": [
+      "The Gordon growth model",
+      "The general two-stage DDM with an abrupt transition to mature growth",
+      "The H-model with a continuously declining growth rate during Stage 1"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that the mature phase reflects the stage in which a company can properly be valued using the Gordon growth model, and that model is one tool for valuing this phase of a current high-growth company's future.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The general two-stage DDM models a period of abnormal growth followed by an abrupt transition to mature growth; it is a multistage model, not the model the source identifies for valuing the mature phase itself. <strong>C:</strong> The H-model assumes the dividend growth rate declines continuously from an abnormal rate to the mature rate during Stage 1, which models the transition rather than the mature phase alone.</p>"
+  },
+  {
+    "topic": "General two-stage DDM Stage 1 assumption",
+    "stem": "According to the general two-stage dividend discount model, which of the following best describes the assumed dividend growth pattern?",
+    "options": [
+      "The dividend growth rate declines continuously from an abnormal rate to the mature growth rate over the course of Stage 1.",
+      "The whole of Stage 1 represents a period of abnormal growth at a constant rate, and the transition to mature growth in Stage 2 is generally abrupt.",
+      "The dividend growth rate equals the long-term growth rate of the overall economy throughout Stage 1."
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> In the general two-stage model, the whole of Stage 1 represents a period of abnormal growth at a constant rate (for example, 15%), and the transition to mature growth in Stage 2 is generally abrupt.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A continuous decline from the abnormal to the mature rate during Stage 1 is the assumption of the H-model, not the general two-stage model. <strong>C:</strong> Growth at the overall economy's long-term rate describes the mature stage (Stage 2), not the abnormal growth assumed for Stage 1.</p>"
+  },
+  {
+    "topic": "H-model growth decline assumption",
+    "stem": "Which of the following is the key assumption of the H-model regarding the dividend growth rate in Stage 1?",
+    "options": [
+      "The dividend growth rate is constant at the mature growth rate throughout Stage 1.",
+      "The dividend growth rate declines continuously from an abnormal rate to the mature growth rate over the course of Stage 1.",
+      "The dividend growth rate is zero throughout Stage 1 because the company pays no dividends."
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> In the H-model, the dividend growth rate is assumed to decline continuously from an abnormal rate to the mature growth rate during the course of Stage 1 (for example, beginning at 15% and declining until it reaches 7%).</p><p>Why the other options are wrong</p><p><strong>A:</strong> A constant mature growth rate throughout Stage 1 describes Stage 2 of the two-stage model, not the H-model's declining Stage 1 growth. <strong>C:</strong> A zero-dividend Stage 1 is a feature used to value non-dividend-paying companies with a multistage DDM, not the H-model's assumption.</p>"
+  },
+  {
+    "topic": "Selecting the two-stage DDM",
+    "stem": "The two-stage DDM is most appropriate for valuing which type of company?",
+    "options": [
+      "A company whose growth is expected to remain at the overall economy's long-term rate indefinitely.",
+      "A company that can achieve a supernormal growth rate for a few years, after which the growth rate falls to a more sustainable level.",
+      "A company that pays no dividends and will never be able to distribute cash to shareholders."
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The two-stage DDM is useful when a company can achieve a supernormal growth rate for a few years (for example, through a patent, first-mover advantage, or another temporary lead), after which earnings descend to a level consistent with competition and growth in the overall economy.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A company with growth expected to remain at the economy's long-term rate indefinitely is appropriately valued with the Gordon growth model, not a two-stage DDM. <strong>C:</strong> A company that will never distribute cash to shareholders is worthless, so a DDM is not the appropriate framework.</p>"
+  },
+  {
+    "topic": "Two-stage DDM abrupt transition limitation",
+    "stem": "Which of the following does the source describe as a possible limitation of the two-stage DDM?",
+    "options": [
+      "The model requires a different discount rate for each growth phase.",
+      "The model assumes the dividend growth rate declines linearly over Stage 1.",
+      "The transition between the initial abnormal growth period and the final steady-state growth period is abrupt."
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> A possible limitation of the two-stage model is that the transition between the initial abnormal growth period and the final steady-state growth period is abrupt.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The examples use a single discount rate for all phases; using different rates is optional and practiced by some analysts, not a requirement or a limitation of the model. <strong>B:</strong> A linear decline in the growth rate over Stage 1 is the H-model's assumption, not a limitation of the general two-stage model.</p>"
+  },
+  {
+    "topic": "Multistage DDM selection principle",
+    "stem": "When choosing among multistage dividend discount models such as the two-stage DDM, the H-model, and the three-stage DDM, what principle does the source say should guide the selection?",
+    "options": [
+      "Select the model with the largest number of growth stages, because more stages always produce a more accurate valuation.",
+      "Select the model whose stylized pattern of growth most accurately approximates the analyst's view of the company's future growth.",
+      "Select the model that uses the highest dividend growth rate assumption, because higher growth implies higher value."
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> All of these models represent stylized patterns of growth; the aim is to identify the pattern that most accurately approximates an analyst's view of the company's future growth.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The source presents the models as stylized patterns to be matched to the analyst's view, not ranked by stage count. <strong>C:</strong> Selecting a model based on the highest growth assumption is not supported; the models are chosen to match the expected growth pattern, not to maximize value.</p>"
+  },
+  {
+    "topic": "Selecting the H-model for a gradual decline",
+    "stem": "An analyst expects a company's dividend growth rate to decline gradually over several years from a supernormal rate to a mature, sustainable rate. According to the source, which model is most appropriate for this view of future growth?",
+    "options": [
+      "The general two-stage DDM, because it assumes an abrupt transition from supernormal to mature growth.",
+      "The H-model, because it assumes the dividend growth rate declines continuously from an abnormal rate to the mature rate during Stage 1.",
+      "The Gordon growth model, because it assumes a single stable growth rate from now into the indefinite future."
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The H-model assumes the dividend growth rate declines continuously from an abnormal rate to the mature growth rate during the course of Stage 1, so it best matches a view of gradual decline; the models represent stylized patterns of growth and the analyst selects the pattern that most accurately approximates the view of the company's future growth.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The general two-stage DDM assumes an abrupt transition to mature growth, which does not match a gradual decline. <strong>C:</strong> The Gordon growth model assumes a single stable growth rate, which does not capture a decline from a supernormal to a mature rate.</p>"
+  },
+  {
+    "topic": "Valuing non-dividend-paying, unprofitable companies",
+    "stem": "For a non-dividend-paying company that is also unprofitable, which approach does the source suggest an analyst may prefer over a dividend discount model?",
+    "options": [
+      "A free cash flow or residual income model, because forecasting the company's future dividends would be very difficult.",
+      "The Gordon growth model, because the company will eventually reach a stable mature growth rate.",
+      "A two-stage DDM with the first-stage dividend set to zero, because the DDM still applies when dividends begin later."
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> For non-dividend-paying, unprofitable companies, forecasting future dividends is very difficult, and estimating the timing of dividend initiation and the policy that will be established is also difficult, so the analyst may prefer a free cash flow or residual income model.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The Gordon growth model requires a stable, sustainable growth rate and ongoing dividends, which an unprofitable non-dividend-paying company does not provide. <strong>C:</strong> Although a multistage DDM can set the first-stage dividend to zero, the source notes that for unprofitable non-dividend-paying companies dividend forecasting is very difficult, leading analysts to prefer free cash flow or residual income models instead.</p>"
+  },
+  {
+    "topic": "Terminal value concept in a DDM",
+    "stem": "In a dividend discount model, the terminal value represents:",
+    "options": [
+      "The value at the end of the explicit forecast period that captures all dividends beyond that point",
+      "The present value of dividends paid during the explicit forecast period only",
+      "The total of all dividend payments a company will ever make, undiscounted"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The terminal value is the value estimated at the end of the explicit forecast period that captures all subsequent dividends. In the three-stage DDM example, V7 is the terminal value at Year 7, representing all dividends from Year 8 onward growing at the mature rate of 6.75 percent, and its present value of 196.16 constitutes the overwhelming portion of total estimated value.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The dividends during the explicit forecast period are valued individually and separately from the terminal value; the terminal value captures only the dividends beyond the forecast horizon. <strong>C:</strong> The terminal value is a discounted value at a specific point in time, not an undiscounted sum of all dividends ever paid.</p>"
+  },
+  {
+    "topic": "Terminal value as proportion of total estimated value",
+    "stem": "In the three-stage DDM example with three distinct stages, the present value of the terminal value constitutes approximately what proportion of total estimated value?",
+    "options": [
+      "About 50 percent, roughly equal to the explicit forecast dividends",
+      "About 12 percent, a minor portion of total estimated value",
+      "About 88 percent, the overwhelming portion of total estimated value"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The present value of the terminal value constitutes the overwhelming portion of total estimated value. The source states that the present value of the terminal value of 196.16 constitutes the overwhelming portion, here about 88 percent, of total estimated value (222.82).</p><p>Why the other options are wrong</p><p><strong>A:</strong> The terminal value is not roughly equal to the explicit forecast dividends; it is the dominant component at about 88 percent of total value. <strong>B:</strong> 12 percent is the proportion attributable to the explicit forecast dividends, not the terminal value; the terminal value represents the overwhelming 88 percent.</p>"
+  },
+  {
+    "topic": "Gordon growth approach to terminal value",
+    "stem": "In a multistage DDM, when dividends are assumed to grow at a constant mature rate forever after the explicit forecast period, the terminal value is determined by:",
+    "options": [
+      "Applying the H-model with linearly declining growth",
+      "Applying the Gordon growth model, computing the terminal value as the next period dividend divided by (r minus g)",
+      "Discounting each individual dividend from the terminal date to infinity"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> When dividends grow at a constant mature rate forever after the explicit forecast, the Gordon growth model determines the terminal value. In the source example, V7 equals D7 times (1 plus 0.0675) divided by (0.09 minus 0.0675), which is the Gordon growth formula: terminal value equals next period dividend divided by (r minus g).</p><p>Why the other options are wrong</p><p><strong>A:</strong> The H-model with linearly declining growth is an alternative terminal value approach used when growth declines gradually over a transition period, not when growth is constant in perpetuity. <strong>C:</strong> Discounting each individual dividend to infinity is impractical and is precisely what the Gordon growth terminal value is designed to avoid by summarizing all future dividends in a single value.</p>"
+  },
+  {
+    "topic": "Computing a Gordon growth terminal value",
+    "stem": "An analyst values a stock with a two-stage DDM. The dividend at the end of the explicit forecast period is 2.00, the mature dividend growth rate is 5 percent, and the required return on equity is 10 percent. Using the Gordon growth model, the terminal value at the end of the explicit forecast period is closest to:",
+    "options": [
+      "40.00",
+      "44.00",
+      "42.00"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The Gordon growth terminal value is computed as D(n) times (1 plus g) divided by (r minus g). With a dividend of 2.00, a mature growth rate of 5 percent, and a required return of 10 percent: 2.00 times 1.05 divided by (0.10 minus 0.05) equals 2.10 divided by 0.05 equals 42.00. This follows the same formula the source uses for V7.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 40.00 results from dividing D(n) by (r minus g) without first growing the dividend one year forward, that is, 2.00 divided by 0.05 equals 40.00. <strong>B:</strong> 44.00 results from growing the dividend two years instead of one, effectively using D(n) times (1 plus g) squared divided by (r minus g), which is approximately 2.205 divided by 0.05.</p>"
+  },
+  {
+    "topic": "H-model as a terminal value approach",
+    "stem": "In the three-stage DDM with linearly declining growth in Stage 2, the terminal value for Stages 2 and 3 is determined by:",
+    "options": [
+      "Discounting each dividend in Stages 2 and 3 individually back to the present",
+      "Applying the H-model expression to Stages 2 and 3 together, estimating their combined value at the beginning of Stage 2",
+      "Applying the Gordon growth model to Stage 3 dividends only, with Stage 2 dividends discounted individually"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> In the three-stage DDM with declining growth in Stage 2, the H-model expression is applied to Stages 2 and 3 together to estimate their combined value at the beginning of Stage 2, and this H-value is then discounted back to the present. The source states: apply the H-model expression to the second and third stages to obtain an estimate of their value as of the beginning of the second stage.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The H-model is specifically an approximation that avoids discounting each dividend individually; individual discounting would be the exact but tedious spreadsheet approach. <strong>C:</strong> Applying Gordon growth to Stage 3 only and discounting Stage 2 dividends individually would not reflect the linearly declining growth in Stage 2 that the H-model captures.</p>"
+  },
+  {
+    "topic": "Computing an H-model terminal value",
+    "stem": "An analyst uses an H-model to estimate the terminal value for the second and third stages of a three-stage DDM. At the beginning of Stage 2, the dividend is 1.00, the initial growth rate is 10 percent, the mature growth rate is 5 percent, the required return is 10 percent, and the transition period lasts 10 years (H equals 5). The terminal value at the beginning of Stage 2 is closest to:",
+    "options": [
+      "26.00",
+      "21.00",
+      "31.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The H-model terminal value equals D times (1 plus gL) plus D times H times (gS minus gL), all divided by (r minus gL). With D of 1.00, gS of 10 percent, gL of 5 percent, r of 10 percent, and H of 5: (1.00 times 1.05 plus 1.00 times 5 times 0.05) divided by (0.10 minus 0.05) equals 1.30 divided by 0.05 equals 26.00. This follows the same H-model expression the source uses to compute V5.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 21.00 results from using only the first term of the H-model, the Gordon growth component: 1.00 times 1.05 divided by 0.05 equals 21.00, ignoring the supernormal growth adjustment. <strong>C:</strong> 31.00 results from using H equal to 10 (the full transition period) instead of H equal to 5 (the half-life): (1.05 plus 0.50) divided by 0.05 equals 31.00.</p>"
+  },
+  {
+    "topic": "Present value of a terminal value",
+    "stem": "An analyst estimates a terminal value of 121.00 at the end of Year 2. If the required return on equity is 10 percent, the present value of this terminal value at t equals 0 is closest to:",
+    "options": [
+      "100.00",
+      "110.00",
+      "121.00"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The terminal value must be discounted back to the present to determine its contribution to current value. With a terminal value of 121.00 at the end of Year 2 and a required return of 10 percent: 121.00 divided by (1.10 raised to the power 2) equals 121.00 divided by 1.21 equals 100.00. The source demonstrates this step when it discounts V5 back 5 years at 8 percent to obtain its present value.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 110.00 results from discounting only one year instead of two: 121.00 divided by 1.10 equals 110.00. <strong>C:</strong> 121.00 is the terminal value itself, failing to discount it back to the present at all.</p>"
+  },
+  {
+    "topic": "H-model total value calculation",
+    "stem": "An analyst values a share using the H-model with the following inputs: the current dividend D0 is EUR 4, the initial short-term growth rate gS is 10 percent, the long-term growth rate gL is 4 percent, the required return on equity r is 8 percent, and the high-growth period lasts 10 years (so H = 5). The value per share is closest to:",
+    "options": [
+      "EUR 134",
+      "EUR 140",
+      "EUR 104"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The H-model values a share as V0 = [D0(1+gL) + D0*H*(gS-gL)]/(r-gL), combining a Gordon value at the long-term rate with an adjustment for supernormal growth. With D0 = 4, gS = 10 percent, gL = 4 percent, r = 8 percent, H = 5: V0 = [4(1.04) + 4(5)(0.06)]/(0.08-0.04) = [4.16 + 1.2]/0.04 = 5.36/0.04 = EUR 134.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 140 results from using (1+gS) instead of (1+gL) in the first term: [4(1.10) + 4(5)(0.06)]/0.04 = 5.6/0.04, applying the short-term rate to the perpetuity base. <strong>C:</strong> EUR 104 is only the first term D0(1+gL)/(r-gL) = 4.16/0.04, the Gordon value if growth were always at gL; it omits the supernormal adjustment.</p>"
+  },
+  {
+    "topic": "H-model supernormal growth adjustment component",
+    "stem": "Using the H-model, an analyst has the following inputs: D0 = EUR 8, gS = 12 percent, gL = 4 percent, r = 8 percent, and H = 5 (a 10-year high-growth period). The value of the second term, D0*H*(gS-gL)/(r-gL), which represents the extra value from supernormal growth, is closest to:",
+    "options": [
+      "EUR 80",
+      "EUR 208",
+      "EUR 288"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The H-model's second term, D0*H*(gS-gL)/(r-gL), approximates the extra value from supernormal growth as growth declines linearly from gS to gL over 2H years. With D0 = 8, gS = 12 percent, gL = 4 percent, r = 8 percent, H = 5: the term = 8(5)(0.12-0.04)/(0.08-0.04) = 8(5)(0.08)/0.04 = 3.2/0.04 = EUR 80.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 208 is the first term D0(1+gL)/(r-gL) = 8(1.04)/0.04 = 8.32/0.04, the value if growth were always at the long-term rate; it is not the supernormal adjustment. <strong>C:</strong> EUR 288 is the total H-model value (208 + 80), which sums both terms instead of isolating the second.</p>"
+  },
+  {
+    "topic": "Two-stage DDM total value",
+    "stem": "A company just paid a dividend of EUR 10 (D0 = 10). Dividends are expected to grow at 10 percent for one year and then grow at 5 percent thereafter. The required return on equity is 10 percent. Using the two-stage DDM, the value per share is closest to:",
+    "options": [
+      "EUR 220",
+      "EUR 210",
+      "EUR 231"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The two-stage DDM sums the present value of dividends during the supernormal stage and the present value of the terminal value. D1 = 10(1.10) = 11; the terminal value at t=1 is V1 = D1(1+gL)/(r-gL) = 11(1.05)/(0.10-0.05) = 11.55/0.05 = 231; PV(V1) = 231/1.10 = 210 and PV(D1) = 11/1.10 = 10, so V0 = 10 + 210 = EUR 220.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 210 is only the present value of the terminal value (231/1.10), omitting the PV of the stage-1 dividend (11/1.10 = 10). <strong>C:</strong> EUR 231 is the terminal value V1 at t=1 before discounting back to today, so it ignores the time value of the terminal value.</p>"
+  },
+  {
+    "topic": "Three-stage DDM with declining Stage 2: H-model value at start of Stage 2",
+    "stem": "In a three-stage DDM with a linearly declining growth rate in Stage 2, the dividend at the end of Stage 1 (D5, paid at t=5) is USD 20. Stage 1 grew at gS = 12 percent; growth then declines linearly over 10 years (H = 5) to a mature rate gL = 4 percent. The required return on equity is 8 percent. Using the H-model to value Stages 2 and 3 at the beginning of Stage 2 (V5), the result is closest to:",
+    "options": [
+      "USD 720",
+      "USD 520",
+      "USD 200"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> In a three-stage DDM with linearly declining growth in Stage 2, the H-model values Stages 2 and 3 at the beginning of Stage 2 (t=5): V5 = [D5(1+gL) + D5*H*(gS-gL)]/(r-gL). With D5 = 20, gS = 12 percent, gL = 4 percent, r = 8 percent, H = 5: V5 = [20(1.04) + 20(5)(0.08)]/0.04 = [20.8 + 8]/0.04 = 28.8/0.04 = USD 720.</p><p>Why the other options are wrong</p><p><strong>B:</strong> USD 520 is only the first term D5(1+gL)/(r-gL) = 20.8/0.04, the value if growth were already at the mature rate; it omits the supernormal adjustment. <strong>C:</strong> USD 200 is only the second term D5*H*(gS-gL)/(r-gL) = 8/0.04, the supernormal adjustment alone; it omits the base Gordon value at gL.</p>"
+  },
+  {
+    "topic": "Three-stage DDM stage value composition",
+    "stem": "In a three-stage DDM valuation, the sum of the present values of the Stage 1 dividends is USD 3.0422 and the total estimated value is USD 58.2731. The Stage 1 dividends represent approximately what percentage of total value?",
+    "options": [
+      "approximately 5.2 percent",
+      "approximately 94.8 percent",
+      "approximately 33 percent"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The share of total value from Stage 1 is the sum of the Stage 1 present values divided by the total estimated value: 3.0422/58.2731 = 0.0522, or approximately 5.2 percent. The source confirms that the first stage represents 5.2 percent of total value.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 94.8 percent is the combined Stage 2 and Stage 3 share (100 percent minus 5.2 percent); it inverts the stage-1 share with the stages-2-and-3 share. <strong>C:</strong> 33 percent reflects 5 years divided by (5+10) years, confusing the time length of Stage 1 with its value contribution; value is not proportional to stage length.</p>"
+  },
+  {
+    "topic": "Fair value band from a DDM estimate",
+    "stem": "An analyst's three-stage DDM estimate of a share's value is USD 58.27. The analyst considers any security trading within a band of plus or minus 20 percent of the estimate to be fairly valued. The lower bound of this fair value band is closest to:",
+    "options": [
+      "USD 46.62",
+      "USD 69.92",
+      "USD 11.65"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The fair value band runs from the estimate minus 20 percent to the estimate plus 20 percent. The lower bound is 58.27 minus 0.20 times 58.27 = 58.27 minus 11.654 = USD 46.62, matching the source's lower bound.</p><p>Why the other options are wrong</p><p><strong>B:</strong> USD 69.92 is the upper bound (58.27 + 11.654), confusing the lower bound with the upper bound. <strong>C:</strong> USD 11.65 is the dollar width of the band (20 percent of 58.27), not a bound itself; it must be subtracted from (or added to) the estimate to obtain a bound.</p>"
+  },
+  {
+    "topic": "H-model sensitivity to supernormal growth period and growth gap",
+    "stem": "According to the H-model, all else equal, what is the effect on share value of a longer supernormal growth period (a larger H) and a larger gap between the short-term and long-term growth rates (gS minus gL)?",
+    "options": [
+      "Share value increases",
+      "Share value decreases",
+      "Share value is unchanged"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source states that the longer the supernormal growth period (the larger H, half the supernormal length) and the larger the extra growth rate in the supernormal period (gS minus gL), the higher the share value, all else equal, because both increase the supernormal adjustment term D0*H*(gS-gL)/(r-gL).</p><p>Why the other options are wrong</p><p><strong>B:</strong> This inverts the relationship; the H-model adds value for longer supernormal periods and wider growth gaps, it does not subtract. <strong>C:</strong> H and the growth gap directly enter the second term of the H-model, so changing them changes value; they are not timing-only variables.</p>"
+  },
+  {
+    "topic": "Spreadsheet modeling versus stylized DDMs",
+    "stem": "According to the reading, how does spreadsheet modeling for dividend valuation differ from using stylized DDMs such as the Gordon growth model and multistage models?",
+    "options": [
+      "Spreadsheets require the same stylized dividend growth patterns as the Gordon growth model",
+      "Spreadsheets allow the analyst to use any assumed dividend pattern to value the stock",
+      "Spreadsheets can only be used when dividends follow a constant growth rate forever"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> Stylized DDMs such as the Gordon growth model and multistage models assume specific patterns of dividend growth. Spreadsheet modeling frees the analyst from these stylized patterns, allowing any assumed dividend pattern to be used to value the stock.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The source states that spreadsheets allow any assumed dividend pattern, not the same stylized patterns required by stylized DDMs. <strong>C:</strong> Spreadsheets are not limited to constant-growth dividends; they can accommodate varying dividend patterns such as dividends that change substantially over the forecast period.</p>"
+  },
+  {
+    "topic": "Sensitivity testing with spreadsheet valuation",
+    "stem": "In addition to valuing a stock with any assumed dividend pattern, what does the reading identify as a key use of spreadsheet modeling in dividend valuation?",
+    "options": [
+      "Determining the company's optimal capital structure",
+      "Calculating the company's sustainable growth rate directly from its dividend yield",
+      "Testing the sensitivity of the value to growth and return assumptions"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The source states that an analyst can use any assumed dividend pattern to create a spreadsheet to value the stock and to test sensitivity of the value to growth and return assumptions.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The source does not discuss capital structure optimization in the context of spreadsheet dividend valuation. <strong>B:</strong> The sustainable growth rate is discussed separately as g equals b times ROE, not as something derived from dividend yield in a spreadsheet.</p>"
+  },
+  {
+    "topic": "Terminal value via Gordon growth in spreadsheet valuation",
+    "stem": "In the Yang Co. spreadsheet example, the dividend is 40.00 dollars in Year 7 and is then expected to grow by 5% annually thereafter. With a required rate of return of 12%, the terminal value V7 (value at t = 7 of dividends from t = 8 forward) is computed using the Gordon growth model as V7 = D8 divided by (r minus g). What is V7?",
+    "options": [
+      "600.00 dollars",
+      "800.00 dollars",
+      "571.43 dollars"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> D8 equals D7 times 1.05, which is 40.00 times 1.05 equals 42.00 dollars. The terminal value V7 equals D8 divided by (r minus g), which is 42.00 divided by (0.12 minus 0.05), which is 42.00 divided by 0.07, equals 600.00 dollars.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This incorrectly divides 40.00 by 0.05, using the growth rate as the denominator instead of r minus g of 0.07. <strong>C:</strong> This incorrectly divides 40.00 by 0.07, forgetting to first grow D7 by 5 percent to obtain D8 of 42.00.</p>"
+  },
+  {
+    "topic": "Sustainable growth rate for terminal stage",
+    "stem": "In Example 20, an analyst estimates the sustainable growth rate for the final stage of a multistage dividend discount model. The company's payout ratio is 25% and its ROE is equal to its estimated required return on equity of 9%. Using the expression g equals b times ROE, where b is the earnings retention ratio, what is the estimate of the sustainable dividend growth rate?",
+    "options": [
+      "2.25%",
+      "9.00%",
+      "6.75%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The retention ratio b equals 1 minus the payout ratio, so b equals 1 minus 0.25 equals 0.75. The sustainable growth rate g equals b times ROE, which is 0.75 times 9 percent, equals 6.75 percent.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This incorrectly multiplies the payout ratio of 0.25 by ROE of 9 percent rather than the retention ratio. <strong>B:</strong> This incorrectly uses ROE itself as the growth rate, ignoring the retention ratio entirely.</p>"
+  },
+  {
+    "topic": "Estimating mature-phase ROE for terminal growth",
+    "stem": "When using the sustainable growth expression g equals b times ROE to estimate the mature growth rate, the reading identifies several ways an analyst can estimate the mature-phase ROE. Which of the following is one of these approaches?",
+    "options": [
+      "Setting ROE in the mature phase equal to the median industry ROE",
+      "Setting ROE in the mature phase equal to the risk-free rate",
+      "Setting ROE in the mature phase equal to the company's current dividend yield"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The source identifies three approaches to estimating mature-phase ROE: the DuPont decomposition of ROE based on forecasts for the components of the DuPont expression, setting ROE equal to the required return on equity r, and setting ROE in the mature phase equal to the median industry ROE.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The source does not mention using the risk-free rate as an estimate for mature-phase ROE. <strong>C:</strong> The source does not mention using the company's dividend yield as an estimate for mature-phase ROE.</p>"
+  },
+  {
+    "topic": "Finding required return for spreadsheet models",
+    "stem": "For multistage models and spreadsheet models, the reading states that finding a single equation for the rate of return can be more difficult. What process does the reading describe as generally used to find the required return in these cases?",
+    "options": [
+      "Simply applying the Gordon growth formula r equals D1 over P0 plus g",
+      "A process similar to finding the IRR for a series of varying cash flows, using a computer or trial and error",
+      "Using the sustainable growth formula g equals b times ROE"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The source states that for multistage and spreadsheet models, the process generally used is similar to finding the IRR for a series of varying cash flows, using a computer or trial and error to find the rate of return such that the present value of future expected dividends equals the current stock price.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The Gordon growth formula r equals D1 over P0 plus g applies only to the Gordon growth model, not to spreadsheet models with varying dividends. <strong>C:</strong> The sustainable growth formula estimates the growth rate g, not the required return r.</p>"
+  },
+  {
+    "topic": "Flexibility of spreadsheet cash flow modeling",
+    "stem": "In the concluding remarks on multistage DDMs, what does the reading say about the flexibility of spreadsheet modeling for dividend valuation?",
+    "options": [
+      "Spreadsheets are limited to modeling only two-stage growth patterns",
+      "Spreadsheets can only model dividends that decline at a constant rate",
+      "Using a spreadsheet, an analyst can model an almost limitless variety of cash flow patterns"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The source states that using a spreadsheet, an analyst can model an almost limitless variety of cash flow patterns, going beyond the stylized assumptions of multistage DDMs.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The source states spreadsheets can model an almost limitless variety, not just two-stage patterns. <strong>B:</strong> The source does not limit spreadsheets to declining dividends; they can model any pattern.</p>"
+  },
+  {
+    "topic": "Sustainable growth rate calculation",
+    "stem": "A company has a return on equity of 25% and an earnings retention rate of 60%. According to the expression for the sustainable growth rate, the company's dividend growth rate is:",
+    "options": [
+      "10%",
+      "15%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The sustainable growth rate is g = b × ROE, where b is the earnings retention rate and ROE is the return on equity. With a retention rate of 60% and an ROE of 25%, g = 0.60 × 25% = 15%. This means dividends can grow at 15% annually using only internally generated funds.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Using the dividend payout ratio (40%) instead of the retention ratio (60%) gives 0.40 × 25% = 10%, which is the growth rate if only 40% of earnings were reinvested. <strong>C:</strong> Reporting the ROE of 25% as the growth rate ignores the retention ratio entirely, as if all earnings were reinvested (b = 100%).</p>"
+  },
+  {
+    "topic": "Retention ratio and sustainable growth",
+    "stem": "A mature company has an average return on equity of 8.17% and an average dividend payout ratio of 40%. The company's sustainable growth rate is closest to:",
+    "options": [
+      "4.90%",
+      "8.17%",
+      "3.27%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The retention ratio b = 1 − payout ratio = 1 − 0.40 = 0.60. The sustainable growth rate is g = b × ROE = 0.60 × 8.17% = 4.90%. A company with a 40% payout retains 60% of earnings, and reinvesting that 60% at an 8.17% return produces 4.90% growth.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Reporting the ROE of 8.17% as the growth rate ignores the retention ratio, as if all earnings were reinvested. <strong>C:</strong> Using the payout ratio (40%) instead of the retention ratio (60%) gives 0.40 × 8.17% = 3.27%, which understates growth because it treats the payout portion as if it were reinvested.</p>"
+  },
+  {
+    "topic": "DuPont three-factor decomposition of ROE",
+    "stem": "A company's profit margin is 5%, its total asset turnover is 2.0, and its equity multiplier is 1.5. Using the DuPont three-factor analysis, the company's return on equity is:",
+    "options": [
+      "7.5%",
+      "10.0%",
+      "15.0%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> The DuPont three-factor decomposition expresses ROE as profit margin × asset turnover × equity multiplier. With a profit margin of 5%, an asset turnover of 2.0, and an equity multiplier of 1.5, ROE = 5% × 2.0 × 1.5 = 15.0%. Each factor captures a distinct driver: profitability, efficiency, and leverage.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Computing 5% × 1.5 = 7.5% omits the asset turnover factor, ignoring the company's efficiency in generating sales from assets. <strong>B:</strong> Computing 5% × 2.0 = 10.0% omits the equity multiplier, ignoring the contribution of financial leverage to ROE.</p>"
+  },
+  {
+    "topic": "PRAT model sustainable growth",
+    "stem": "A company has an earnings retention rate of 60%, a profit margin of 5%, an asset turnover of 2.0, and a financial leverage (equity multiplier) of 1.5. Using the PRAT formula, the company's sustainable dividend growth rate is:",
+    "options": [
+      "9.0%",
+      "15.0%",
+      "6.0%"
+    ],
+    "answer": 0,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>A is correct.</strong> The PRAT formula expands g = b × ROE into g = retention × profit margin × asset turnover × financial leverage. With b = 0.60, profit margin = 5%, asset turnover = 2.0, and equity multiplier = 1.5, g = 0.60 × 5% × 2.0 × 1.5 = 9.0%. This decomposes growth into two operating drivers (margin and turnover) and two financial-policy drivers (retention and leverage).</p><p>Why the other options are wrong</p><p><strong>B:</strong> Computing 5% × 2.0 × 1.5 = 15.0% yields the ROE but forgets to multiply by the retention ratio, as if all earnings were reinvested. <strong>C:</strong> Using the payout ratio (40%) instead of the retention ratio (60%) gives 0.40 × 5% × 2.0 × 1.5 = 6.0%, understating growth by treating the payout portion as retained.</p>"
+  },
+  {
+    "topic": "DuPont-based sustainable growth forecast",
+    "stem": "An analyst forecasts a company's mature-phase profit margin at 10.5%, asset turnover at 0.62, and financial leverage at 2.0. The analyst also expects the dividend payout ratio to reach 50%. Based on the DuPont decomposition, the company's sustainable growth rate in the maturity phase is closest to:",
+    "options": [
+      "13.0%",
+      "6.5%",
+      "3.3%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> First, forecast ROE using the DuPont decomposition: ROE = 10.5% × 0.62 × 2.0 = 13.0%. Then apply the sustainable growth rate formula with the retention ratio: b = 1 − 0.50 = 0.50, so g = 0.50 × 13.0% = 6.5%. This two-step approach lets the analyst forecast each DuPont component separately before deriving growth.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Reporting 13.0% stops at the forecast ROE and forgets to multiply by the retention ratio (0.50), treating all earnings as reinvested. <strong>C:</strong> Computing 0.50 × 10.5% × 0.62 = 3.3% omits the financial leverage factor from the DuPont decomposition, understating ROE and thus growth.</p>"
+  },
+  {
+    "topic": "Sustainable growth rate sensitivity analysis",
+    "stem": "An analyst performs a sensitivity analysis on a company's sustainable growth rate, varying the dividend payout ratio from 0% to 10% and the return on equity from 8% to 12%. The range of sustainable growth rates produced by this analysis is:",
+    "options": [
+      "0.0% to 1.2%",
+      "7.2% to 12.0%",
+      "8.0% to 13.3%"
+    ],
+    "answer": 1,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>B is correct.</strong> The sustainable growth rate is g = b × ROE, where b = 1 − payout. With payout ranging from 0% to 10%, retention ranges from 100% to 90%. The minimum g occurs at the lowest retention and lowest ROE: 90% × 8% = 7.2%. The maximum g occurs at the highest retention and highest ROE: 100% × 12% = 12.0%. The range is 7.2% to 12.0%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Using the payout range (0% to 10%) instead of the retention range gives 0% × 12% = 0.0% and 10% × 12% = 1.2%, confusing payout with retention. <strong>C:</strong> Dividing ROE by the retention ratio instead of multiplying gives 8% / 100% = 8.0% and 12% / 90% = 13.3%, inverting the formula relationship.</p>"
+  },
+  {
+    "topic": "Implied payout ratio from sustainable growth",
+    "stem": "An analyst estimates a company's sustainable growth rate at 3.6% and its return on equity at 8.3%. Based on the sustainable growth rate expression g = b × ROE, the company's implied sustainable dividend payout ratio is closest to:",
+    "options": [
+      "43.4%",
+      "44.6%",
+      "56.6%"
+    ],
+    "answer": 2,
+    "explanation": "<h3>First Principles Thinking: core idea</h3><p><strong>C is correct.</strong> From g = b × ROE, solve for the retention ratio: b = g / ROE = 3.6% / 8.3% = 43.4%. The payout ratio = 1 − b = 1 − 43.4% = 56.6%. A company growing at 3.6% with an 8.3% ROE must be retaining 43.4% of earnings and paying out 56.6%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Computing b = g / ROE = 3.6% / 8.3% = 43.4% but misidentifying this retention ratio as the payout ratio. <strong>B:</strong> Making a computational error in the division g / ROE that produces 44.6%, then confusing that incorrect retention figure with the payout ratio.</p>"
+  }
+]
