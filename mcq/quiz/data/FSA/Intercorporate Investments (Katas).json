@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "model": "ChatGPT",
+    "topic": "Basic investment classification",
+    "stem": "An investor owns 15% of an investee and has no significant influence or control. How is the investment most likely classified?",
+    "options": {
+      "A": "An investment in a financial asset",
+      "B": "An investment in an associate",
+      "C": "A business combination"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: follow the influence</h3><p><strong>A is correct.</strong> Classification follows influence and control, not the share certificate alone. With no significant influence or control, the investment sits in the financial-asset bucket. The 15% holding also fits the usual presumption of no significant influence.</p><p>Why the other options are wrong</p><p><strong>B:</strong> An associate requires significant influence, which the stem explicitly removes. <strong>C:</strong> A business combination requires control, which the investor also lacks.</p>"
+  },
+  {
+    "id": 2,
+    "model": "ChatGPT",
+    "topic": "Significant influence",
+    "stem": "A company owns 30% of an investee's voting rights and can exercise significant influence but not control. The investee is most likely classified as:",
+    "options": {
+      "A": "A financial asset with no significant influence",
+      "B": "A controlled subsidiary",
+      "C": "An associate"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: influence without the steering wheel</h3><p><strong>C is correct.</strong> An associate is the middle ground: the investor can shape financial and operating decisions but cannot control them. A 30% voting interest falls inside the usual 20% to 50% significant-influence range, and the stem confirms that influence directly.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This ignores the stated significant influence. <strong>B:</strong> A subsidiary requires control, not merely a meaningful voice.</p>"
+  },
+  {
+    "id": 3,
+    "model": "ChatGPT",
+    "topic": "Joint ventures",
+    "stem": "Two companies sign a contractual arrangement that gives them shared control over an entity. The arrangement is most likely a:",
+    "options": {
+      "A": "Business combination controlled by one company",
+      "B": "Joint venture",
+      "C": "Financial asset with no influence"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: two hands on one wheel</h3><p><strong>B is correct.</strong> A joint venture has two core features: a contractual arrangement and joint control. Both are stated here, so the label follows cleanly.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Control is shared rather than held by one company. <strong>C:</strong> Shared control is much stronger than having no influence.</p>"
+  },
+  {
+    "id": 4,
+    "model": "ChatGPT",
+    "topic": "IFRS 9 amortized cost tests",
+    "stem": "Under IFRS 9, which pair of conditions supports measuring a debt investment at amortized cost?",
+    "options": {
+      "A": "It is held for trading and its cash flows include equity-price exposure",
+      "B": "It is held to collect contractual cash flows, which are solely principal and interest",
+      "C": "It is held to collect dividends and management expects its market price to rise"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: pass both gates</h3><p><strong>B is correct.</strong> Amortized cost has two gates. The business model must be to collect contractual cash flows, and those cash flows must be only principal and interest on principal. Passing one gate is not enough; this option passes both.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Trading and equity-price exposure fail the two-gate test. <strong>C:</strong> Dividends and expected price gains are not the required principal-and-interest cash flows.</p>"
+  },
+  {
+    "id": 5,
+    "model": "ChatGPT",
+    "topic": "Held-for-trading equity investments",
+    "stem": "A held-for-trading equity investment rises in fair value from EUR 100 to EUR 112. Under IFRS 9, how is the EUR 12 gain recognized?",
+    "options": {
+      "A": "EUR 12 in profit or loss",
+      "B": "EUR 12 in other comprehensive income",
+      "C": "No gain because the investment remains at EUR 100 amortized cost"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: trading flows through profit</h3><p><strong>A is correct.</strong> IFRS 9 requires a held-for-trading equity investment to be measured at fair value through profit or loss. The gain is EUR 112 - EUR 100 = EUR 12, and that EUR 12 flows through the income statement.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The FVOCI election is for an equity investment not held for trading. <strong>C:</strong> Equity instruments are not eligible for amortized cost, so keeping the investment at EUR 100 is not permitted.</p>"
+  },
+  {
+    "id": 6,
+    "model": "ChatGPT",
+    "topic": "Equity investments designated at FVOCI",
+    "stem": "A non-trading equity investment designated at FVOCI pays a EUR 3 dividend and rises EUR 12 in fair value. How much is recognized in profit or loss?",
+    "options": {
+      "A": "EUR 15",
+      "B": "EUR 12",
+      "C": "EUR 3"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: dividends enter, fair-value changes stay in OCI</h3><p><strong>C is correct.</strong> For an equity investment using the FVOCI option, only the EUR 3 dividend enters profit or loss. The EUR 12 fair-value rise goes to other comprehensive income, so the two amounts travel through different doors.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 15 wrongly sends both the dividend and fair-value rise through profit or loss. <strong>B:</strong> EUR 12 is the fair-value change that belongs in other comprehensive income.</p>"
+  },
+  {
+    "id": 7,
+    "model": "ChatGPT",
+    "topic": "Reclassification of debt investments",
+    "stem": "Under IFRS 9, reclassification of a debt investment is permitted only when:",
+    "options": {
+      "A": "Management wants to smooth reported profit",
+      "B": "Its market price changes materially",
+      "C": "The business model changes in a way that significantly affects operations"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the purpose must change</h3><p><strong>C is correct.</strong> A debt instrument is reclassified only when the business model for holding the financial assets changes in a way that significantly affects operations. This is expected to be very infrequent; it is a change in purpose, not a reaction to market noise.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Profit smoothing is not a permitted basis for reclassification. <strong>B:</strong> A market-price move does not by itself change the business model.</p>"
+  },
+  {
+    "id": 8,
+    "model": "ChatGPT",
+    "topic": "Equity-method income",
+    "stem": "An investor owns 25% of an associate that reports net income of EUR 80. Ignoring other adjustments, how much equity income does the investor recognize?",
+    "options": {
+      "A": "EUR 80",
+      "B": "EUR 20",
+      "C": "EUR 0 until a dividend is paid"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: take your slice of earnings</h3><p><strong>B is correct.</strong> The equity method recognizes the investor's proportionate share of the associate's earnings. One quarter of EUR 80 is EUR 20. The income is recognized when earned by the associate, not when cash later arrives.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 80 is the associate's entire income, not the investor's 25% share. <strong>C:</strong> Waiting for a dividend confuses earnings with a cash distribution.</p>"
+  },
+  {
+    "id": 9,
+    "model": "ChatGPT",
+    "topic": "Associate dividends",
+    "stem": "An investor owns 25% of an associate that pays total dividends of EUR 12. Under the equity method, how does the investor's carrying amount change?",
+    "options": {
+      "A": "It decreases by EUR 3",
+      "B": "It increases by EUR 3",
+      "C": "It is unchanged, and EUR 3 is recognized as dividend income"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: earnings fill the bucket, dividends scoop cash out</h3><p><strong>A is correct.</strong> The investor receives 25% of EUR 12, or EUR 3. Because the investor already recognizes its share of income as earned, this dividend is a return of capital: cash rises and the investment carrying amount falls by EUR 3.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A distribution removes value from the associate and cannot increase the investment balance. <strong>C:</strong> Calling EUR 3 fresh income would count the same earnings twice and miss the carrying-value reduction.</p>"
+  },
+  {
+    "id": 10,
+    "model": "ChatGPT",
+    "topic": "Equity-method carrying amount",
+    "stem": "An investor buys 25% of an associate for EUR 100. The associate earns EUR 40 and pays total dividends of EUR 8. Ignoring other adjustments, what is the year-end investment balance?",
+    "options": {
+      "A": "EUR 108",
+      "B": "EUR 110",
+      "C": "EUR 102"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: cost plus earnings minus distributions</h3><p><strong>A is correct.</strong> Start at EUR 100. Add the investor's 25% share of EUR 40 income, or EUR 10, then subtract its 25% share of EUR 8 dividends, or EUR 2. The balance is EUR 100 + EUR 10 - EUR 2 = EUR 108.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 110 stops at the intermediate balance and forgets the dividend reduction. <strong>C:</strong> EUR 102 subtracts the associate's full EUR 8 dividend rather than the investor's EUR 2 share.</p>"
+  },
+  {
+    "id": 11,
+    "model": "ChatGPT",
+    "topic": "One-line consolidation",
+    "stem": "Under the equity method, an investment in a joint venture is most likely presented as:",
+    "options": {
+      "A": "The investor's share of every asset, liability, revenue, and expense on separate lines",
+      "B": "Only dividend income, with no investment asset",
+      "C": "One investment line on the balance sheet and one equity-income line on the income statement"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: compress the relationship into two lines</h3><p><strong>C is correct.</strong> The equity method is called one-line consolidation because the investor reports one net investment amount on the balance sheet and one share-of-income amount on the income statement.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Line-by-line inclusion describes proportionate consolidation, not the equity method. <strong>B:</strong> The equity method reports an investment asset and recognizes earnings rather than only dividends.</p>"
+  },
+  {
+    "id": 12,
+    "model": "ChatGPT",
+    "topic": "Amortization of excess purchase price",
+    "stem": "An investor's share of an associate's income is EUR 12. Annual amortization of excess purchase price allocated to equipment is EUR 2. Ignoring other adjustments, equity income is:",
+    "options": {
+      "A": "EUR 14",
+      "B": "EUR 10",
+      "C": "EUR 12"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: remove the extra wear and tear</h3><p><strong>B is correct.</strong> The associate's own accounts do not contain amortization of the investor's excess purchase price. The investor must make that adjustment itself, reducing EUR 12 of its share of income by EUR 2 to report EUR 10.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 14 adds amortization even though amortization reduces income. <strong>C:</strong> EUR 12 is the tempting intermediate amount before the required adjustment.</p>"
+  },
+  {
+    "id": 13,
+    "model": "ChatGPT",
+    "topic": "Unrealized intercompany profit",
+    "stem": "An investor owns 25% of an associate. The associate's income includes EUR 8 of profit on inventory still held by the investor at year-end. How much unrealized profit is eliminated from equity income?",
+    "options": {
+      "A": "EUR 8",
+      "B": "EUR 2",
+      "C": "EUR 0"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: no outsider, no finished profit</h3><p><strong>B is correct.</strong> Profit between affiliates is not confirmed until the inventory is used or sold to a third party. The investor eliminates its 25% share of the EUR 8 unrealized profit: EUR 2.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 8 eliminates the entire associate profit rather than the investor's ownership share. <strong>C:</strong> Zero ignores that the inventory is still inside the affiliated pair at year-end.</p>"
+  },
+  {
+    "id": 14,
+    "model": "ChatGPT",
+    "topic": "Fair value option for equity-method investments",
+    "stem": "Under IFRS, which investor may elect the fair value option for an investment that would otherwise use the equity method?",
+    "options": {
+      "A": "Every corporate investor",
+      "B": "No investor under any circumstances",
+      "C": "A venture capital organization or similar qualifying entity"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: IFRS keeps this door narrow</h3><p><strong>C is correct.</strong> IFRS restricts the fair value option for equity-method investments to venture capital organizations, mutual funds, unit trusts, and similar entities. The election occurs at initial recognition and is irrevocable.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Universal availability describes the broader US GAAP treatment, not IFRS. <strong>B:</strong> IFRS does allow the option, but only for the specified types of investor.</p>"
+  },
+  {
+    "id": 15,
+    "model": "ChatGPT",
+    "topic": "Reversal of equity-method impairment",
+    "stem": "After an equity-method investment is impaired, its recoverable amount later increases. Which treatment is permitted?",
+    "options": {
+      "A": "IFRS may permit reversal, while US GAAP prohibits reversal",
+      "B": "US GAAP may permit reversal, while IFRS prohibits reversal",
+      "C": "Both IFRS and US GAAP always require reversal"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: one rule can unwind, the other locks</h3><p><strong>A is correct.</strong> IFRS permits reversal of a previous impairment loss when the recoverable amount of the net investment later increases, subject to its limit. US GAAP prohibits reversing the impairment even if fair value later rises.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This swaps the two standards. <strong>C:</strong> US GAAP does not require or permit the reversal described.</p>"
+  },
+  {
+    "id": 16,
+    "model": "ChatGPT",
+    "topic": "Direct acquisition costs",
+    "stem": "An acquirer incurs EUR 6 of professional and legal fees for a business combination. Under the acquisition method, how much is expensed as incurred?",
+    "options": {
+      "A": "EUR 0 because EUR 6 is added to consideration transferred",
+      "B": "EUR 0 because EUR 6 is included in goodwill",
+      "C": "EUR 6"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: buying advice is an expense, not part of the business bought</h3><p><strong>C is correct.</strong> Direct combination costs such as professional and legal fees are expensed as incurred, so all EUR 6 goes to expense. The fee buys transaction work, not an identifiable part of the acquiree.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Consideration measures what is given for the acquiree, not the EUR 6 advisory bill. <strong>B:</strong> Goodwill is not a storage box for the EUR 6 transaction fee.</p>"
+  },
+  {
+    "id": 17,
+    "model": "ChatGPT",
+    "topic": "Bargain purchases",
+    "stem": "An acquirer pays EUR 100 for identifiable net assets with a fair value of EUR 120. Under the acquisition method, the EUR 20 difference is most likely recognized as:",
+    "options": {
+      "A": "An immediate gain in profit or loss",
+      "B": "Goodwill",
+      "C": "A gain deferred until the assets are sold"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: paying less than the net assets creates a bargain</h3><p><strong>A is correct.</strong> The acquired identifiable net assets are worth EUR 120, but the acquirer pays only EUR 100. The EUR 20 excess of net-asset fair value over price is a bargain-purchase gain recognized immediately in profit or loss.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Goodwill arises when acquisition value exceeds identifiable net-asset value, the opposite direction. <strong>C:</strong> The bargain-purchase gain is not deferred.</p>"
+  },
+  {
+    "id": 18,
+    "model": "ChatGPT",
+    "topic": "Partial goodwill",
+    "stem": "An acquirer pays EUR 80 for 80% of a company whose identifiable net assets have a fair value of EUR 90. Under IFRS partial goodwill, recognized goodwill is:",
+    "options": {
+      "A": "EUR 72",
+      "B": "EUR 8",
+      "C": "EUR 10"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: compare the price with your share of the net assets</h3><p><strong>B is correct.</strong> Under partial goodwill, first take the acquirer's 80% share of EUR 90 identifiable net assets, which is EUR 72. The acquirer paid EUR 80, so partial goodwill is EUR 80 - EUR 72 = EUR 8.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 72 is the tempting intermediate calculation: the acquirer's share of identifiable net assets, not goodwill. <strong>C:</strong> EUR 10 subtracts the EUR 80 price directly from all EUR 90 of net assets and forgets that only an 80% interest was acquired.</p>"
+  },
+  {
+    "id": 19,
+    "model": "ChatGPT",
+    "topic": "Full versus partial goodwill",
+    "stem": "Under US GAAP, an acquired entity has a total fair value of EUR 100 and identifiable net assets with a fair value of EUR 90. How much full goodwill is recognized?",
+    "options": {
+      "A": "EUR 10",
+      "B": "EUR 90",
+      "C": "EUR 0"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: US GAAP values the whole entity</h3><p><strong>A is correct.</strong> Full goodwill compares the EUR 100 fair value of the whole entity with EUR 90 of identifiable net assets. The difference is EUR 10. US GAAP requires this full-goodwill view.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 90 is the intermediate identifiable-net-assets amount, not goodwill. <strong>C:</strong> Zero forgets the EUR 10 excess of total entity value over identifiable net assets.</p>"
+  },
+  {
+    "id": 20,
+    "model": "ChatGPT",
+    "topic": "Special purpose and variable interest entities",
+    "stem": "A sponsor has little voting ownership in a special purpose entity but is exposed to its variable returns and can influence its financial and operating policies. Under IFRS, the sponsor most likely should:",
+    "options": {
+      "A": "Avoid consolidation because voting ownership is small",
+      "B": "Consolidate the entity because the relationship indicates control",
+      "C": "Report only dividends received from the entity"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: control can hide outside the vote count</h3><p><strong>B is correct.</strong> IFRS looks at the substance of control. The sponsor can influence financial and operating policy and is exposed to variable returns, so small voting ownership does not prevent consolidation.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Voting percentage alone is not decisive for a special purpose entity. <strong>C:</strong> Dividend-only reporting ignores the control relationship and the resulting consolidation requirement.</p>"
+  },
+  {
+    "id": 21,
+    "model": "ChatGPT",
+    "topic": "Equity method versus proportionate consolidation",
+    "stem": "Compared with proportionate consolidation for a joint venture, the equity method produces:",
+    "options": {
+      "A": "Different total income and identical line-item amounts",
+      "B": "Different total net assets and identical ratios",
+      "C": "Identical total income and net assets, but potentially different ratios"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: same net cake, different slicing</h3><p><strong>C is correct.</strong> The equity method compresses the joint venture into net line items, while proportionate consolidation includes shares of assets, liabilities, income, and expenses line by line. Total income and total net assets remain identical, but sales, expenses, assets, and liabilities can differ, so ratios can differ too.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Total income is identical, while line-item amounts can differ. <strong>B:</strong> Total net assets are identical, and the different line items can produce different ratios.</p>"
+  }
+]
