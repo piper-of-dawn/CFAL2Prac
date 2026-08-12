@@ -1,12 +1,11 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "functions": {
     "api/index.py": {
       "includeFiles": "{mcq/**,quiz/**,static/**,flashcard_data/**}"
     }
   },
-  "routes": [
-    { "src": "/favicon.ico", "dest": "static/favicon.ico" },
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "api/index.py" }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/api/index.py" }
   ]
 }
