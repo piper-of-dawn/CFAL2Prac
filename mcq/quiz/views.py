@@ -895,15 +895,25 @@ def home(request):
 
 def play(request, fname):
     # Render the MCQ page for the chosen JSON file within data/
-    base = DATA_DIR.resolve()
-    # Normalize and prevent path traversal
-    target = (base / fname).resolve()
-    if (
-        not str(target).lower().endswith(".json")
-        or not target.exists()
-        or not target.is_file()
-        or not target.is_relative_to(base)
-    ):
+    # Reject traversal lexically, then select only from files discovered below
+    # DATA_DIR. Vercel's packaged files can be listed and opened but may fail
+    # ordinary exists()/is_file() checks in its virtual serverless filesystem.
+    # Vercel's native Django runtime can pass percent escapes through in the
+    # path converter, so decode once before comparing with discovered files.
+    relative = Path(urllib.parse.unquote(fname))
+    invalid_path = relative.is_absolute() or ".." in relative.parts
+    normalized_name = relative.as_posix()
+    target = None
+    if not invalid_path and normalized_name.lower().endswith(".json"):
+        for candidate in DATA_DIR.rglob("*.json"):
+            try:
+                candidate_name = candidate.relative_to(DATA_DIR).as_posix()
+            except ValueError:
+                continue
+            if candidate_name == normalized_name:
+                target = candidate
+                break
+    if target is None:
         # Fallback to home listing if invalid
         return redirect("home")
 
