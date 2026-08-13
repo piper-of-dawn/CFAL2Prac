@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "model": "ChatGPT",
+    "topic": "Defined benefit formula",
+    "stem": "A DB plan pays 1% of final salary for each year of service. An employee's final salary is EUR 100 and service is 20 years. What is the annual benefit?",
+    "options": {
+      "A": "EUR 1",
+      "B": "EUR 20",
+      "C": "EUR 120"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: build the promise one service year at a time</h3><p><strong>B is correct.</strong> First find the benefit earned per service year: 1% of EUR 100 is EUR 1. The employee has 20 service years, so the annual benefit is EUR 1 × 20 = EUR 20. The plan promises the benefit; it does not merely promise a contribution.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 1 is the tempting intermediate result for one service year; it forgets the other 19 years. <strong>C:</strong> EUR 120 adds the EUR 100 salary to the EUR 20 pension benefit, but salary is an input to the formula, not an extra retirement payment.</p>"
+  },
+  {
+    "id": 2,
+    "model": "ChatGPT",
+    "topic": "Defined contribution expense",
+    "stem": "A DC plan requires an employer contribution equal to 5% of an employee's EUR 80 salary. What contribution expense does the employer recognize?",
+    "options": {
+      "A": "EUR 4",
+      "B": "EUR 16",
+      "C": "EUR 76"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: the contribution is the promise</h3><p><strong>A is correct.</strong> In a DC plan, the employer's obligation is the agreed contribution. Five percent of EUR 80 is EUR 4, so the employer recognizes EUR 4 of contribution expense as the employee provides service.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 16 treats 5% as one-fifth; 5% is one-twentieth, so this overstates the contribution fourfold. <strong>C:</strong> EUR 76 is salary after subtracting the contribution, not the employer's contribution expense.</p>"
+  },
+  {
+    "id": 3,
+    "model": "ChatGPT",
+    "topic": "Defined contribution accrued liability",
+    "stem": "Employees have vested in EUR 6 of DC contributions, but the employer has paid only EUR 4 to the plan. What current liability remains?",
+    "options": {
+      "A": "EUR 6",
+      "B": "EUR 4",
+      "C": "EUR 2"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: earned minus settled equals still owed</h3><p><strong>C is correct.</strong> The employees have earned EUR 6, so the employer owes EUR 6. Paying EUR 4 settles that much of the obligation, leaving EUR 6 − EUR 4 = EUR 2 as a current liability for vested but unsettled contributions.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 6 is the full vested contribution before recognizing the EUR 4 settlement. <strong>B:</strong> EUR 4 is the cash already paid, not the amount still owed.</p>"
+  },
+  {
+    "id": 4,
+    "model": "ChatGPT",
+    "topic": "Underfunded status",
+    "stem": "A DB plan has plan assets of EUR 90 and a pension obligation of EUR 100. What appears on the sponsor's balance sheet?",
+    "options": {
+      "A": "A net pension asset of EUR 10",
+      "B": "A net pension liability of EUR 10",
+      "C": "A net pension liability of EUR 100"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: assets minus promise</h3><p><strong>B is correct.</strong> Funded status equals plan assets minus the pension obligation: EUR 90 − EUR 100 = −EUR 10. A negative funded status means the plan is underfunded, so the sponsor reports a EUR 10 net pension liability.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This reverses the subtraction and turns a EUR 10 shortage into an asset. <strong>C:</strong> EUR 100 is the gross obligation; the balance sheet reports the net funded status after considering EUR 90 of plan assets.</p>"
+  },
+  {
+    "id": 5,
+    "model": "ChatGPT",
+    "topic": "Overfunded status",
+    "stem": "A DB plan has plan assets of EUR 120 and a pension obligation of EUR 100. What is its funded status?",
+    "options": {
+      "A": "A net pension asset of EUR 20",
+      "B": "A net pension liability of EUR 20",
+      "C": "A net pension asset of EUR 120"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: what remains after covering the promise</h3><p><strong>A is correct.</strong> Funded status is EUR 120 of plan assets minus the EUR 100 obligation, or positive EUR 20. Positive funded status means an overfunded plan and a net pension asset.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This gets the EUR 20 magnitude right but flips the sign; assets exceed the obligation. <strong>C:</strong> EUR 120 is the gross asset pool, not the net amount after covering the EUR 100 pension promise.</p>"
+  },
+  {
+    "id": 6,
+    "model": "ChatGPT",
+    "topic": "Benefit payments and funded status",
+    "stem": "A DB plan begins with assets of EUR 110 and an obligation of EUR 100. It then pays EUR 10 of benefits from plan assets. What is the funded status immediately after payment?",
+    "options": {
+      "A": "EUR 0",
+      "B": "A net pension asset of EUR 20",
+      "C": "A net pension asset of EUR 10"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the payment drains both sides equally</h3><p><strong>C is correct.</strong> Before payment, funded status is EUR 110 − EUR 100 = EUR 10. Paying EUR 10 reduces assets to EUR 100 and also settles EUR 10 of the obligation, reducing it to EUR 90. The new funded status is still EUR 100 − EUR 90 = EUR 10.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Zero reduces plan assets but forgets that the same payment also reduces the obligation. <strong>B:</strong> EUR 20 reduces the obligation but forgets the equal reduction in plan assets.</p>"
+  },
+  {
+    "id": 7,
+    "model": "ChatGPT",
+    "topic": "IFRS current and past service cost",
+    "stem": "Under IFRS, current employee service increases a DB obligation by EUR 8, and a year-end plan amendment increases benefits earned for prior service by EUR 3. What service cost is recognized in profit or loss?",
+    "options": {
+      "A": "EUR 11",
+      "B": "EUR 8",
+      "C": "EUR 3"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: current work plus a rewritten old promise</h3><p><strong>A is correct.</strong> EUR 8 is current service cost because it comes from service in the current period. EUR 3 is past service cost because a plan amendment changes the obligation tied to prior service. IFRS recognizes both service-cost components as operating expense, so profit or loss receives EUR 8 + EUR 3 = EUR 11.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 8 includes current service but leaves out the immediately recognized EUR 3 past service cost. <strong>C:</strong> EUR 3 captures only the amendment to prior-service benefits and ignores current service.</p>"
+  },
+  {
+    "id": 8,
+    "model": "ChatGPT",
+    "topic": "IFRS net interest expense",
+    "stem": "Under IFRS, a DB plan begins the year with a net pension liability of EUR 20 and a 5% discount rate. What net interest amount is recognized?",
+    "options": {
+      "A": "EUR 5 expense",
+      "B": "EUR 21 expense",
+      "C": "EUR 1 expense"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: time charges interest on the opening deficit</h3><p><strong>C is correct.</strong> IFRS net interest equals the beginning net pension liability multiplied by the discount rate: EUR 20 × 5% = EUR 1. Because the opening position is a liability, the result is net interest expense below operating income.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 5 mistakes the percentage rate for a currency amount. <strong>B:</strong> EUR 21 is the liability after adding interest, not the interest amount recognized for the period.</p>"
+  },
+  {
+    "id": 9,
+    "model": "ChatGPT",
+    "topic": "IFRS net interest income",
+    "stem": "Under IFRS, a DB plan begins with a net pension asset of EUR 30 and a 4% discount rate. What net interest amount is recognized?",
+    "options": {
+      "A": "EUR 1.20 expense",
+      "B": "EUR 1.20 income",
+      "C": "EUR 30 income"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: the sign follows the opening funded position</h3><p><strong>B is correct.</strong> Multiply the beginning net pension asset by the discount rate: EUR 30 × 4% = EUR 1.20. An opening asset produces net interest income; an opening liability would produce expense.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The EUR 1.20 calculation is right, but its sign is wrong because the plan starts with an asset. <strong>C:</strong> EUR 30 is the beginning net pension asset itself, not the period's interest income.</p>"
+  },
+  {
+    "id": 10,
+    "model": "ChatGPT",
+    "topic": "IFRS return remeasurement",
+    "stem": "Under IFRS, beginning plan assets are EUR 100, the discount rate is 4%, and actual return is EUR 7. What plan-asset remeasurement gain is recognized in OCI?",
+    "options": {
+      "A": "EUR 7",
+      "B": "EUR 3",
+      "C": "EUR 4"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: OCI catches the return above the interest assumption</h3><p><strong>B is correct.</strong> The return already embedded in IFRS net interest is EUR 100 × 4% = EUR 4. Actual return is EUR 7, so the extra EUR 7 − EUR 4 = EUR 3 is a remeasurement gain recognized in OCI.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 7 is total actual return and fails to remove the EUR 4 already included in net interest. <strong>C:</strong> EUR 4 is the interest-based return already reflected in net interest, not the remeasurement.</p>"
+  },
+  {
+    "id": 11,
+    "model": "ChatGPT",
+    "topic": "IFRS pension cost in profit or loss",
+    "stem": "Under IFRS, service cost is EUR 6, the beginning net pension liability is EUR 20, the discount rate is 5%, and the employer contributes EUR 10. What total pension cost enters profit or loss?",
+    "options": {
+      "A": "EUR 6",
+      "B": "EUR 16",
+      "C": "EUR 7"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: expense follows service and time, not the cash deposit</h3><p><strong>C is correct.</strong> Profit or loss includes EUR 6 service cost plus net interest expense of EUR 20 × 5% = EUR 1. Total pension cost in profit or loss is EUR 7. The EUR 10 contribution is a cash transfer to plan assets, not pension expense.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 6 stops after service cost and omits EUR 1 of net interest expense. <strong>B:</strong> EUR 16 adds the EUR 10 cash contribution to service cost and also misses the accrual-based net interest component.</p>"
+  },
+  {
+    "id": 12,
+    "model": "ChatGPT",
+    "topic": "Past service cost under IFRS and US GAAP",
+    "stem": "A DB plan amendment increases benefits for employee service completed in prior years. Which treatment is most accurate?",
+    "options": {
+      "A": "IFRS recognizes past service cost in profit or loss; US GAAP initially recognizes it in OCI and later amortizes it to profit or loss",
+      "B": "IFRS initially recognizes it in OCI; US GAAP recognizes it immediately in profit or loss",
+      "C": "Both IFRS and US GAAP defer it permanently outside profit or loss"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: the same rewritten promise takes two reporting routes</h3><p><strong>A is correct.</strong> A plan amendment affecting benefits earned through prior service creates past service cost. IFRS treats it as service cost and recognizes it in profit or loss. US GAAP places it in OCI when the amendment occurs, then amortizes it into pension cost over the affected employees' average service lives.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This reverses the two standards: immediate profit-or-loss recognition belongs to IFRS, while initial OCI recognition belongs to US GAAP. <strong>C:</strong> US GAAP subsequently amortizes the amount into profit or loss, so the cost is not parked outside earnings forever.</p>"
+  },
+  {
+    "id": 13,
+    "model": "ChatGPT",
+    "topic": "US GAAP interest cost",
+    "stem": "Under US GAAP, beginning pension obligation is EUR 80, beginning plan assets are EUR 60, and the discount rate is 5%. What gross interest cost is recognized?",
+    "options": {
+      "A": "EUR 1",
+      "B": "EUR 4",
+      "C": "EUR 3"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: US GAAP applies interest to the gross promise</h3><p><strong>B is correct.</strong> US GAAP interest cost equals the beginning pension obligation multiplied by the discount rate: EUR 80 × 5% = EUR 4. Unlike IFRS net interest, this calculation does not begin with the net funded position.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 1 applies 5% to the EUR 20 net liability, which is the IFRS net-interest instinct. <strong>C:</strong> EUR 3 applies 5% to EUR 60 of plan assets; that base belongs to the separate expected-return calculation.</p>"
+  },
+  {
+    "id": 14,
+    "model": "ChatGPT",
+    "topic": "US GAAP expected return",
+    "stem": "Under US GAAP, beginning plan assets are EUR 50, the expected return is 8%, and actual return is EUR 6. What expected return offsets pension cost in earnings?",
+    "options": {
+      "A": "EUR 6",
+      "B": "EUR 8",
+      "C": "EUR 4"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: earnings use the expectation, not the scoreboard</h3><p><strong>C is correct.</strong> US GAAP uses beginning plan assets multiplied by the expected return: EUR 50 × 8% = EUR 4. That expected EUR 4 offsets pension cost in earnings. The difference between actual and expected return is handled separately.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 6 is actual return, not the expected amount used as the earnings offset. <strong>B:</strong> EUR 8 mistakes the 8% rate for EUR 8 of return.</p>"
+  },
+  {
+    "id": 15,
+    "model": "ChatGPT",
+    "topic": "US GAAP periodic pension cost",
+    "stem": "Under US GAAP, current service cost is EUR 5, interest cost is EUR 4, expected return on plan assets is EUR 3, and past service cost amortization is EUR 1. With no other components, what is periodic pension cost?",
+    "options": {
+      "A": "EUR 7",
+      "B": "EUR 6",
+      "C": "EUR 13"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: add costs, subtract the expected asset return</h3><p><strong>A is correct.</strong> US GAAP periodic pension cost is current service EUR 5 + interest cost EUR 4 − expected return EUR 3 + past service cost amortization EUR 1 = EUR 7. The expected return is an offset, so its sign is negative in the calculation.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 6 stops before adding EUR 1 of past service cost amortization. <strong>C:</strong> EUR 13 adds the EUR 3 expected return instead of subtracting it as an earnings offset.</p>"
+  },
+  {
+    "id": 16,
+    "model": "ChatGPT",
+    "topic": "US GAAP corridor amortization",
+    "stem": "Under the US GAAP corridor approach, beginning unrecognized loss is EUR 18, pension obligation is EUR 100, plan assets are EUR 120, and average remaining service life is 3 years. What loss amortization enters pension cost?",
+    "options": {
+      "A": "EUR 6",
+      "B": "EUR 4",
+      "C": "EUR 2"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: build the corridor, then spread only the overflow</h3><p><strong>C is correct.</strong> Use 10% of the greater opening amount. Plan assets of EUR 120 exceed the EUR 100 obligation, so the corridor is EUR 12. The EUR 18 loss exceeds it by EUR 6, and only that excess is amortized: EUR 6 ÷ 3 years = EUR 2.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 6 is the excess outside the corridor before spreading it over the three-year service life. <strong>B:</strong> EUR 4 divides the EUR 12 corridor itself by three years; the corridor is the protected band, while only the EUR 6 above it is amortized.</p>"
+  },
+  {
+    "id": 17,
+    "model": "ChatGPT",
+    "topic": "DB plan contributions and cash flow",
+    "stem": "A DB sponsor reports service cost of EUR 7 and net interest expense of EUR 1, then contributes EUR 12 cash to the plan. What operating cash outflow arises from the DB plan?",
+    "options": {
+      "A": "EUR 8",
+      "B": "EUR 12",
+      "C": "EUR 7"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: the income statement measures cost; cash flow follows the cheque</h3><p><strong>B is correct.</strong> The statement of cash flows reports the employer's actual plan contribution, so operating cash outflow is EUR 12. Service cost and net interest are accrual components of pension expense, not the cash amount transferred to the pension trust.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 8 is service cost plus net interest expense, the profit-or-loss amount rather than cash paid. <strong>C:</strong> EUR 7 is only service cost and ignores both net interest and, crucially, the actual EUR 12 contribution.</p>"
+  },
+  {
+    "id": 18,
+    "model": "ChatGPT",
+    "topic": "DB funded-status roll-forward",
+    "stem": "A DB plan starts with assets of EUR 80 and an obligation of EUR 100. During the year it has EUR 4 actual return, EUR 10 contributions, EUR 6 service cost, EUR 5 interest cost, and EUR 8 benefits paid. With no other changes, what is ending funded status?",
+    "options": {
+      "A": "A net pension liability of EUR 17",
+      "B": "A net pension liability of EUR 25",
+      "C": "A net pension liability of EUR 6"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: roll each side forward, then net them</h3><p><strong>A is correct.</strong> Ending assets are EUR 80 + EUR 4 return + EUR 10 contribution − EUR 8 benefits = EUR 86. Ending obligation is EUR 100 + EUR 6 service + EUR 5 interest − EUR 8 benefits = EUR 103. Funded status is EUR 86 − EUR 103 = −EUR 17, a liability. Notice that benefits reduce both sides equally.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 25 subtracts the EUR 8 benefit payment from assets but forgets to reduce the obligation by the same EUR 8. <strong>C:</strong> EUR 6 adjusts the opening EUR 20 deficit for EUR 4 return and EUR 10 contributions but forgets that service and interest add EUR 11 to the obligation.</p>"
+  },
+  {
+    "id": 19,
+    "model": "ChatGPT",
+    "topic": "Underfunded plan in valuation",
+    "stem": "Enterprise value is EUR 200 and an underfunded DB plan creates a EUR 20 net pension liability. Ignoring all other bridge items, what equity value should an analyst estimate?",
+    "options": {
+      "A": "EUR 220",
+      "B": "EUR 200",
+      "C": "EUR 180"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the pension deficit stands in the debt queue</h3><p><strong>C is correct.</strong> An underfunded plan is an obligation of the company and is treated like debt in the bridge from enterprise value to equity value. Deduct the EUR 20 net pension liability from EUR 200 enterprise value: EUR 180 remains for equity.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 220 adds a liability as though it were surplus cash. <strong>B:</strong> EUR 200 ignores a funded deficit that the company remains obligated to cover.</p>"
+  },
+  {
+    "id": 20,
+    "model": "ChatGPT",
+    "topic": "DB plan modeling materiality",
+    "stem": "A closed DB plan has a net pension liability of EUR 4 and the issuer's equity market capitalization is EUR 100. Which modeling approach is most consistent with the curriculum?",
+    "options": {
+      "A": "Always build a detailed DB forecast because any deficit is material",
+      "B": "A detailed forecast may be unnecessary because the liability is only 4% of market capitalization and the plan is closed",
+      "C": "Add EUR 4 to equity value because a closed plan converts the liability into an asset"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: spend modeling effort where the pension can move the investment case</h3><p><strong>B is correct.</strong> EUR 4 divided by EUR 100 is 4%. The curriculum notes that detailed forecasts may be unnecessary when the net pension liability is no more than 5% of market capitalization, especially for a closed or frozen plan. This plan meets both signals.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The curriculum explicitly allows a lighter approach for a small, well-funded, closed or frozen plan. <strong>C:</strong> Closing a plan stops new entrants; it does not reverse a EUR 4 liability into an asset.</p>"
+  },
+  {
+    "id": 21,
+    "model": "ChatGPT",
+    "topic": "DB service cost in discounted cash flow valuation",
+    "stem": "A DCF forecast includes EUR 6 of future DB service cost in operating expense and EUR 2 of net interest expense below operating income. The net pension liability is deducted in the enterprise-to-equity bridge. Which treatment is most accurate?",
+    "options": {
+      "A": "Leave EUR 6 service cost deducted from free cash flow and exclude EUR 2 net interest from the DCF",
+      "B": "Add back both EUR 6 service cost and EUR 2 net interest because neither is the current contribution",
+      "C": "Leave both EUR 6 service cost and EUR 2 net interest in free cash flow"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: pay once for future work and once for the existing deficit</h3><p><strong>A is correct.</strong> Future service cost is real compensation earned by employees, so the EUR 6 remains deducted in free cash flow even though it is non-cash in the current period. Net interest is excluded from the DCF because it unwinds the discount on the obligation, while the present value of the funded deficit is already deducted in the enterprise-to-equity bridge.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Adding back service cost treats employee compensation as free and overstates free cash flow. <strong>C:</strong> Keeping net interest in free cash flow and also deducting the net pension liability counts the existing funded deficit twice.</p>"
+  }
+]
