@@ -1,0 +1,366 @@
+[
+  {
+    "id": 1,
+    "model": "ChatGPT",
+    "topic": "Risk-weighted assets",
+    "stem": "A bank has EUR 20 of cash with a 0% risk weight, EUR 80 of corporate loans with a 100% risk weight, and EUR 10 of loans more than 90 days past due with a 150% risk weight. What are the bank's risk-weighted assets?",
+    "options": {
+      "A": "EUR 90",
+      "B": "EUR 95",
+      "C": "EUR 110"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: weight each asset by its risk</h3><p><strong>B is correct.</strong> Risk-weighted assets equal the sum of each asset amount multiplied by its risk weight. Cash contributes EUR 20 × 0% = EUR 0, corporate loans contribute EUR 80 × 100% = EUR 80, and past-due loans contribute EUR 10 × 150% = EUR 15. Total risk-weighted assets are therefore EUR 0 + EUR 80 + EUR 15 = EUR 95.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 90 adds the two loan balances without applying the 150% risk weight to the past-due loans. <strong>C:</strong> EUR 110 is the bank's unweighted total assets; it incorrectly gives cash the same weight as the loans.</p>"
+  },
+  {
+    "id": 2,
+    "model": "ChatGPT",
+    "topic": "Common Equity Tier 1 ratio",
+    "stem": "A bank reports EUR 9 of Common Equity Tier 1 capital, EUR 12 of total Tier 1 capital, EUR 200 of risk-weighted assets, and EUR 300 of total assets. What is its Common Equity Tier 1 capital ratio?",
+    "options": {
+      "A": "3.0%",
+      "B": "4.5%",
+      "C": "6.0%"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: match the capital layer to risk-weighted assets</h3><p><strong>B is correct.</strong> The Common Equity Tier 1 ratio uses Common Equity Tier 1 capital in the numerator and risk-weighted assets in the denominator. EUR 9 ÷ EUR 200 = 4.5%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 3.0% divides EUR 9 by EUR 300 of total assets, but regulatory capital ratios use risk-weighted assets. <strong>C:</strong> 6.0% divides total Tier 1 capital of EUR 12 by EUR 200; that is the total Tier 1 ratio, not the Common Equity Tier 1 ratio.</p>"
+  },
+  {
+    "id": 3,
+    "model": "ChatGPT",
+    "topic": "Total Tier 1 capital ratio",
+    "stem": "A bank has EUR 10 of Common Equity Tier 1 capital, EUR 2 of Other Tier 1 capital, and EUR 200 of risk-weighted assets. What is its total Tier 1 capital ratio?",
+    "options": {
+      "A": "1%",
+      "B": "5%",
+      "C": "6%"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: assemble Tier 1 before dividing</h3><p><strong>C is correct.</strong> Total Tier 1 capital combines Common Equity Tier 1 capital and Other Tier 1 capital. The numerator is EUR 10 + EUR 2 = EUR 12. Dividing EUR 12 by EUR 200 of risk-weighted assets gives 6%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 1% uses only the EUR 2 of Other Tier 1 capital and leaves out Common Equity Tier 1 capital. <strong>B:</strong> 5% uses only the EUR 10 of Common Equity Tier 1 capital and leaves out Other Tier 1 capital.</p>"
+  },
+  {
+    "id": 4,
+    "model": "ChatGPT",
+    "topic": "Total capital ratio",
+    "stem": "A bank has EUR 12 of total Tier 1 capital, EUR 4 of Tier 2 capital, and EUR 200 of risk-weighted assets. What is its total capital ratio?",
+    "options": {
+      "A": "8%",
+      "B": "6%",
+      "C": "2%"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: total capital uses both tiers</h3><p><strong>A is correct.</strong> Total capital equals total Tier 1 capital plus Tier 2 capital. EUR 12 + EUR 4 = EUR 16, and EUR 16 ÷ EUR 200 of risk-weighted assets = 8%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 6% uses only the EUR 12 of Tier 1 capital and omits Tier 2 capital. <strong>C:</strong> 2% uses only the EUR 4 of Tier 2 capital and omits Tier 1 capital.</p>"
+  },
+  {
+    "id": 5,
+    "model": "ChatGPT",
+    "topic": "Common Equity Tier 1 components",
+    "stem": "Which item is included in Common Equity Tier 1 capital?",
+    "options": {
+      "A": "An instrument subordinate to depositors with an original maturity of five years",
+      "B": "An instrument with no fixed maturity whose payments are fully at the bank's discretion",
+      "C": "Retained earnings"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: start with the most loss-absorbing capital</h3><p><strong>C is correct.</strong> Common Equity Tier 1 capital includes common stock, related issuance surplus, retained earnings, accumulated other comprehensive income, and specified adjustments. Retained earnings therefore belong in Common Equity Tier 1 capital.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Subordination plus an original minimum maturity of five years describes a Tier 2 instrument. <strong>B:</strong> No fixed maturity and fully discretionary dividend or interest payments are criteria for an Other Tier 1 instrument.</p>"
+  },
+  {
+    "id": 6,
+    "model": "ChatGPT",
+    "topic": "Other Tier 1 capital criteria",
+    "stem": "Which feature is consistent with an instrument qualifying as Other Tier 1 capital?",
+    "options": {
+      "A": "It has no fixed maturity, and dividend or interest payments are fully at the bank's discretion",
+      "B": "It has an original minimum maturity of five years",
+      "C": "It ranks ahead of deposits, and its interest payments are mandatory"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: Tier 1 must not force the bank's hand</h3><p><strong>A is correct.</strong> An Other Tier 1 instrument must meet criteria that include being subordinate to deposits and other debt obligations, having no fixed maturity, and leaving dividend or interest payments totally at the bank's discretion.</p><p>Why the other options are wrong</p><p><strong>B:</strong> An original minimum maturity of five years is a criterion associated with Tier 2 capital. <strong>C:</strong> Other Tier 1 instruments are subordinate to deposits and other debt obligations, and their dividend or interest payments cannot be mandatory.</p>"
+  },
+  {
+    "id": 7,
+    "model": "ChatGPT",
+    "topic": "Tier 2 capital criteria",
+    "stem": "Which statement best describes an instrument included in Tier 2 capital?",
+    "options": {
+      "A": "It has no fixed maturity, and all dividend or interest payments are fully discretionary",
+      "B": "It is subordinate to depositors and general creditors and has an original minimum maturity of five years",
+      "C": "It consists of common stock and retained earnings"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: Tier 2 is subordinated capital with a maturity floor</h3><p><strong>B is correct.</strong> Tier 2 capital includes instruments that are subordinate to depositors and the bank's general creditors and have an original minimum maturity of five years, along with meeting other requirements.</p><p>Why the other options are wrong</p><p><strong>A:</strong> No fixed maturity and fully discretionary dividend or interest payments are criteria for Other Tier 1 capital. <strong>C:</strong> Common stock and retained earnings are components of Common Equity Tier 1 capital, not Tier 2 capital.</p>"
+  },
+  {
+    "id": 8,
+    "model": "ChatGPT",
+    "topic": "Common stock issuance surplus",
+    "stem": "A bank reports common stock and issuance surplus related to that common stock. Which classification is correct?",
+    "options": {
+      "A": "Include the common stock in Common Equity Tier 1, but include the related issuance surplus in Other Tier 1",
+      "B": "Include the common stock in Common Equity Tier 1, but exclude the related issuance surplus from Tier 1 capital",
+      "C": "Include both the common stock and its related issuance surplus in Common Equity Tier 1"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: keep common-stock capital together</h3><p><strong>C is correct.</strong> Common Equity Tier 1 capital includes common stock and issuance surplus related to common stock. Both items therefore enter the same Common Equity Tier 1 layer.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The issuance surplus related to common stock belongs in Common Equity Tier 1, not Other Tier 1. <strong>B:</strong> The related issuance surplus is an explicit Common Equity Tier 1 inclusion, so excluding it understates Common Equity Tier 1 capital.</p>"
+  },
+  {
+    "id": 9,
+    "model": "ChatGPT",
+    "topic": "Retained earnings and accumulated OCI",
+    "stem": "A bank is classifying retained earnings and accumulated other comprehensive income. Which treatment is correct?",
+    "options": {
+      "A": "Include both items in Common Equity Tier 1 capital",
+      "B": "Include retained earnings in Common Equity Tier 1, but classify accumulated other comprehensive income as Other Tier 1",
+      "C": "Include accumulated other comprehensive income in Common Equity Tier 1, but classify retained earnings as Tier 2"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: both accumulated balances sit in common equity</h3><p><strong>A is correct.</strong> Common Equity Tier 1 capital includes both retained earnings and accumulated other comprehensive income. Neither item needs to be shifted into another capital tier.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Accumulated other comprehensive income is itself a Common Equity Tier 1 component, not an Other Tier 1 instrument. <strong>C:</strong> Retained earnings are included in Common Equity Tier 1, not Tier 2.</p>"
+  },
+  {
+    "id": 10,
+    "model": "ChatGPT",
+    "topic": "Intangible asset deduction",
+    "stem": "When determining Common Equity Tier 1 capital, how should a bank treat its intangible assets?",
+    "options": {
+      "A": "Include them because recognized assets strengthen the Common Equity Tier 1 base",
+      "B": "Deduct them as an adjustment to Common Equity Tier 1 capital",
+      "C": "Reclassify them from Common Equity Tier 1 to Other Tier 1 without reducing total Tier 1 capital"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: an accounting asset can still be a capital deduction</h3><p><strong>B is correct.</strong> Common Equity Tier 1 includes specified adjustments, including the deduction of intangible assets. The bank therefore subtracts intangible assets when determining Common Equity Tier 1 capital.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Recognition as an asset does not make an intangible asset an inclusion in Common Equity Tier 1; the required treatment is a deduction. <strong>C:</strong> The adjustment reduces Common Equity Tier 1 rather than moving the intangible asset into Other Tier 1.</p>"
+  },
+  {
+    "id": 11,
+    "model": "ChatGPT",
+    "topic": "Deferred tax asset deduction",
+    "stem": "When determining Common Equity Tier 1 capital, how should a bank treat its deferred tax assets?",
+    "options": {
+      "A": "Include them because they represent potential future tax benefits",
+      "B": "Leave Common Equity Tier 1 unchanged and deduct them only from Tier 2 capital",
+      "C": "Deduct them as an adjustment to Common Equity Tier 1 capital"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: future tax benefits do not stay in the core capital measure</h3><p><strong>C is correct.</strong> Common Equity Tier 1 includes specified adjustments, including the deduction of deferred tax assets. The bank therefore subtracts deferred tax assets when determining Common Equity Tier 1 capital.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The required Common Equity Tier 1 treatment is a deduction, even though the amount is reported as an asset. <strong>B:</strong> Deferred tax assets are identified as a Common Equity Tier 1 deduction, not as an adjustment made only to Tier 2.</p>"
+  },
+  {
+    "id": 12,
+    "model": "ChatGPT",
+    "topic": "Other Tier 1 subordination",
+    "stem": "Three otherwise identical bank instruments differ only in payment priority. Which one meets the stated subordination criterion for Other Tier 1 capital?",
+    "options": {
+      "A": "The instrument is subordinate to deposits and other debt obligations",
+      "B": "The instrument ranks ahead of deposits but is subordinate to the bank's other debt obligations",
+      "C": "The instrument ranks equally with deposits but behind the bank's other debt obligations"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: Other Tier 1 stands behind ordinary bank obligations</h3><p><strong>A is correct.</strong> One criterion for an Other Tier 1 instrument is that it must be subordinate to obligations such as deposits and other debt obligations. It therefore cannot rank ahead of or equally with deposits.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Ranking ahead of deposits fails the required subordination to deposits. <strong>C:</strong> Ranking equally with deposits also fails the criterion because the instrument must be subordinate to deposits.</p>"
+  },
+  {
+    "id": 13,
+    "model": "ChatGPT",
+    "topic": "Other Tier 1 maturity",
+    "stem": "Three otherwise identical subordinated bank instruments differ only in maturity. Which one meets the stated maturity criterion for Other Tier 1 capital?",
+    "options": {
+      "A": "The instrument has no fixed maturity",
+      "B": "The instrument has a five-year maturity that the bank may renew",
+      "C": "The instrument has a ten-year maturity and cannot be redeemed early"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: a long maturity is still a maturity</h3><p><strong>A is correct.</strong> An Other Tier 1 instrument must not have a fixed maturity. An instrument with no fixed maturity meets this specific criterion.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A renewable five-year term still gives the instrument a fixed maturity; five years is instead the stated original minimum maturity associated with Tier 2 instruments. <strong>C:</strong> Ten years may sound long, but it is still a fixed maturity and therefore fails the Other Tier 1 criterion.</p>"
+  },
+  {
+    "id": 14,
+    "model": "ChatGPT",
+    "topic": "Other Tier 1 payment discretion",
+    "stem": "Three otherwise identical subordinated instruments have no fixed maturity but differ in their payment terms. Which one meets the stated payment criterion for Other Tier 1 capital?",
+    "options": {
+      "A": "Interest must be paid whenever the bank reports a profit",
+      "B": "Every dividend or interest payment is totally at the bank's discretion",
+      "C": "The bank may defer interest, but the accumulated interest must be paid later"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: discretion must cover every payment</h3><p><strong>B is correct.</strong> An Other Tier 1 instrument cannot require any dividend or interest payment that is not totally at the bank's discretion. Full discretion over every such payment meets this criterion.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A payment triggered by profit is not totally at the bank's discretion. <strong>C:</strong> Deferral alone is insufficient when the accumulated payment later becomes mandatory; that future payment is not totally discretionary.</p>"
+  },
+  {
+    "id": 15,
+    "model": "ChatGPT",
+    "topic": "Scope of asset quality",
+    "stem": "Which assessment best captures a bank's asset quality?",
+    "options": {
+      "A": "Only the current credit risk in the bank's loan balances",
+      "B": "Only the mix of financial assets shown on the balance sheet",
+      "C": "Existing and potential credit risk plus the processes used to generate and manage assets"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: asset quality is both the assets and the process behind them</h3><p><strong>C is correct.</strong> Asset quality concerns existing and potential credit risk, primarily in financial assets, and extends beyond asset composition to the strength of the risk management processes used to generate and manage those assets.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This excludes potential credit risk and narrows the assessment to loans alone. <strong>B:</strong> Asset composition matters, but the assessment also includes how the assets are generated and managed.</p>"
+  },
+  {
+    "id": 16,
+    "model": "ChatGPT",
+    "topic": "Loans net of loss allowances",
+    "stem": "A bank has gross loans of EUR 100 and an allowance for loan losses of EUR 4. At what amount are the loans shown on the balance sheet?",
+    "options": {
+      "A": "EUR 96",
+      "B": "EUR 100",
+      "C": "EUR 104"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: the allowance is deducted from gross loans</h3><p><strong>A is correct.</strong> Loans are measured at amortized cost and shown net of the allowance for loan losses. EUR 100 minus EUR 4 equals a reported loan amount of EUR 96.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 100 is the gross loan balance and ignores the allowance. <strong>C:</strong> EUR 104 adds the allowance even though the allowance reduces the reported loan amount.</p>"
+  },
+  {
+    "id": 17,
+    "model": "ChatGPT",
+    "topic": "Loan asset quality drivers",
+    "stem": "For loans reported on a bank's balance sheet, asset quality depends most directly on which pair?",
+    "options": {
+      "A": "Borrower creditworthiness and the gross amount of loans before any allowance",
+      "B": "Borrower creditworthiness and the adequacy of adjustments for expected loan losses",
+      "C": "The contractual interest rate and the amount of cash held by the bank"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: judge both repayment ability and the loss adjustment</h3><p><strong>B is correct.</strong> Loan asset quality depends on the creditworthiness of borrowers and whether adjustments for expected loan losses are adequate. The two assessments work together because the reported loans are net of loss allowances.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The gross loan balance does not address whether expected losses have been adequately recognized. <strong>C:</strong> The loan's rate and the bank's cash balance do not replace the required borrower-credit and expected-loss assessments.</p>"
+  },
+  {
+    "id": 18,
+    "model": "ChatGPT",
+    "topic": "IFRS financial asset classification",
+    "stem": "Under IFRS, which two factors determine the classification of a financial asset?",
+    "options": {
+      "A": "The asset's original maturity and the bank's capital ratio",
+      "B": "The borrower's credit rating and whether the asset is past due",
+      "C": "The business model for managing the asset and the asset's contractual cash flows"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: classification follows management intent and cash-flow terms</h3><p><strong>C is correct.</strong> Under IFRS, financial asset classification depends on the company's business model for managing the asset and on the contractual cash flows of the asset.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Original maturity and a bank-wide capital ratio are not the stated classification pair. <strong>B:</strong> Credit quality is important to asset analysis, but borrower rating and past-due status are not the two IFRS classification tests stated here.</p>"
+  },
+  {
+    "id": 19,
+    "model": "ChatGPT",
+    "topic": "IFRS financial asset categories",
+    "stem": "Which set contains only the three IFRS financial asset measurement categories?",
+    "options": {
+      "A": "Amortized cost, fair value through OCI, and fair value through profit and loss",
+      "B": "Held to maturity, trading, and available for sale",
+      "C": "Amortized cost, available for sale, and fair value through profit and loss"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: keep the IFRS labels together</h3><p><strong>A is correct.</strong> The three IFRS categories are amortized cost, fair value through other comprehensive income, and fair value through profit and loss.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Held to maturity, trading, and available for sale are the US GAAP categories stated for debt securities. <strong>C:</strong> This mixes two IFRS labels with the US GAAP available-for-sale label.</p>"
+  },
+  {
+    "id": 20,
+    "model": "ChatGPT",
+    "topic": "US GAAP equity investment measurement",
+    "stem": "A US GAAP equity investment is neither accounted for under the equity method nor consolidated, and its fair value is readily determinable. How is it generally measured?",
+    "options": {
+      "A": "At amortized cost, with changes reported in other comprehensive income",
+      "B": "At fair value, with changes recognized in net income",
+      "C": "At cost minus impairment, even though fair value is readily determinable"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: a readily valued US GAAP equity investment runs through income</h3><p><strong>B is correct.</strong> Under US GAAP, an equity investment outside the equity-method and consolidation exceptions is measured at fair value, with changes in fair value recognized in net income.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Amortized cost is not the stated treatment for this equity investment. <strong>C:</strong> Cost minus impairment is an exception for an equity investment without a readily determinable fair value, which contradicts the stem.</p>"
+  },
+  {
+    "id": 21,
+    "model": "ChatGPT",
+    "topic": "US GAAP debt security categories",
+    "stem": "Under US GAAP, which debt security category is measured at amortized cost?",
+    "options": {
+      "A": "Trading",
+      "B": "Available for sale",
+      "C": "Held to maturity"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: holding debt to maturity points to amortized cost</h3><p><strong>C is correct.</strong> Under US GAAP, held-to-maturity debt securities are measured at amortized cost.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Trading debt securities are measured at fair value through net income. <strong>B:</strong> Available-for-sale debt securities are measured at fair value through other comprehensive income.</p>"
+  },
+  {
+    "id": 22,
+    "model": "ChatGPT",
+    "topic": "Reverse repurchase agreements",
+    "stem": "A bank client sells a security to a bank and commits to buy it back later at a fixed higher price. From the bank's perspective, what is this transaction?",
+    "options": {
+      "A": "An available-for-sale security purchased by the bank",
+      "B": "A reverse repurchase agreement that is a collateralized loan to the client",
+      "C": "An asset held for sale because the security will later leave the bank"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: name the repo from the lender's side</h3><p><strong>B is correct.</strong> The bank is the lender, so it calls the transaction a reverse repurchase agreement. For asset-composition analysis, that agreement is a collateralized loan made by the bank to its client.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The security serves the lending arrangement; the transaction is classified as a reverse repurchase agreement, not an available-for-sale purchase. <strong>C:</strong> Assets held for sale relate to discontinued operations, not to the later repurchase of collateral in this lending transaction.</p>"
+  },
+  {
+    "id": 23,
+    "model": "ChatGPT",
+    "topic": "Repurchase agreement interest",
+    "stem": "In a repurchase agreement, a client sells an asset to a bank for EUR 98 and commits to repurchase it for EUR 100. What amount effectively represents interest on the borrowing?",
+    "options": {
+      "A": "EUR 2",
+      "B": "EUR 98",
+      "C": "EUR 100"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: interest is the gap between the two prices</h3><p><strong>A is correct.</strong> The difference between the selling price and the higher repurchase price effectively constitutes interest. EUR 100 minus EUR 98 equals EUR 2.</p><p>Why the other options are wrong</p><p><strong>B:</strong> EUR 98 is the original selling price, not the price difference. <strong>C:</strong> EUR 100 is the full repurchase price, not the interest component.</p>"
+  },
+  {
+    "id": 24,
+    "model": "ChatGPT",
+    "topic": "Assets held for sale",
+    "stem": "Which description correctly distinguishes assets held for sale from available-for-sale securities?",
+    "options": {
+      "A": "Both terms describe debt securities measured at fair value through other comprehensive income",
+      "B": "Assets held for sale are collateralized loans, while available-for-sale securities are uncollateralized loans",
+      "C": "Assets held for sale are long-term assets tied to discontinued operations, while available for sale is a securities classification"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: similar words point to different accounting ideas</h3><p><strong>C is correct.</strong> Assets held for sale are long-term assets related to discontinued operations whose value is driven mainly by intended disposition. Available for sale is a separate securities-related term.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This wrongly treats the two terms as the same securities category. <strong>B:</strong> Collateralized lending describes reverse repurchase agreements, not either of these two terms.</p>"
+  },
+  {
+    "id": 25,
+    "model": "ChatGPT",
+    "topic": "Total bank loans",
+    "stem": "A bank reports EUR 20 of loans and advances to banks, EUR 60 of loans and advances to customers, EUR 20 of reverse repurchase agreements, and EUR 10 of financial investments. What amount should an analyst count as loans?",
+    "options": {
+      "A": "EUR 80",
+      "B": "EUR 100",
+      "C": "EUR 110"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: a reverse repo is also a loan</h3><p><strong>B is correct.</strong> Total loans include loans to banks, loans to customers, and reverse repurchase agreements because reverse repos are collateralized loans. EUR 20 + EUR 60 + EUR 20 equals EUR 100.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 80 omits the reverse repurchase agreements from loans. <strong>C:</strong> EUR 110 incorrectly adds financial investments to the three loan-related balances.</p>"
+  },
+  {
+    "id": 26,
+    "model": "ChatGPT",
+    "topic": "Investments as a percentage of assets",
+    "stem": "A bank has EUR 20 of trading assets, EUR 10 of financial assets designated at fair value, EUR 30 of financial investments, EUR 10 of derivatives, and EUR 200 of total assets. Using the stated asset-composition approach, what percentage of total assets is invested in investments?",
+    "options": {
+      "A": "30%",
+      "B": "25%",
+      "C": "35%"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: add the three investment lines before dividing</h3><p><strong>A is correct.</strong> Investments include trading assets, financial assets designated at fair value, and financial investments. Their total is EUR 20 + EUR 10 + EUR 30 = EUR 60, and EUR 60 divided by EUR 200 equals 30%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 25% omits the EUR 10 of financial assets designated at fair value. <strong>C:</strong> 35% incorrectly includes the EUR 10 derivative balance in the stated investment total.</p>"
+  },
+  {
+    "id": 27,
+    "model": "ChatGPT",
+    "topic": "Off-balance-sheet credit risk",
+    "stem": "Which item can create credit risk for a bank even though it is an off-balance-sheet obligation?",
+    "options": {
+      "A": "A client's deposit already held in cash by the bank",
+      "B": "A long-term asset classified as held for sale",
+      "C": "An unused committed credit line extended by the bank"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: an unused promise can become an asset exposure</h3><p><strong>C is correct.</strong> Unused committed credit lines are off-balance-sheet obligations that represent potential assets as well as potential liabilities and therefore involve credit risk.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A deposit is a funding obligation, not one of the stated off-balance-sheet credit exposures. <strong>B:</strong> An asset held for sale is a recognized long-term asset linked to discontinued operations, not an unused off-balance-sheet commitment.</p>"
+  },
+  {
+    "id": 28,
+    "model": "ChatGPT",
+    "topic": "Credit risk diversification",
+    "stem": "Which action most directly improves the diversification aspect of a bank's asset quality?",
+    "options": {
+      "A": "Concentrating both loans and investments in the bank's strongest single counterparty",
+      "B": "Spreading credit exposure across loans, investments, and multiple counterparties",
+      "C": "Diversifying loans across borrowers while leaving all investments with one counterparty"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: diversification must cover the whole credit-risk map</h3><p><strong>B is correct.</strong> An important aspect of asset quality is diversifying credit risk across the entire asset base, including loans and investments, and among counterparties.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A single counterparty creates credit concentration even if that counterparty currently appears strong. <strong>C:</strong> Diversifying only the loan book leaves a concentration in investments, so it does not diversify the entire asset base.</p>"
+  }
+]
