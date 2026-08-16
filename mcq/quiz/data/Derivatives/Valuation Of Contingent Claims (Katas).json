@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "model": "ChatGPT",
+    "topic": "One-period binomial outcomes",
+    "stem": "In a one-period binomial lattice, how many possible underlying-price outcomes are there at Time 1?",
+    "options": {
+      "A": "One outcome, because there is only one period",
+      "B": "Two outcomes: one after an up move and one after a down move",
+      "C": "Three outcomes: the starting price, an up price, and a down price"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: one period branches into two future states</h3><p><strong>B is correct.</strong> A one-period binomial lattice starts at one Time 0 node and has two possible Time 1 outcomes: S+ after an up move and S- after a down move.</p><p>Why the other options are wrong</p><p><strong>A:</strong> One period describes the number of time steps, not the number of possible future outcomes. <strong>C:</strong> The starting price is the Time 0 node, not a third outcome at Time 1.</p>"
+  },
+  {
+    "id": 2,
+    "model": "ChatGPT",
+    "topic": "Nodes and arcs",
+    "stem": "What does an arc represent in a one-period binomial lattice?",
+    "options": {
+      "A": "A particular price outcome at a particular point in time",
+      "B": "The difference between the option payoff and the underlying price",
+      "C": "A possible path from one node to the next, such as an up move or a down move"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: nodes are places and arcs are paths</h3><p><strong>C is correct.</strong> The paths joining nodes are called arcs. In the one-period model, the two arcs from Time 0 represent the up move and the down move.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A particular outcome at a point in time is a node, not an arc. <strong>B:</strong> An arc shows a possible path; it is not an option-value calculation.</p>"
+  },
+  {
+    "id": 3,
+    "model": "ChatGPT",
+    "topic": "Up factor calculation",
+    "stem": "A stock is 50 today and will be 60 after an up move. What is the one-period up factor, u?",
+    "options": {
+      "A": "1.20",
+      "B": "0.20",
+      "C": "1.10"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: an up factor is a total return</h3><p><strong>A is correct.</strong> The up factor is u = S+/S = 60/50 = 1.20. It includes the original value as well as the 20% gain.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 0.20 is the rate of return, not the total-return factor. <strong>C:</strong> 1.10 would correspond to an up price of 55, not 60.</p>"
+  },
+  {
+    "id": 4,
+    "model": "ChatGPT",
+    "topic": "Down factor calculation",
+    "stem": "An underlying is 80 today and will be 60 after a down move. What is the one-period down factor, d?",
+    "options": {
+      "A": "0.25",
+      "B": "1.25",
+      "C": "0.75"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: divide the future down price by today's price</h3><p><strong>C is correct.</strong> The down factor is d = S-/S = 60/80 = 0.75, a total-return factor corresponding to a 25% decline.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 0.25 is the magnitude of the decline, not the remaining total-return factor. <strong>B:</strong> 1.25 reverses the direction and describes a 25% increase rather than a down move.</p>"
+  },
+  {
+    "id": 5,
+    "model": "ChatGPT",
+    "topic": "Volatility and binomial factors",
+    "stem": "All else equal, how does higher volatility generally affect the one-period up and down values?",
+    "options": {
+      "A": "It lowers both the up value and the down value",
+      "B": "It raises the up value and lowers the down value",
+      "C": "It raises both the up value and the down value"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: more volatility spreads the two branches apart</h3><p><strong>B is correct.</strong> The magnitudes of the up and down factors are based on volatility. In general, higher volatility produces a higher up value and a lower down value.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Higher volatility does not shift both outcomes downward; it widens their separation. <strong>C:</strong> Raising both outcomes misses the lower down value associated with greater volatility.</p>"
+  },
+  {
+    "id": 6,
+    "model": "ChatGPT",
+    "topic": "Call payoff after an up move",
+    "stem": "At expiration, a call has an exercise price of 50 and the underlying price after the up move is 65. What is the call payoff, c+?",
+    "options": {
+      "A": "15",
+      "B": "50",
+      "C": "65"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: a call keeps only the positive excess over exercise price</h3><p><strong>A is correct.</strong> At expiration, c+ = Max(0, S+ - X) = Max(0, 65 - 50) = 15.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 50 is the exercise price, not the payoff. <strong>C:</strong> 65 is the underlying price and fails to subtract the 50 exercise price.</p>"
+  },
+  {
+    "id": 7,
+    "model": "ChatGPT",
+    "topic": "Put payoff after a down move",
+    "stem": "At expiration, a put has an exercise price of 50 and the underlying price after the down move is 35. What is the put payoff, p-?",
+    "options": {
+      "A": "0",
+      "B": "15",
+      "C": "35"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: a put keeps the positive shortfall below exercise price</h3><p><strong>B is correct.</strong> At expiration, p- = Max(0, X - S-) = Max(0, 50 - 35) = 15.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Zero would apply if the underlying finished at or above the exercise price. <strong>C:</strong> 35 is the underlying price, not the amount by which the exercise price exceeds it.</p>"
+  },
+  {
+    "id": 8,
+    "model": "ChatGPT",
+    "topic": "Call hedge ratio calculation",
+    "stem": "A call will be worth 20 after an up move and 0 after a down move. The underlying prices in those states will be 120 and 80, respectively. What is the call hedge ratio, h?",
+    "options": {
+      "A": "0.50",
+      "B": "2.00",
+      "C": "1.00"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: match the option's payoff change to the underlying's price change</h3><p><strong>A is correct.</strong> The hedge ratio is h = (c+ - c-)/(S+ - S-) = (20 - 0)/(120 - 80) = 20/40 = 0.50.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 2.00 reverses the numerator and denominator by dividing the underlying change by the call change. <strong>C:</strong> 1.00 uses the 20 call payoff without comparing it with the 40 change in the underlying.</p>"
+  },
+  {
+    "id": 9,
+    "model": "ChatGPT",
+    "topic": "Call hedge ratio sign",
+    "stem": "Why is the hedge ratio for a long call non-negative in the one-period model?",
+    "options": {
+      "A": "Because a call becomes more valuable when the underlying falls",
+      "B": "Because the risk-free rate cannot be negative",
+      "C": "Because the call value and the underlying price move in the same direction"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: a call rises with its underlying</h3><p><strong>C is correct.</strong> Call prices are positively related to changes in the underlying price, so c+ is at least c- when S+ exceeds S-. The resulting hedge ratio is therefore non-negative.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This reverses the call's relationship with the underlying and would imply a negative numerator. <strong>B:</strong> The sign comes from the relative state payoffs and prices, not from the sign of the risk-free rate.</p>"
+  },
+  {
+    "id": 10,
+    "model": "ChatGPT",
+    "topic": "Long call replication",
+    "stem": "Which position in the underlying is used to replicate a long call in a one-period binomial model?",
+    "options": {
+      "A": "Short h units because the call and underlying move together",
+      "B": "Buy h units because the call and underlying move together",
+      "C": "Buy one full unit regardless of the hedge ratio"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: replicate a rising payoff with a long underlying position</h3><p><strong>B is correct.</strong> A long call is synthetically replicated by buying h units of the underlying and adding the required financing position. The positive hedge ratio captures how strongly the call payoff changes with the underlying.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Shorting the underlying moves opposite to a long call's payoff and is part of reversing the long-call replication. <strong>C:</strong> The required number of units is h, which need not equal one.</p>"
+  },
+  {
+    "id": 11,
+    "model": "ChatGPT",
+    "topic": "Put hedge ratio calculation",
+    "stem": "A put will be worth 0 after an up move and 20 after a down move. The underlying prices in those states will be 120 and 80, respectively. What is the put hedge ratio, h?",
+    "options": {
+      "A": "0.50",
+      "B": "-2.00",
+      "C": "-0.50"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: a put payoff moves opposite to the underlying</h3><p><strong>C is correct.</strong> The put hedge ratio is h = (p+ - p-)/(S+ - S-) = (0 - 20)/(120 - 80) = -20/40 = -0.50.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 0.50 drops the negative sign created because the put payoff falls when the underlying rises. <strong>B:</strong> -2.00 reverses the numerator and denominator.</p>"
+  },
+  {
+    "id": 12,
+    "model": "ChatGPT",
+    "topic": "Long put replication",
+    "stem": "A one-period put has a negative hedge ratio. Which underlying-and-financing combination replicates a long put?",
+    "options": {
+      "A": "Short sell the underlying and lend a portion of the proceeds",
+      "B": "Buy the underlying and borrow the full purchase price",
+      "C": "Buy the underlying and lend a portion of the proceeds"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: a long put behaves like a financed short position</h3><p><strong>A is correct.</strong> Because the put hedge ratio is negative, replicating a long put requires short selling the underlying. The financing component is lending a portion of the short-sale proceeds.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Buying the underlying on borrowed funds moves with the stock and corresponds to the direction used when writing a put, not buying one. <strong>C:</strong> A long underlying position has the wrong direction for a long put, even if it is paired with lending.</p>"
+  },
+  {
+    "id": 13,
+    "model": "ChatGPT",
+    "topic": "Written call replication",
+    "stem": "The transactions for writing an option reverse those for buying it. Which combination corresponds to writing a call?",
+    "options": {
+      "A": "Buy stock and borrow",
+      "B": "Buy stock and lend",
+      "C": "Short sell stock and lend"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: reverse every leg of the long-call replication</h3><p><strong>C is correct.</strong> A long call is replicated with a long underlying position and financing. Reversing those transactions for a written call means selling stock short and investing the proceeds, which is lending.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Buying stock and borrowing is the direction associated with writing a put. <strong>B:</strong> Buying rather than short selling the stock does not reverse the long-call underlying position.</p>"
+  },
+  {
+    "id": 14,
+    "model": "ChatGPT",
+    "topic": "One-period present-value factor",
+    "stem": "The per-period risk-free rate is 25%. What present-value factor does the one-period binomial model use?",
+    "options": {
+      "A": "0.80",
+      "B": "1.25",
+      "C": "0.75"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: discount one future unit by one plus the risk-free rate</h3><p><strong>A is correct.</strong> The one-period present-value factor is PV(1) = 1/(1 + r) = 1/1.25 = 0.80.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 1.25 is FV(1), the future-value factor and reciprocal of the present-value factor. <strong>C:</strong> 0.75 subtracts the rate from one instead of dividing one by 1.25.</p>"
+  },
+  {
+    "id": 15,
+    "model": "ChatGPT",
+    "topic": "Risk-neutral up probability",
+    "stem": "In a one-period model, u = 1.50, d = 0.50, and the per-period risk-free rate is 0%. What is the risk-neutral probability of an up move, pi?",
+    "options": {
+      "A": "0.25",
+      "B": "0.50",
+      "C": "1.00"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: place the risk-free growth factor between the two state factors</h3><p><strong>B is correct.</strong> The risk-neutral up probability is pi = [FV(1) - d]/(u - d). With r = 0%, FV(1) = 1, so pi = (1 - 0.50)/(1.50 - 0.50) = 0.50.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 0.25 multiplies the 0.50 numerator by the 0.50 down factor instead of dividing by the 1.00 spread. <strong>C:</strong> 1.00 is the spread u - d, not the resulting probability.</p>"
+  },
+  {
+    "id": 16,
+    "model": "ChatGPT",
+    "topic": "Meaning of risk-neutral probability",
+    "stem": "Which statement best describes the risk-neutral probability used in one-period option valuation?",
+    "options": {
+      "A": "It is the investor's personal forecast of an up move",
+      "B": "It is the true observed probability of an up move",
+      "C": "It is objectively determined from the arbitrage framework and is not the true probability"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the valuation weight comes from prices, not a forecast</h3><p><strong>C is correct.</strong> The risk-neutral probability is objectively determined within the no-arbitrage framework. It is not based on an investor's beliefs and is not the true probability of an up move.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Personal expectations are specifically excluded from this valuation probability. <strong>B:</strong> Calling it a probability does not make it the actual probability of the underlying's future move.</p>"
+  },
+  {
+    "id": 17,
+    "model": "ChatGPT",
+    "topic": "Option valuation discount rate",
+    "stem": "After computing the risk-neutral expected terminal option payoff, which rate is used to discount it in the one-period expectations approach?",
+    "options": {
+      "A": "The investor's required return on the underlying",
+      "B": "The risk-free interest rate",
+      "C": "A subjective risk-adjusted option discount rate"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: risk-neutral payoffs are discounted at the risk-free rate</h3><p><strong>B is correct.</strong> The expected terminal option payoff formed with risk-neutral probabilities is discounted using the estimated risk-free interest rate, not a risk-adjusted rate.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The underlying's required return is not the discount rate in this approach. <strong>C:</strong> The expectations approach replaces a subjective risk-adjusted discount rate with the more objective risk-free rate.</p>"
+  },
+  {
+    "id": 18,
+    "model": "ChatGPT",
+    "topic": "Risk-neutral expected call payoff",
+    "stem": "A call pays 30 after an up move and 0 after a down move. If the risk-neutral up probability is 0.40, what is its expected terminal payoff before discounting?",
+    "options": {
+      "A": "12",
+      "B": "18",
+      "C": "30"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: weight each state payoff by its risk-neutral probability</h3><p><strong>A is correct.</strong> E(c1) = pi c+ + (1 - pi)c- = 0.40(30) + 0.60(0) = 12. This is the expected terminal payoff before present-value discounting.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 18 weights the up payoff by the 0.60 down probability. <strong>C:</strong> 30 uses only the up-state payoff and ignores the down state and its probability.</p>"
+  },
+  {
+    "id": 19,
+    "model": "ChatGPT",
+    "topic": "One-period call value",
+    "stem": "A call pays 30 after an up move and 0 after a down move. Its risk-neutral up probability is 0.40, and the one-period present-value factor is 0.80. What is the call value today?",
+    "options": {
+      "A": "9.60",
+      "B": "12.00",
+      "C": "24.00"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: first weight the payoff, then bring it back to today</h3><p><strong>A is correct.</strong> The risk-neutral expected payoff is 0.40(30) + 0.60(0) = 12. Discounting gives c = 0.80(12) = 9.60.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 12.00 is the expected terminal payoff and omits present-value discounting. <strong>C:</strong> 24.00 discounts the up-state payoff directly but fails to weight it by the 0.40 risk-neutral probability.</p>"
+  },
+  {
+    "id": 20,
+    "model": "ChatGPT",
+    "topic": "One-period put value",
+    "stem": "A put pays 0 after an up move and 20 after a down move. Its risk-neutral up probability is 0.25, and the one-period present-value factor is 0.80. What is the put value today?",
+    "options": {
+      "A": "4",
+      "B": "15",
+      "C": "12"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: a down-state put payoff uses the down probability</h3><p><strong>C is correct.</strong> The risk-neutral down probability is 1 - 0.25 = 0.75. Therefore, p = 0.80[0.25(0) + 0.75(20)] = 0.80(15) = 12.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 4 incorrectly weights the down-state payoff by the 0.25 up probability before discounting. <strong>B:</strong> 15 is the expected terminal payoff and omits the 0.80 present-value factor.</p>"
+  },
+  {
+    "id": 21,
+    "model": "ChatGPT",
+    "topic": "No-arbitrage and expectations equivalence",
+    "stem": "For the same one-period option and inputs, how should the value from a replicating portfolio compare with the value from risk-neutral expected payoffs?",
+    "options": {
+      "A": "The replicating value should be higher because it uses the underlying directly",
+      "B": "The two approaches should produce the same option value",
+      "C": "The expectations value should be higher because it uses a probability"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: two routes enforce the same no-arbitrage price</h3><p><strong>B is correct.</strong> The replicating-portfolio approach and the risk-neutral expectations approach are two expressions of the same no-arbitrage result, so they yield identical option values for the same inputs.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Directly using the underlying does not add value; replication fixes the option's no-arbitrage price. <strong>C:</strong> Risk-neutral probability is a computational form of the arbitrage result, not an adjustment that makes the option more valuable.</p>"
+  }
+]
