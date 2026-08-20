@@ -1,0 +1,275 @@
+[
+  {
+    "id": 1,
+    "model": "ChatGPT",
+    "topic": "Equity method investee profit",
+    "stem": "Pine owns 30% of Ash and uses the equity method. Ash reports $100 of profit. What does Pine record?",
+    "options": {
+      "A": "$30 of equity income on its income statement and a $30 increase in the investment on its balance sheet",
+      "B": "$100 of revenue on its income statement and a $100 increase in cash on its balance sheet",
+      "C": "Nothing until Ash pays a dividend"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: recognize the owned share as it is earned</h3><p><strong>A is correct.</strong> Under the equity method, Pine recognizes 30% of Ash's $100 profit, or $30, as equity income. The same $30 increases the carrying amount of Pine's investment in Ash.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The equity method reports Pine's share of Ash's net result in one line, not 100% of Ash's revenue or cash. <strong>C:</strong> Profit is recognized when Ash earns it; a dividend is treated separately as a return of capital.</p>"
+  },
+  {
+    "id": 2,
+    "model": "ChatGPT",
+    "topic": "Equity method investee loss",
+    "stem": "North owns 25% of South and uses the equity method. South reports an $80 loss. What is North's immediate reporting effect?",
+    "options": {
+      "A": "North records the full $80 loss but leaves its investment unchanged",
+      "B": "North records a $20 equity loss and reduces its investment by $20",
+      "C": "North reduces cash by $20 and records no loss"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: the investment follows the owned share of losses</h3><p><strong>B is correct.</strong> North's 25% share of South's $80 loss is $20. North reports that amount as equity loss and reduces the balance-sheet carrying amount of the investment by $20.</p><p>Why the other options are wrong</p><p><strong>A:</strong> North recognizes only its proportionate share, and that share also reduces the investment account. <strong>C:</strong> An investee loss is not itself a cash payment by North.</p>"
+  },
+  {
+    "id": 3,
+    "model": "ChatGPT",
+    "topic": "Equity method dividend",
+    "stem": "River owns 40% of Lake and uses the equity method. Lake pays a $50 dividend. What does River record?",
+    "options": {
+      "A": "$20 of dividend income with no balance-sheet effect",
+      "B": "$50 of dividend income and a $50 reduction in the investment",
+      "C": "$20 more cash and a $20 reduction in the investment, with no dividend income"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: a dividend returns part of the investment</h3><p><strong>C is correct.</strong> River receives 40% of $50, or $20, in cash. Under the equity method, that distribution is a return of capital, so it reduces the investment account rather than creating income.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Treating the dividend as income would double count profit already recognized through equity income. <strong>B:</strong> River receives only its 40% share, not Lake's full dividend.</p>"
+  },
+  {
+    "id": 4,
+    "model": "ChatGPT",
+    "topic": "Equity method bad-debt loss",
+    "stem": "Elm owns 40% of Birch and uses the equity method. Birch records a $1,000 bad-debt expense, reducing Birch's profit by $1,000. What reaches Elm's statements?",
+    "options": {
+      "A": "Elm's equity income falls by $400, and its investment in Birch falls by $400",
+      "B": "Elm records the full $1,000 bad-debt expense and reduces its own receivables by $1,000",
+      "C": "Only Birch is affected; Elm records nothing under the equity method"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: an investee expense flows through the owned share of profit</h3><p><strong>A is correct.</strong> Birch's bad-debt expense lowers Birch's profit by $1,000. Elm recognizes its 40% share of that lower profit, so equity income and the investment carrying amount are each $400 lower.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Elm does not copy Birch's individual expense and receivable line items under one-line equity accounting. <strong>C:</strong> The equity method requires Elm to recognize its share of Birch's profit or loss.</p>"
+  },
+  {
+    "id": 5,
+    "model": "ChatGPT",
+    "topic": "Equity method impairment",
+    "stem": "An equity-method investment has a $90 carrying amount. A required impairment test produces a $12 impairment loss. Where does the $12 go?",
+    "options": {
+      "A": "Only to other comprehensive income; the investment remains $90",
+      "B": "Only to the investee's statements; the investor is unaffected",
+      "C": "To impairment loss on the investor's income statement and a reduction of the investment to $78"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: impairment hits income and the carrying amount</h3><p><strong>C is correct.</strong> The investor recognizes the $12 impairment loss on its income statement and reduces the balance-sheet carrying amount from $90 to $78, directly or through an allowance.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The sourced treatment places the impairment loss in profit or loss, not only in other comprehensive income. <strong>B:</strong> The tested asset is the investor's equity-method investment.</p>"
+  },
+  {
+    "id": 6,
+    "model": "ChatGPT",
+    "topic": "Equity method unrealized upstream profit",
+    "stem": "An associate sells inventory to its 30% investor and includes $100 of profit in its income. The inventory remains unsold to outsiders at year-end. Under the equity method, what adjustment does the investor make?",
+    "options": {
+      "A": "Increase equity income by $100 because the associate recorded the sale",
+      "B": "Reduce equity income by $30 because the investor's share of the profit is unrealized",
+      "C": "Reduce equity income by the full $100 because every intercompany profit is eliminated in full"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: defer the investor's share until an outsider buys</h3><p><strong>B is correct.</strong> The investor eliminates unrealized profit only to the extent of its 30% interest in the associate. Thirty percent of $100 is a $30 reduction to equity income.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The profit is not confirmed while the goods remain inside the investor-associate relationship. <strong>C:</strong> Full elimination applies in consolidation, whereas the equity method eliminates the investor's proportionate interest.</p>"
+  },
+  {
+    "id": 7,
+    "model": "ChatGPT",
+    "topic": "Equity method excess purchase price amortization",
+    "stem": "Under the equity method, $50 of the purchase-price excess is assigned to equipment with a five-year remaining life. Ignoring tax, what is the annual effect of this allocation?",
+    "options": {
+      "A": "Equity income falls by $10, and the investment carrying amount falls by $10",
+      "B": "The investor reports a separate $50 equipment asset and no annual income effect",
+      "C": "Equity income rises by $10 because the excess is treated as goodwill"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: amortize the finite-lived fair-value excess</h3><p><strong>A is correct.</strong> The $50 equipment allocation is amortized over five years, producing a $10 annual reduction to equity income and to the investment account.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Under one-line equity accounting, the allocation is not reported as a separate equipment asset on the investor's balance sheet. <strong>C:</strong> An amount assigned to finite-lived equipment is amortized; it is not residual goodwill.</p>"
+  },
+  {
+    "id": 8,
+    "model": "ChatGPT",
+    "topic": "Acquisition method direct costs",
+    "stem": "A parent pays $20 in legal and valuation fees to acquire control of a target. Under the acquisition method, what is the effect?",
+    "options": {
+      "A": "Add $20 to goodwill on the consolidated balance sheet",
+      "B": "Record $20 as expense on the income statement when incurred",
+      "C": "Record $20 as a reduction of the target's retained earnings"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: acquisition advice is a period cost</h3><p><strong>B is correct.</strong> Direct business-combination costs such as legal, valuation, and consulting fees are expensed as incurred under the acquisition method.</p><p>Why the other options are wrong</p><p><strong>A:</strong> These direct costs are not included in acquisition consideration or goodwill. <strong>C:</strong> The fees are the acquirer's cost, not a transaction charged to the target's retained earnings.</p>"
+  },
+  {
+    "id": 9,
+    "model": "ChatGPT",
+    "topic": "Acquisition method partial goodwill",
+    "stem": "Under IFRS partial goodwill, a parent pays $800 for 80% of a target whose identifiable net assets have a $900 fair value. What is recognized?",
+    "options": {
+      "A": "$100 of goodwill on the income statement",
+      "B": "$720 of goodwill on the balance sheet",
+      "C": "$80 of goodwill on the consolidated balance sheet"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: partial goodwill covers the acquired share</h3><p><strong>C is correct.</strong> The parent's share of identifiable net assets is 80% of $900, or $720. The $800 consideration less $720 gives $80 of partial goodwill on the consolidated balance sheet.</p><p>Why the other options are wrong</p><p><strong>A:</strong> $100 is full goodwill if the whole target is worth $1,000, and goodwill is an asset rather than income. <strong>B:</strong> $720 is the parent's share of identifiable net assets, not goodwill.</p>"
+  },
+  {
+    "id": 10,
+    "model": "ChatGPT",
+    "topic": "Acquisition method bargain purchase",
+    "stem": "A company acquires a target for $840 when the fair value of the acquired identifiable net assets is $900. After confirming the measurements, what does the acquisition method require?",
+    "options": {
+      "A": "Recognize a $60 gain immediately in profit or loss",
+      "B": "Recognize $60 of negative goodwill as a liability",
+      "C": "Reduce the acquired assets by $60 and report no gain"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: a bargain purchase creates an immediate gain</h3><p><strong>A is correct.</strong> The $900 fair value of acquired net assets exceeds the $840 purchase price by $60. That bargain-purchase difference is recognized immediately as a gain in profit or loss.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The difference is not carried as a negative-goodwill liability. <strong>C:</strong> Identifiable acquired assets and liabilities are measured at fair value rather than forced down to the purchase price.</p>"
+  },
+  {
+    "id": 11,
+    "model": "ChatGPT",
+    "topic": "Acquisition method inventory fair value",
+    "stem": "At acquisition, a target's inventory has a $100 book value and a $150 fair value. Under the acquisition method, what amount enters the consolidated balance sheet for that inventory?",
+    "options": {
+      "A": "$100, because the target keeps its historical books",
+      "B": "$150, because acquired identifiable assets enter consolidation at acquisition-date fair value",
+      "C": "$50, because only the fair-value step-up is consolidated"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: acquisition-date consolidation starts from fair value</h3><p><strong>B is correct.</strong> The acquisition method measures the target's identifiable assets at fair value on the acquisition date, so the consolidated inventory amount is $150.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The target may retain separate records at book value, but the acquisition-method consolidation uses fair value. <strong>C:</strong> The $50 step-up adjusts the $100 book value; it is not the entire inventory balance.</p>"
+  },
+  {
+    "id": 12,
+    "model": "ChatGPT",
+    "topic": "Acquisition method inventory step-up after sale",
+    "stem": "Acquired inventory was stepped up from $100 to $150 at acquisition and is later sold to an outside customer. Compared with using the target's old book value, what happens when it is sold?",
+    "options": {
+      "A": "Consolidated revenue is $50 higher",
+      "B": "Consolidated goodwill is $50 higher",
+      "C": "Consolidated cost of goods sold is $50 higher, so profit is $50 lower"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the inventory fair-value step-up runs through cost of sales</h3><p><strong>C is correct.</strong> Once the stepped-up inventory is sold, its $150 acquisition-date value becomes cost of goods sold. That is $50 more expense than the target's former $100 carrying amount and lowers consolidated profit by $50.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The step-up changes the cost assigned to the inventory, not the external selling price. <strong>B:</strong> The $50 was allocated to identifiable inventory rather than residual goodwill.</p>"
+  },
+  {
+    "id": 13,
+    "model": "ChatGPT",
+    "topic": "Acquisition method PP&E step-up",
+    "stem": "At acquisition, a building's fair value exceeds its book value by $120 and its remaining life is six years. Ignoring tax and residual value, what annual post-acquisition effect follows?",
+    "options": {
+      "A": "Consolidated depreciation expense is $20 higher, reducing consolidated profit by $20",
+      "B": "The subsidiary records $120 of immediate loss on its separate income statement",
+      "C": "Consolidated depreciation is unchanged because the step-up stays entirely in goodwill"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: depreciate the acquired fair-value base</h3><p><strong>A is correct.</strong> The $120 fair-value step-up is depreciated over six years, adding $20 of annual consolidated depreciation expense and reducing consolidated profit by $20.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This is an acquisition-method fair-value adjustment in consolidation, not an immediate operating loss in the subsidiary's separate books. <strong>C:</strong> An amount assigned to identifiable PP&amp;E is depreciated rather than included in goodwill.</p>"
+  },
+  {
+    "id": 14,
+    "model": "ChatGPT",
+    "topic": "Acquisition method contingent consideration",
+    "stem": "After a business combination, the fair value of a contingent-consideration liability rises from $40 to $70. What is the subsequent effect?",
+    "options": {
+      "A": "Increase goodwill by $30 with no income-statement effect",
+      "B": "Reduce the subsidiary's revenue by $30",
+      "C": "Recognize a $30 loss in profit or loss and increase the liability by $30"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: subsequent remeasurement goes through profit or loss</h3><p><strong>C is correct.</strong> The contingent-consideration liability increases by $30, and the acquisition-method rule sends that subsequent change in value to profit or loss.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Goodwill is measured at acquisition; a later change in contingent consideration is recognized in profit or loss. <strong>B:</strong> The remeasurement is not a transaction that reverses the subsidiary's sales.</p>"
+  },
+  {
+    "id": 15,
+    "model": "ChatGPT",
+    "topic": "Consolidation intercompany debt",
+    "stem": "A parent lends $1,000 to its wholly owned subsidiary. The parent records a receivable and the subsidiary records a payable. What appears on the consolidated balance sheet?",
+    "options": {
+      "A": "Both the $1,000 receivable and $1,000 payable remain",
+      "B": "Neither remains because the intercompany receivable and payable are eliminated",
+      "C": "Only the $1,000 receivable remains because the parent controls the subsidiary"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: one economic unit cannot owe itself</h3><p><strong>B is correct.</strong> Consolidation treats the parent and subsidiary as one economic unit. The matching intercompany receivable and payable are eliminated to avoid double counting.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Keeping both would overstate consolidated assets and liabilities. <strong>C:</strong> Control is the reason for consolidation, not a reason to preserve the parent's internal receivable.</p>"
+  },
+  {
+    "id": 16,
+    "model": "ChatGPT",
+    "topic": "Consolidation unrealized inventory profit",
+    "stem": "A parent sells inventory to its subsidiary for $500. The inventory cost the parent $400 and remains unsold to outsiders at year-end. What is the key consolidated adjustment?",
+    "options": {
+      "A": "Eliminate the $100 unrealized profit from consolidated income and reduce consolidated inventory by $100",
+      "B": "Keep the $100 profit because the subsidiary is a separate legal entity",
+      "C": "Eliminate only the non-controlling shareholders' percentage of the $100 profit"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: profit needs an outside customer</h3><p><strong>A is correct.</strong> The group has not sold the inventory outside the consolidated economic unit. The full $100 internal profit is eliminated from consolidated income, and inventory is reduced to the group's $400 cost.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Consolidated statements ignore the legal boundary for intercompany transactions. <strong>C:</strong> Intercompany profit is eliminated in full before income is allocated to controlling and non-controlling shareholders.</p>"
+  },
+  {
+    "id": 17,
+    "model": "ChatGPT",
+    "topic": "Consolidation subsidiary profit and NCI",
+    "stem": "A parent owns 80% of a subsidiary. The subsidiary earns $200 from outside customers. Under consolidation, how is that profit presented before combining it with the parent's other results?",
+    "options": {
+      "A": "Only $160 enters consolidated profit, and no non-controlling interest is shown",
+      "B": "$200 is added directly to the parent's separate investment account only",
+      "C": "All $200 enters consolidated profit, with $40 allocated to non-controlling interest"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: consolidate one hundred percent, then allocate</h3><p><strong>C is correct.</strong> Consolidation includes 100% of the controlled subsidiary's income. The 20% not owned by the parent, or $40, is then presented as profit attributable to non-controlling interest.</p><p>Why the other options are wrong</p><p><strong>A:</strong> An 80% ownership percentage does not cause line-by-line consolidation of only 80% of the subsidiary. <strong>B:</strong> A single investment-account presentation describes the equity method, not consolidated financial statements.</p>"
+  },
+  {
+    "id": 18,
+    "model": "ChatGPT",
+    "topic": "Consolidation subsidiary loss and NCI",
+    "stem": "A parent owns 75% of a subsidiary. The subsidiary incurs a $100 loss from external operations. What is the consolidated presentation?",
+    "options": {
+      "A": "Recognize only a $75 consolidated loss and omit the remaining $25",
+      "B": "Recognize the full $100 consolidated loss, allocating $25 of loss to non-controlling interest",
+      "C": "Reduce only the parent's separate investment account by $100"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: include the whole controlled loss, then allocate it</h3><p><strong>B is correct.</strong> The consolidated income statement includes 100% of the subsidiary's loss. The 25% non-controlling share is $25, leaving $75 attributable to the parent's shareholders.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The ownership percentage controls allocation, not how much of a controlled subsidiary's operations enters consolidation. <strong>C:</strong> One-line adjustment of an investment account is equity-method presentation.</p>"
+  },
+  {
+    "id": 19,
+    "model": "ChatGPT",
+    "topic": "Consolidation third-party debt",
+    "stem": "A parent owns 70% of a controlled subsidiary. After acquisition, the subsidiary borrows $1,000 from an outside bank. What happens on the consolidated balance sheet?",
+    "options": {
+      "A": "Consolidated liabilities increase by the full $1,000",
+      "B": "Consolidated liabilities increase by only $700",
+      "C": "The debt is eliminated because it belongs to the subsidiary"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: outside debt enters consolidation in full</h3><p><strong>A is correct.</strong> A controlled subsidiary's liabilities are combined line by line with the parent's liabilities. Because the lender is outside the group, the full $1,000 remains on the consolidated balance sheet.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Seventy percent is the parent's ownership share, not the percentage used to consolidate a controlled subsidiary's liabilities. <strong>C:</strong> Only intercompany balances are eliminated; a bank's claim is external.</p>"
+  },
+  {
+    "id": 20,
+    "model": "ChatGPT",
+    "topic": "Consolidation external credit sale",
+    "stem": "A parent owns 60% of a controlled subsidiary. The subsidiary makes a $600 credit sale to an outside customer. Ignoring cost of sales, what enters the consolidated statements?",
+    "options": {
+      "A": "$360 of revenue and a $360 receivable",
+      "B": "$600 of revenue on the consolidated income statement and a $600 receivable on the consolidated balance sheet",
+      "C": "No revenue or receivable until the outside customer pays cash"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: external subsidiary activity is consolidated line by line</h3><p><strong>B is correct.</strong> The controlled subsidiary's external revenue and receivable enter consolidation at 100%. The 60% ownership affects the later allocation of net income, not the amount of each revenue or asset line consolidated.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Applying the ownership percentage line by line resembles proportionate reporting, not consolidation of a controlled subsidiary. <strong>C:</strong> A credit sale creates revenue and a receivable even though cash has not yet arrived.</p>"
+  },
+  {
+    "id": 21,
+    "model": "ChatGPT",
+    "topic": "Consolidation subsidiary bad-debt provision",
+    "stem": "A parent owns 80% of a controlled subsidiary. The subsidiary records a $1,000 bad-debt provision on receivables from outside customers. What enters the consolidated statements?",
+    "options": {
+      "A": "Only $800 of expense enters the consolidated income statement, with no balance-sheet effect",
+      "B": "Nothing enters because the provision was recorded by the subsidiary",
+      "C": "The full $1,000 expense enters consolidated income, and consolidated net receivables fall by $1,000"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: consolidate the full external operating effect</h3><p><strong>C is correct.</strong> A controlled subsidiary's expenses and assets are consolidated line by line. The full $1,000 bad-debt expense lowers consolidated income, and the provision lowers consolidated net receivables by $1,000; ownership affects the allocation of resulting profit or loss afterward.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The 80% ownership percentage does not limit line-by-line consolidation to 80%, and a bad-debt provision also affects net receivables. <strong>B:</strong> The provision relates to outside customers, so it is not an intercompany item eliminated on consolidation.</p>"
+  }
+]
