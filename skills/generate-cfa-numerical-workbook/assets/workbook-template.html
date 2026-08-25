@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="generate-cfa-numerical-workbook">
+  <meta name="workbook-spec-sha256" content="{{SPEC_SHA256}}">
+  <title>{{DOCUMENT_TITLE}}</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #111; background: #eee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 12mm 13mm 9mm; background: #fff; display: flex; flex-direction: column; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+    .page-header { border-bottom: 0.3mm solid #888; padding-bottom: 2.2mm; margin-bottom: 3.2mm; }
+    .header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8mm; }
+    h1 { font-size: 15pt; line-height: 1.15; margin: 0; }
+    .subtitle, .page-progress { color: #555; font-size: 8.5pt; line-height: 1.25; }
+    .subtitle { margin-top: 1mm; }
+    .page-progress { white-space: nowrap; }
+    .questions { flex: 1; display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+    .question { flex: 1 1 0; min-height: 0; border: 0.3mm solid #aaa; border-radius: 2.5mm; padding: 3mm 3.5mm; display: flex; flex-direction: column; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
+    .question.full { flex: 1 1 auto; }
+    h2 { font-size: 12.5pt; line-height: 1.15; margin: 0 0 1.3mm; }
+    .difficulty, .answer-line, .working-label { font-size: 8.8pt; font-weight: 700; color: #4d4d4d; }
+    .stem { font-size: 9.6pt; line-height: 1.28; margin: 2mm 0 1.5mm; white-space: pre-line; }
+    .rounding { margin: 1.2mm 0 0.7mm; color: #4d4d4d; font-size: 8.8pt; font-style: italic; }
+    .answer-line { color: #111; display: flex; align-items: flex-end; gap: 3mm; }
+    .answer-rule { flex: 1; border-bottom: 0.25mm solid #333; height: 3.5mm; }
+    .working-label { margin-top: 2.2mm; }
+    .working-space { flex: 1; min-height: 16mm; margin-top: 1.2mm; display: flex; flex-direction: column; }
+    .writing-rule { flex: 1 1 0; min-height: 2mm; border-bottom: 0.2mm solid #c9c9c9; }
+    table { width: 100%; border-collapse: collapse; }
+    .exhibit { margin: 1.2mm 0; font-size: 8.2pt; }
+    th, td { border: 0.2mm solid #aaa; text-align: left; padding: 1mm 1.4mm; vertical-align: top; }
+    th { background: #e8e8e8; font-weight: 700; }
+    .page-footer { display: flex; justify-content: space-between; gap: 6mm; padding-top: 2mm; color: #666; font-size: 7.2pt; }
+    .answer-sheet h1 { font-size: 18pt; margin-bottom: 1.2mm; }
+    .answer-intro { color: #555; font-size: 9pt; margin: 0 0 4mm; }
+    .answer-table { font-size: 8pt; }
+    .answer-table th, .answer-table td { padding: 1.2mm 1.5mm; }
+    .answer-table .q-col { width: 8%; }
+    .answer-table .difficulty-col { width: 23%; }
+    .answer-table .answer-col { width: 22%; }
+    .answer-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; width: 210mm; height: 297mm; min-height: 297mm; box-shadow: none; }
+    }
+    @media screen {
+      .sheet { box-shadow: 0 1mm 4mm rgba(0,0,0,.16); }
+    }
+  </style>
+</head>
+<body>
+{{QUESTION_PAGES}}
+{{ANSWER_KEY_PAGES}}
+<script id="workbook-manifest" type="application/json">{{MANIFEST_JSON}}</script>
+</body>
+</html>

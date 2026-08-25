@@ -1,0 +1,4 @@
+interface:
+  display_name: "CFA Numerical Workbook"
+  short_description: "Build source-locked printable numerical workbooks"
+  default_prompt: "Use $generate-cfa-numerical-workbook to create a source-locked CFA numerical workbook as a self-contained printable HTML file."

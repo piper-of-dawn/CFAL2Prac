@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="generate-cfa-numerical-workbook">
+  <meta name="workbook-spec-sha256" content="a7651a7edbe1770c02fcc12cd2ae037dee2f8a0297c4343b50f04e6d90553e05">
+  <title>Derivatives LM1 - Numerical Workbook</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, Helvetica, sans-serif; color: #111; background: #eee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 12mm 13mm 9mm; background: #fff; display: flex; flex-direction: column; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+    .page-header { border-bottom: 0.3mm solid #888; padding-bottom: 2.2mm; margin-bottom: 3.2mm; }
+    .header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8mm; }
+    h1 { font-size: 15pt; line-height: 1.15; margin: 0; }
+    .subtitle, .page-progress { color: #555; font-size: 8.5pt; line-height: 1.25; }
+    .subtitle { margin-top: 1mm; }
+    .page-progress { white-space: nowrap; }
+    .questions { flex: 1; display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+    .question { flex: 1 1 0; min-height: 0; border: 0.3mm solid #aaa; border-radius: 2.5mm; padding: 3mm 3.5mm; display: flex; flex-direction: column; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
+    .question.full { flex: 1 1 auto; }
+    h2 { font-size: 12.5pt; line-height: 1.15; margin: 0 0 1.3mm; }
+    .difficulty, .answer-line, .working-label { font-size: 8.8pt; font-weight: 700; color: #4d4d4d; }
+    .stem { font-size: 9.6pt; line-height: 1.28; margin: 2mm 0 1.5mm; white-space: pre-line; }
+    .rounding { margin: 1.2mm 0 0.7mm; color: #4d4d4d; font-size: 8.8pt; font-style: italic; }
+    .answer-line { color: #111; display: flex; align-items: flex-end; gap: 3mm; }
+    .answer-rule { flex: 1; border-bottom: 0.25mm solid #333; height: 3.5mm; }
+    .working-label { margin-top: 2.2mm; }
+    .working-space { flex: 1; min-height: 16mm; margin-top: 1.2mm; display: flex; flex-direction: column; }
+    .writing-rule { flex: 1 1 0; min-height: 2mm; border-bottom: 0.2mm solid #c9c9c9; }
+    table { width: 100%; border-collapse: collapse; }
+    .exhibit { margin: 1.2mm 0; font-size: 8.2pt; }
+    th, td { border: 0.2mm solid #aaa; text-align: left; padding: 1mm 1.4mm; vertical-align: top; }
+    th { background: #e8e8e8; font-weight: 700; }
+    .page-footer { display: flex; justify-content: space-between; gap: 6mm; padding-top: 2mm; color: #666; font-size: 7.2pt; }
+    .answer-sheet h1 { font-size: 18pt; margin-bottom: 1.2mm; }
+    .answer-intro { color: #555; font-size: 9pt; margin: 0 0 4mm; }
+    .answer-table { font-size: 8pt; }
+    .answer-table th, .answer-table td { padding: 1.2mm 1.5mm; }
+    .answer-table .q-col { width: 8%; }
+    .answer-table .difficulty-col { width: 23%; }
+    .answer-table .answer-col { width: 22%; }
+    .answer-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; width: 210mm; height: 297mm; min-height: 297mm; box-shadow: none; }
+    }
+    @media screen {
+      .sheet { box-shadow: 0 1mm 4mm rgba(0,0,0,.16); }
+    }
+  </style>
+</head>
+<body>
+<section class="sheet question-sheet" aria-label="Question page 1 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 1/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="1" data-difficulty="Easy">
+  <h2>Question 1 - Carry - Long forward expiration payoff</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A long forward covers 80 units of an asset. Its delivery price is 242.00 per unit, and the spot price at expiration is 250.00. Calculate the total expiration value of the long position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="2" data-difficulty="Easy">
+  <h2>Question 2 - Carry - Intraday futures value</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A trader is long two futures contracts. Each contract has a multiplier of 50. The previous settlement price was 1,868.40, and the current futures price before today&#x27;s settlement is 1,875.60. Calculate the position&#x27;s accumulated intraday value.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>1</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 2 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 2/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="3" data-difficulty="Easy">
+  <h2>Question 3 - Carry - Forward price without cash flows</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An asset with no cash flows has a spot price of 125.00. The six-month risk-free rate is 4.00% quoted with annual compounding. Calculate the no-arbitrage six-month forward price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="4" data-difficulty="Easy">
+  <h2>Question 4 - Equity - Index futures price</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An equity index is at 4,200. The continuously compounded financing rate is 2.80%, the continuously compounded dividend yield is 3.60%, and the futures contract expires in three months. Calculate the no-arbitrage futures price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>2</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 3 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 3/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="5" data-difficulty="Easy">
+  <h2>Question 5 - Equity - Single-stock forward with dividend</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A stock trades at 84.00 and will pay a 1.80 dividend on the same day a three-month forward expires. The annual risk-free rate is 4.00% with annual compounding. Calculate the no-arbitrage forward price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="6" data-difficulty="Easy">
+  <h2>Question 6 - Equity - Value after futures settlement</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An equity futures position has just been marked to market and its gain has been credited to the margin account. Calculate the contract&#x27;s value immediately after that daily settlement.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>3</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 4 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 4/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="7" data-difficulty="Easy">
+  <h2>Question 7 - Interest rate - MRR deposit interest</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A 120-day market-reference-rate deposit has a notional amount of 8,000,000 and an annual add-on rate of 3.60% using ACT/360. Calculate the interest paid at maturity.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="8" data-difficulty="Easy">
+  <h2>Question 8 - Interest rate - FRA underlying period</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A 2 by 8 FRA expires two months after initiation. Using the module&#x27;s 30-days-per-month convention, calculate the number of days in the underlying market-reference-rate period.</p>
+  <p class="rounding">Round to the nearest day.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>4</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 5 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 5/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="9" data-difficulty="Easy">
+  <h2>Question 9 - Interest rate - Number of FRA rates</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">Spot market-reference rates are available for five distinct maturities. If one FRA rate can be formed from every ordered maturity pair in which the first maturity is shorter than the second, calculate the number of distinct FRA rates available.</p>
+  <p class="rounding">Round to the nearest whole rate.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="10" data-difficulty="Easy">
+  <h2>Question 10 - Fixed income - Accrued interest</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A bond has par value 1,000, a 6.00% annual coupon paid semiannually, and a 180-day coupon period. Seventy-five days have elapsed since the last coupon. Calculate accrued interest.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>5</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 6 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 6/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="11" data-difficulty="Easy">
+  <h2>Question 11 - Fixed income - Full bond price</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A bond&#x27;s quoted clean price is 102.40 per 100 of par and accrued interest is 0.85 per 100 of par. Calculate the full, or dirty, spot price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="12" data-difficulty="Easy">
+  <h2>Question 12 - Fixed income - Conversion-factor adjusted price</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A bond futures contract is quoted at 128.50 and the deliverable bond&#x27;s conversion factor is 0.8200. Calculate the conversion-factor adjusted futures price.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>6</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 7 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 7/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="13" data-difficulty="Easy">
+  <h2>Question 13 - Interest swap - Receive-fixed net payment</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A receive-fixed, pay-floating interest rate swap has notional amount 50,000,000, a 90/360 accrual period, a fixed annual rate of 3.20%, and a floating annual rate of 3.60%. Calculate the net cash flow to the receive-fixed party. Use a negative sign for an outflow.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="14" data-difficulty="Easy">
+  <h2>Question 14 - Interest swap - Present value factor</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">The 270-day spot rate is 2.70% on a simple annual basis using 30/360. Calculate the present value factor for one currency unit paid in 270 days.</p>
+  <p class="rounding">Round to 6 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>7</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 8 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 8/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="15" data-difficulty="Easy">
+  <h2>Question 15 - Interest swap - Synthetic floating-rate liability</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A company has 40,000,000 of fixed-rate debt and enters a receive-fixed, pay-floating swap whose fixed receipt exactly offsets the bond coupon. The floating rate for the next half-year is 4.60%. Calculate the company&#x27;s net half-year cash flow after combining the debt and swap. Use a negative sign for an outflow.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="16" data-difficulty="Easy">
+  <h2>Question 16 - Currency swap - Matched notional amount</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A fixed-for-fixed currency swap exchanges 150,000,000 units of currency A. The spot rate is 1.25 units of currency A per unit of currency B. Calculate the matched notional amount in currency B.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>8</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 9 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 9/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="17" data-difficulty="Easy">
+  <h2>Question 17 - Currency swap - Initial value from bond notionals</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">At initiation, the currency-A bond value is 80,000,000 and the currency-B bond value is 64,000,000. The spot rate is 1.25 units of currency A per unit of currency B. Calculate the value of a receive-A, pay-B currency swap in currency A.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="18" data-difficulty="Easy">
+  <h2>Question 18 - Currency swap - Final leg payment</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A fixed-for-fixed currency swap has a currency-B notional amount of 50,000,000, quarterly payments, and a 2.00% annual fixed rate on the B leg. Principal is exchanged at maturity. Calculate the final B-currency payment, including the last coupon and principal.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>9</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 10 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 10/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="19" data-difficulty="Easy">
+  <h2>Question 19 - Equity swap - Positive equity return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A receive-equity, pay-fixed swap has notional amount 5,000,000 and quarterly settlement. The equity return for the quarter is 3.00%, and the annual fixed rate is 1.60%. Calculate the net cash flow to the receive-equity party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for an outflow.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="20" data-difficulty="Easy">
+  <h2>Question 20 - Equity swap - Negative equity return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A receive-equity, pay-fixed swap has notional amount 7,000,000 and semiannual settlement. The equity return for the half-year is -4.50%, and the annual fixed rate is 2.00%. Calculate the net cash flow to the receive-equity party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for an outflow.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>10</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 11 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 11/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="21" data-difficulty="Easy">
+  <h2>Question 21 - Equity swap - Equity-for-equity cash flow</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An equity-for-equity swap has notional amount 10,000,000. Over the settlement period, equity A returns 2.30% and equity B returns -1.20%. Calculate the net cash flow to the party receiving equity A and paying equity B.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for an outflow.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="22" data-difficulty="CFA-style exam level">
+  <h2>Question 22 - Carry - Continuous-compounding forward price</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An asset with no cash flows has a spot price of 900.00. The continuously compounded risk-free rate is 3.20%, and a forward expires in nine months. Calculate the no-arbitrage forward price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>11</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 12 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 12/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="23" data-difficulty="CFA-style exam level">
+  <h2>Question 23 - Carry - Overpriced forward arbitrage profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An asset with no cash flows trades at 205.00. The one-year risk-free rate is 4.00% with annual compounding. A one-year forward is quoted at 216.00. An arbitrageur carries 25 units and sells the forward. Calculate the total risk-free profit at expiration.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="24" data-difficulty="CFA-style exam level">
+  <h2>Question 24 - Carry - Reverse-carry arbitrage profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An asset with no cash flows trades at 150.00. The six-month risk-free rate is 3.00% with annual compounding. A six-month forward is quoted at 149.00. An arbitrageur reverse-carries 40 units and buys the forward. Calculate the total risk-free profit at expiration.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>12</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 13 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 13/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="25" data-difficulty="CFA-style exam level">
+  <h2>Question 25 - Carry - Interim long-forward value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A long forward was entered at a delivery price of 330.00. The current forward price for the same expiration is 338.00. There are 0.40 years remaining, the annual risk-free rate is 4.50%, and the contract covers 100 units. Calculate the current value of the long position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="26" data-difficulty="CFA-style exam level">
+  <h2>Question 26 - Carry - Price with costs and benefits</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A productive asset has a spot price of 800.00. Over the six-month forward horizon, the present value of carry costs is 6.00 and the present value of carry benefits is 18.00. The annual risk-free rate is 5.00% with annual compounding. Calculate the no-arbitrage forward price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>13</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 14 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 14/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="27" data-difficulty="CFA-style exam level">
+  <h2>Question 27 - Equity - Existing forward value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A long equity forward has a delivery price of 510.00 and six months remaining. The stock now trades at 525.00, there are no dividends before expiration, and the annual risk-free rate is 3.50%. The contract covers 40 shares. Calculate the current value of the long position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="28" data-difficulty="CFA-style exam level">
+  <h2>Question 28 - Equity - Short forward after dividend announcement</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A short equity forward covers 100 shares, has a delivery price of 300.00, and has six months remaining. The stock trades at 292.00. A 2.40 dividend will be paid three months from now, and the annual risk-free rate is 2.50%. Calculate the current value of the short position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>14</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 15 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 15/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="29" data-difficulty="CFA-style exam level">
+  <h2>Question 29 - Equity - Forward with two dividends</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A stock trades at 150.00. A nine-month forward is being priced. Dividends of 1.20 and 1.30 will be paid in three and six months, respectively. The annual risk-free rate is 3.00% with annual compounding. Calculate the no-arbitrage forward price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="30" data-difficulty="CFA-style exam level">
+  <h2>Question 30 - Equity - Intraday futures position</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A trader is long six equity-index futures contracts with a multiplier of 25 per index point. The prior settlement price was 5,004.20 and the current futures price before settlement is 5,020.80. Calculate the accumulated value of the position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>15</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 16 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 16/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="31" data-difficulty="CFA-style exam level">
+  <h2>Question 31 - Equity - Spot index implied by futures</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A four-tenths-year equity-index futures contract is priced at 3,980. The continuously compounded financing rate is 2.60% and the continuously compounded dividend yield is 1.80%. Calculate the spot index level implied by no-arbitrage pricing.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="32" data-difficulty="CFA-style exam level">
+  <h2>Question 32 - Interest rate - Price a 3 by 9 FRA</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The 90-day market-reference rate is 2.20% and the 270-day rate is 2.80%, both quoted on an annual add-on basis using 30/360. Calculate the no-arbitrage fixed rate on a 3 by 9 FRA.</p>
+  <p class="rounding">Report as an annualized percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>16</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 17 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 17/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="33" data-difficulty="CFA-style exam level">
+  <h2>Question 33 - Interest rate - Long FRA advanced settlement</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">At expiration of a receive-floating FRA, the notional amount is 15,000,000, the observed 90-day market-reference rate is 3.40%, the fixed FRA rate is 2.90%, and the discount rate is 3.20%. The contract is advanced set and advanced settled using 90/360. Calculate the settlement amount to the long party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a payment.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="34" data-difficulty="CFA-style exam level">
+  <h2>Question 34 - Interest rate - Short FRA advanced settlement</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">At expiration of a receive-fixed FRA, the notional amount is 12,000,000, the observed 180-day market-reference rate is 4.40%, the fixed FRA rate is 4.10%, and the discount rate is 4.30%. The contract is advanced set and advanced settled using 180/360. Calculate the settlement amount to the short party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a payment.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>17</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 18 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 18/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="35" data-difficulty="CFA-style exam level">
+  <h2>Question 35 - Interest rate - Existing long FRA value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-floating FRA has notional amount 25,000,000 and an original fixed rate of 2.50%. A new offsetting FRA for the same 90-day underlying period is quoted at 3.10%. The appropriate discount rate is 2.80%, and the certain offsetting cash flow is 0.50 years from the valuation date. Calculate the current value of the original long FRA.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>18</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 19 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 19/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="36" data-difficulty="CFA-style exam level">
+  <h2>Question 36 - Interest rate - Reprice then value an FRA</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-floating FRA has notional amount 20,000,000, an original fixed rate of 1.50%, and a 90-day underlying period. At valuation, the 90-day spot rate is 1.80% and the 180-day spot rate is 2.10%, on 30/360. Use the 180-day rate to discount over 180 days. First calculate the new FRA rate, then calculate the value of the original FRA.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>19</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 20 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 20/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="37" data-difficulty="CFA-style exam level">
+  <h2>Question 37 - Fixed income - Equilibrium quoted futures price</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A deliverable bond has a clean price of 111.20 and accrued interest of 0.15 per 100 par. A three-month futures contract has a conversion factor of 0.7600. At futures expiration, accrued interest will be 0.45. No coupon is paid before expiration, and the annual risk-free rate is 1.20%. Calculate the no-arbitrage quoted futures price.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="38" data-difficulty="CFA-style exam level">
+  <h2>Question 38 - Fixed income - Futures price with coupon carry</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A bond has a clean price of 98.70 and accrued interest of 0.40 per 100 par. A six-month futures contract has a conversion factor of 0.9100. Accrued interest at expiration will be 0.90. A coupon of 2.50 per 100 par will be paid three months from now. The annual risk-free rate is 2.00%. Calculate the no-arbitrage quoted futures price.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>20</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 21 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 21/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="39" data-difficulty="CFA-style exam level">
+  <h2>Question 39 - Fixed income - Bond forward position value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A trader is long four bond forward contracts, each with notional amount 200,000. The delivery price was 142.00 per 100 par. The current forward price is 144.50, one quarter-year remains, and the annual discount rate is 1.00%. Calculate the current value of the position.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="40" data-difficulty="CFA-style exam level">
+  <h2>Question 40 - Fixed income - Overpriced futures arbitrage profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A bond has a clean price of 109.00 and accrued interest of 0.20 per 100 par. The present value of coupons paid during the six-month futures horizon is 1.50. The annual financing rate is 1.50%. The quoted futures price is 126.00, the conversion factor is 0.8800, and accrued interest at delivery is 0.30. Calculate the carry-arbitrage profit at futures expiration per 100 par.</p>
+  <p class="rounding">Round to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>21</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 22 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 22/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="41" data-difficulty="CFA-style exam level">
+  <h2>Question 41 - Fixed income - Present value of arbitrage profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Use the following bond-futures data per 100 par: clean bond price 109.00, current accrued interest 0.20, present value of coupons during the six-month horizon 1.50, annual financing rate 1.50%, quoted futures price 126.00, conversion factor 0.8800, and delivery-date accrued interest 0.30. Calculate the time-zero present value of the arbitrage profit.</p>
+  <p class="rounding">Round to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="42" data-difficulty="CFA-style exam level">
+  <h2>Question 42 - Interest swap - Annual fixed swap rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A four-year interest rate swap settles annually. The present value factors for Years 1 through 4 are 0.9700, 0.9400, 0.9100, and 0.8800. Calculate the equilibrium annual fixed swap rate.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>22</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 23 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 23/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="43" data-difficulty="CFA-style exam level">
+  <h2>Question 43 - Interest swap - Quarterly fixed swap rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A one-year interest rate swap settles quarterly using 90/360. The present value factors for the four settlement dates are 0.9950, 0.9880, 0.9800, and 0.9710. Calculate the annualized equilibrium fixed swap rate.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="44" data-difficulty="CFA-style exam level">
+  <h2>Question 44 - Interest swap - Fixed-bond replication value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A fixed-rate bond used to replicate a swap has par value 1, a quarterly coupon of 0.0100, and present value factors 0.9950, 0.9880, 0.9800, and 0.9710. Calculate the bond&#x27;s value per unit of par.</p>
+  <p class="rounding">Round to 6 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>23</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 24 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 24/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="45" data-difficulty="CFA-style exam level">
+  <h2>Question 45 - Interest swap - Receive-fixed swap value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-fixed swap has notional amount 100,000,000, semiannual settlement, an original fixed rate of 3.00%, and a current offsetting fixed rate of 2.40%. The sum of present value factors for the remaining payments is 5.60. Calculate the current value to the receive-fixed party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="46" data-difficulty="CFA-style exam level">
+  <h2>Question 46 - Interest swap - Pay-fixed swap value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A pay-fixed swap has notional amount 60,000,000, quarterly settlement, an original fixed rate of 1.70%, and a current offsetting fixed rate of 2.20%. The sum of present value factors for the remaining payments is 7.40. Calculate the current value to the pay-fixed party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>24</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 25 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 25/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="47" data-difficulty="CFA-style exam level">
+  <h2>Question 47 - Currency swap - Fixed rate in currency A</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A one-year fixed-for-fixed currency swap settles quarterly. Currency A present value factors are 0.9900, 0.9780, 0.9650, and 0.9500. Calculate the annualized equilibrium fixed rate on the currency-A leg.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="48" data-difficulty="CFA-style exam level">
+  <h2>Question 48 - Currency swap - Fixed rate in currency B</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A one-year fixed-for-fixed currency swap settles quarterly. Currency B present value factors are 0.9970, 0.9930, 0.9880, and 0.9820. Calculate the annualized equilibrium fixed rate on the currency-B leg.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>25</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 26 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 26/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="49" data-difficulty="CFA-style exam level">
+  <h2>Question 49 - Currency swap - Value in currency A</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">At the valuation date, the fixed bond representing received currency-A cash flows is worth 105,000,000 units of A. The fixed bond representing paid currency-B cash flows is worth 82,000,000 units of B. The spot rate is 1.24 units of A per unit of B. Calculate the receive-A, pay-B swap value in currency A.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="50" data-difficulty="CFA-style exam level">
+  <h2>Question 50 - Currency swap - Opposite-party value in currency B</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-A, pay-B currency swap has a currency-A bond value of 72,000,000, a currency-B bond value of 60,000,000, and a spot rate of 1.18 units of A per unit of B. Calculate the swap value to the opposite party, expressed in currency B.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>26</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 27 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 27/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="51" data-difficulty="CFA-style exam level">
+  <h2>Question 51 - Currency swap - Periodic fixed-leg payment</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A quarterly fixed-for-fixed currency swap has a currency-A notional amount of 100,000,000 and an annual fixed rate of 2.70% on that leg. Calculate each quarterly payment in currency A. The two currency legs are paid separately and are not netted.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="52" data-difficulty="CFA-style exam level">
+  <h2>Question 52 - Equity swap - Pay-floating cash flow</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-equity, pay-floating swap has notional amount 12,000,000 and quarterly settlement. The equity return for the quarter is 1.80%, and the annual floating rate set at the start of the quarter is 3.20%. Calculate the net cash flow to the receive-equity party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for an outflow.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>27</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 28 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 28/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="53" data-difficulty="CFA-style exam level">
+  <h2>Question 53 - Equity swap - Comparable fixed rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A four-year receive-equity, pay-fixed swap settles annually. Present value factors for the settlement dates are 0.9800, 0.9500, 0.9200, and 0.8850. Calculate the equilibrium annual fixed rate for the equity swap.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="54" data-difficulty="CFA-style exam level">
+  <h2>Question 54 - Equity swap - Total-return leg with dividend</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-total-equity-return, pay-fixed swap has notional amount 8,000,000 and annual settlement. The reference equity began the period at 100, ended at 104, and paid a dividend of 2 during the period. The annual fixed rate is 1.00%. Calculate the net cash flow to the receive-equity party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for an outflow.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>28</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 29 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 29/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="55" data-difficulty="CFA-style exam level">
+  <h2>Question 55 - Equity swap - Current receive-fixed value</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-fixed, pay-equity swap has an implied fixed-bond value of 10,180,000. The equity notional is 10,000,000, the equity level at the last reset was 100, and the current level is 103. The implied bond par equals the equity notional. Calculate the swap&#x27;s current value to the receive-fixed party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="56" data-difficulty="CFA-style exam level">
+  <h2>Question 56 - Equity swap - Break-even equity level</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A receive-fixed, pay-equity swap has an implied fixed-bond value of 15,360,000. The equity notional and bond par are both 15,000,000, and the equity level at the last reset was 120. Calculate the current equity level that would make the swap value zero.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>29</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 30 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 30/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="57" data-difficulty="Very difficult">
+  <h2>Question 57 - Carry - Interim value with costs and benefits</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A long forward was initiated at 1,035.00 per unit. Five months remain. The underlying now trades at 1,060.00; the present values at the valuation date of remaining carry costs and benefits are 4.50 and 22.00, respectively. The annual risk-free rate is 3.00%, and the contract covers 20 units. Calculate the current value of the long position.</p>
+  <p class="rounding">Round to 2 decimal places. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>30</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 31 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 31/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="58" data-difficulty="Very difficult">
+  <h2>Question 58 - Carry - Implied continuous carry benefit</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An asset has a spot price of 1,000 and a nine-month forward price of 975. The continuously compounded financing rate is 2.50%, and continuous carry costs are 0.60%. Using the continuous carry model, calculate the continuously compounded carry-benefit yield implied by the forward price.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>31</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 32 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 32/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="59" data-difficulty="Very difficult">
+  <h2>Question 59 - Equity - Implied continuous dividend yield</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An equity index is at 6,200 and its six-month futures price is 6,100. The continuously compounded financing rate is 3.00%. Calculate the continuously compounded dividend yield implied by no-arbitrage pricing.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>32</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 33 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 33/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="60" data-difficulty="Very difficult">
+  <h2>Question 60 - Equity - Spot level for a target short value</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A short equity forward covers 100 shares, has a delivery price of 250.00, and has six months remaining. A 3.00 dividend will be paid in three months, and the annual risk-free rate is 4.00%. Calculate the current stock price at which the short position would have a positive value of exactly 1,200.00.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>33</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 34 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 34/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="61" data-difficulty="Very difficult">
+  <h2>Question 61 - Interest rate - Recover the longer spot rate</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A 3 by 9 FRA has a no-arbitrage fixed rate of 3.40%. The 90-day market-reference spot rate is 2.20%. Rates use 30/360 and the add-on convention. Calculate the 270-day spot rate implied by these data.</p>
+  <p class="rounding">Report as an annualized percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>34</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 35 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 35/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="62" data-difficulty="Very difficult">
+  <h2>Question 62 - Interest rate - Notional for a target settlement</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">At expiration, a receive-floating 180-day FRA observes a market-reference rate of 5.20%. The fixed FRA rate is 4.70%, and the discount rate is 5.00%. The contract is advanced set and advanced settled using 180/360. Calculate the notional amount that produces a settlement receipt of exactly 50,000.</p>
+  <p class="rounding">Round to the nearest currency unit.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>35</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 36 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 36/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="63" data-difficulty="Very difficult">
+  <h2>Question 63 - Fixed income - Cheapest-to-deliver net cost</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A bond futures contract is quoted at 118.00. For this exercise, define each candidate&#x27;s net delivery cost per 100 par as clean bond price minus quoted futures price times conversion factor. Candidate A has clean price 106.00 and conversion factor 0.9000; Candidate B has clean price 103.50 and conversion factor 0.8850; Candidate C has clean price 110.20 and conversion factor 0.9300. Calculate the lowest net delivery cost.</p>
+  <table class="exhibit"><thead><tr><th scope="col">Candidate</th><th scope="col">Clean price</th><th scope="col">Conversion factor</th></tr></thead><tbody><tr><td>A</td><td>106.00</td><td>0.9000</td></tr><tr><td>B</td><td>103.50</td><td>0.8850</td></tr><tr><td>C</td><td>110.20</td><td>0.9300</td></tr></tbody></table>
+  <p class="rounding">Round to 3 decimal places. Use a negative sign when the invoice amount exceeds the clean price.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>36</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 37 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 37/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="64" data-difficulty="Very difficult">
+  <h2>Question 64 - Fixed income - Implied equilibrium conversion factor</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A deliverable bond has clean price 104.80 and accrued interest 0.35 per 100 par. A nine-month futures contract is quoted at 121.40. Accrued interest at expiration will be 1.10, the future value at expiration of coupons paid during the contract is 2.20, and the annual financing rate is 2.40%. Calculate the conversion factor that would eliminate arbitrage.</p>
+  <p class="rounding">Round to 6 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>37</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 38 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 38/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="65" data-difficulty="Very difficult">
+  <h2>Question 65 - Interest swap - Rate implied by target value</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A receive-fixed swap has notional amount 100,000,000, semiannual settlement, and an original fixed rate of 4.00%. The sum of present value factors for remaining payments is 7.50. Calculate the current equilibrium fixed swap rate that would make the receive-fixed swap worth exactly 2,000,000.</p>
+  <p class="rounding">Report as a percentage, rounded to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>38</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 39 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 39/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="66" data-difficulty="Very difficult">
+  <h2>Question 66 - Interest swap - Full bond-replication value</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A receive-fixed, pay-floating swap is valued on a floating-rate reset date. The notional amount is 75,000,000. The fixed-leg coupon per unit notional is 0.0125, remaining present value factors are 0.9900, 0.9720, 0.9510, and 0.9250, and the floating-rate bond is worth par. Using the bond-replication approach, calculate the swap value to the receive-fixed party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>39</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 40 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 40/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="67" data-difficulty="Very difficult">
+  <h2>Question 67 - Currency swap - Full two-bond valuation</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A receive-A, pay-B fixed-for-fixed currency swap has quarterly payments. The A notional is 100,000,000, fixed rate is 2.80%, and remaining A present value factors are 0.9950, 0.9860, and 0.9740. The B notional is 80,000,000, fixed rate is 1.60%, and remaining B present value factors are 0.9970, 0.9910, and 0.9830. The spot rate is 1.22 units of A per unit of B. Calculate the swap value in currency A.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>40</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 41 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 41/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="68" data-difficulty="Very difficult">
+  <h2>Question 68 - Currency swap - Break-even spot exchange rate</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A receive-A, pay-B fixed-for-fixed currency swap has semiannual payments. The A notional is 90,000,000, fixed rate is 3.00%, and remaining A present value factors are 0.9800 and 0.9500. The B notional is 70,000,000, fixed rate is 2.00%, and remaining B present value factors are 0.9900 and 0.9700. Calculate the spot exchange rate, in units of A per unit of B, that would make the swap value zero.</p>
+  <p class="rounding">Round to 6 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>41</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 42 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 42/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="69" data-difficulty="Very difficult">
+  <h2>Question 69 - Equity swap - Value when par differs from notional</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A receive-fixed, pay-equity swap has an implied fixed-bond value of 12,400,000. The equity notional is 12,000,000, the bond par is 13,000,000, and the maturity present value factor for the 1,000,000 par difference is 0.9400. The equity level moved from 100 at the last reset to 98. Calculate the current swap value to the receive-fixed party.</p>
+  <p class="rounding">Round to the nearest currency unit. Use a negative sign for a loss.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>42</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 43 of 43">
+  <header class="page-header">
+    <div class="header-row"><h1>Derivatives LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 43/43</span></div>
+    <div class="subtitle">Original numerical practice | Pricing and Valuation of Forward Commitments</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="70" data-difficulty="Very difficult">
+  <h2>Question 70 - Equity swap - Break-even level from cash-flow PVs</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A four-year receive-fixed, pay-equity swap settles annually. The equity notional and implied bond par are both 20,000,000, the fixed rate is 2.00%, and the equity level at the last reset was 125. Present value factors for the four remaining dates are 0.9900, 0.9700, 0.9500, and 0.9200. First value the implied fixed-rate bond, then calculate the current equity level that would make the swap value zero.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>43</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 1 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="1"><td>1</td><td>Easy</td><td>Carry - Long forward expiration payoff</td><td>640.00 currency units</td></tr><tr data-answer-id="2"><td>2</td><td>Easy</td><td>Carry - Intraday futures value</td><td>720.00 currency units</td></tr><tr data-answer-id="3"><td>3</td><td>Easy</td><td>Carry - Forward price without cash flows</td><td>127.48 currency units</td></tr><tr data-answer-id="4"><td>4</td><td>Easy</td><td>Equity - Index futures price</td><td>4,191.61 index points</td></tr><tr data-answer-id="5"><td>5</td><td>Easy</td><td>Equity - Single-stock forward with dividend</td><td>83.03 currency units</td></tr><tr data-answer-id="6"><td>6</td><td>Easy</td><td>Equity - Value after futures settlement</td><td>0.00 currency units</td></tr><tr data-answer-id="7"><td>7</td><td>Easy</td><td>Interest rate - MRR deposit interest</td><td>96,000 currency units</td></tr><tr data-answer-id="8"><td>8</td><td>Easy</td><td>Interest rate - FRA underlying period</td><td>180 days</td></tr><tr data-answer-id="9"><td>9</td><td>Easy</td><td>Interest rate - Number of FRA rates</td><td>10 rates</td></tr><tr data-answer-id="10"><td>10</td><td>Easy</td><td>Fixed income - Accrued interest</td><td>12.50 currency units</td></tr><tr data-answer-id="11"><td>11</td><td>Easy</td><td>Fixed income - Full bond price</td><td>103.25 per 100 par</td></tr><tr data-answer-id="12"><td>12</td><td>Easy</td><td>Fixed income - Conversion-factor adjusted price</td><td>105.370 per 100 par</td></tr><tr data-answer-id="13"><td>13</td><td>Easy</td><td>Interest swap - Receive-fixed net payment</td><td>-50,000 currency units</td></tr><tr data-answer-id="14"><td>14</td><td>Easy</td><td>Interest swap - Present value factor</td><td>0.980152</td></tr><tr data-answer-id="15"><td>15</td><td>Easy</td><td>Interest swap - Synthetic floating-rate liability</td><td>-920,000 currency units</td></tr><tr data-answer-id="16"><td>16</td><td>Easy</td><td>Currency swap - Matched notional amount</td><td>120,000,000 currency units</td></tr><tr data-answer-id="17"><td>17</td><td>Easy</td><td>Currency swap - Initial value from bond notionals</td><td>0 currency units</td></tr><tr data-answer-id="18"><td>18</td><td>Easy</td><td>Currency swap - Final leg payment</td><td>50,250,000 currency units</td></tr><tr data-answer-id="19"><td>19</td><td>Easy</td><td>Equity swap - Positive equity return</td><td>130,000 currency units</td></tr><tr data-answer-id="20"><td>20</td><td>Easy</td><td>Equity swap - Negative equity return</td><td>-385,000 currency units</td></tr><tr data-answer-id="21"><td>21</td><td>Easy</td><td>Equity swap - Equity-for-equity cash flow</td><td>350,000 currency units</td></tr><tr data-answer-id="22"><td>22</td><td>CFA-style exam level</td><td>Carry - Continuous-compounding forward price</td><td>921.86 currency units</td></tr><tr data-answer-id="23"><td>23</td><td>CFA-style exam level</td><td>Carry - Overpriced forward arbitrage profit</td><td>70.00 currency units</td></tr><tr data-answer-id="24"><td>24</td><td>CFA-style exam level</td><td>Carry - Reverse-carry arbitrage profit</td><td>129.33 currency units</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 1/3</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 2 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="25"><td>25</td><td>CFA-style exam level</td><td>Carry - Interim long-forward value</td><td>786.04 currency units</td></tr><tr data-answer-id="26"><td>26</td><td>CFA-style exam level</td><td>Carry - Price with costs and benefits</td><td>807.46 currency units</td></tr><tr data-answer-id="27"><td>27</td><td>CFA-style exam level</td><td>Equity - Existing forward value</td><td>947.89 currency units</td></tr><tr data-answer-id="28"><td>28</td><td>CFA-style exam level</td><td>Equity - Short forward after dividend announcement</td><td>670.41 currency units</td></tr><tr data-answer-id="29"><td>29</td><td>CFA-style exam level</td><td>Equity - Forward with two dividends</td><td>150.83 currency units</td></tr><tr data-answer-id="30"><td>30</td><td>CFA-style exam level</td><td>Equity - Intraday futures position</td><td>2,490.00 currency units</td></tr><tr data-answer-id="31"><td>31</td><td>CFA-style exam level</td><td>Equity - Spot index implied by futures</td><td>3,967.28 index points</td></tr><tr data-answer-id="32"><td>32</td><td>CFA-style exam level</td><td>Interest rate - Price a 3 by 9 FRA</td><td>3.083 %</td></tr><tr data-answer-id="33"><td>33</td><td>CFA-style exam level</td><td>Interest rate - Long FRA advanced settlement</td><td>18,601 currency units</td></tr><tr data-answer-id="34"><td>34</td><td>CFA-style exam level</td><td>Interest rate - Short FRA advanced settlement</td><td>-17,621 currency units</td></tr><tr data-answer-id="35"><td>35</td><td>CFA-style exam level</td><td>Interest rate - Existing long FRA value</td><td>36,982 currency units</td></tr><tr data-answer-id="36"><td>36</td><td>CFA-style exam level</td><td>Interest rate - Reprice then value an FRA</td><td>44,000 currency units</td></tr><tr data-answer-id="37"><td>37</td><td>CFA-style exam level</td><td>Fixed income - Equilibrium quoted futures price</td><td>146.359 per 100 par</td></tr><tr data-answer-id="38"><td>38</td><td>CFA-style exam level</td><td>Fixed income - Futures price with coupon carry</td><td>106.235 per 100 par</td></tr><tr data-answer-id="39"><td>39</td><td>CFA-style exam level</td><td>Fixed income - Bond forward position value</td><td>19,950 currency units</td></tr><tr data-answer-id="40"><td>40</td><td>CFA-style exam level</td><td>Fixed income - Overpriced futures arbitrage profit</td><td>2.6753 per 100 par</td></tr><tr data-answer-id="41"><td>41</td><td>CFA-style exam level</td><td>Fixed income - Present value of arbitrage profit</td><td>2.6554 per 100 par</td></tr><tr data-answer-id="42"><td>42</td><td>CFA-style exam level</td><td>Interest swap - Annual fixed swap rate</td><td>3.243 %</td></tr><tr data-answer-id="43"><td>43</td><td>CFA-style exam level</td><td>Interest swap - Quarterly fixed swap rate</td><td>2.949 %</td></tr><tr data-answer-id="44"><td>44</td><td>CFA-style exam level</td><td>Interest swap - Fixed-bond replication value</td><td>1.010340 per 1 par</td></tr><tr data-answer-id="45"><td>45</td><td>CFA-style exam level</td><td>Interest swap - Receive-fixed swap value</td><td>1,680,000 currency units</td></tr><tr data-answer-id="46"><td>46</td><td>CFA-style exam level</td><td>Interest swap - Pay-fixed swap value</td><td>555,000 currency units</td></tr><tr data-answer-id="47"><td>47</td><td>CFA-style exam level</td><td>Currency swap - Fixed rate in currency A</td><td>5.151 %</td></tr><tr data-answer-id="48"><td>48</td><td>CFA-style exam level</td><td>Currency swap - Fixed rate in currency B</td><td>1.818 %</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 2/3</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 3 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="49"><td>49</td><td>CFA-style exam level</td><td>Currency swap - Value in currency A</td><td>3,320,000 currency units</td></tr><tr data-answer-id="50"><td>50</td><td>CFA-style exam level</td><td>Currency swap - Opposite-party value in currency B</td><td>-1,016,949 currency units</td></tr><tr data-answer-id="51"><td>51</td><td>CFA-style exam level</td><td>Currency swap - Periodic fixed-leg payment</td><td>675,000 currency units</td></tr><tr data-answer-id="52"><td>52</td><td>CFA-style exam level</td><td>Equity swap - Pay-floating cash flow</td><td>120,000 currency units</td></tr><tr data-answer-id="53"><td>53</td><td>CFA-style exam level</td><td>Equity swap - Comparable fixed rate</td><td>3.079 %</td></tr><tr data-answer-id="54"><td>54</td><td>CFA-style exam level</td><td>Equity swap - Total-return leg with dividend</td><td>400,000 currency units</td></tr><tr data-answer-id="55"><td>55</td><td>CFA-style exam level</td><td>Equity swap - Current receive-fixed value</td><td>-120,000 currency units</td></tr><tr data-answer-id="56"><td>56</td><td>CFA-style exam level</td><td>Equity swap - Break-even equity level</td><td>122.880 index points</td></tr><tr data-answer-id="57"><td>57</td><td>Very difficult</td><td>Carry - Interim value with costs and benefits</td><td>403.38 currency units</td></tr><tr data-answer-id="58"><td>58</td><td>Very difficult</td><td>Carry - Implied continuous carry benefit</td><td>6.476 %</td></tr><tr data-answer-id="59"><td>59</td><td>Very difficult</td><td>Equity - Implied continuous dividend yield</td><td>6.252 %</td></tr><tr data-answer-id="60"><td>60</td><td>Very difficult</td><td>Equity - Spot level for a target short value</td><td>236.12 currency units</td></tr><tr data-answer-id="61"><td>61</td><td>Very difficult</td><td>Interest rate - Recover the longer spot rate</td><td>3.012 %</td></tr><tr data-answer-id="62"><td>62</td><td>Very difficult</td><td>Interest rate - Notional for a target settlement</td><td>20,500,000 currency units</td></tr><tr data-answer-id="63"><td>63</td><td>Very difficult</td><td>Fixed income - Cheapest-to-deliver net cost</td><td>-0.930 per 100 par</td></tr><tr data-answer-id="64"><td>64</td><td>Very difficult</td><td>Fixed income - Implied equilibrium conversion factor</td><td>0.854506</td></tr><tr data-answer-id="65"><td>65</td><td>Very difficult</td><td>Interest swap - Rate implied by target value</td><td>3.467 %</td></tr><tr data-answer-id="66"><td>66</td><td>Very difficult</td><td>Interest swap - Full bond-replication value</td><td>-2,026,875 currency units</td></tr><tr data-answer-id="67"><td>67</td><td>Very difficult</td><td>Currency swap - Full two-bond valuation</td><td>2,367,822 currency units</td></tr><tr data-answer-id="68"><td>68</td><td>Very difficult</td><td>Currency swap - Break-even spot exchange rate</td><td>1.271878</td></tr><tr data-answer-id="69"><td>69</td><td>Very difficult</td><td>Equity swap - Value when par differs from notional</td><td>-300,000 currency units</td></tr><tr data-answer-id="70"><td>70</td><td>Very difficult</td><td>Equity swap - Break-even level from cash-flow PVs</td><td>124.575 index points</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 3/3</span></footer>
+</section>
+<script id="workbook-manifest" type="application/json">{"coverage": [{"edge": true, "id": "carry-expiration-payoff", "topic": "Carry Arbitrage and Generic Forwards: Carry - Long forward expiration payoff"}, {"edge": true, "id": "carry-futures-intraday", "topic": "Carry Arbitrage and Generic Forwards: Carry - Intraday futures value"}, {"edge": false, "id": "carry-annual-price", "topic": "Carry Arbitrage and Generic Forwards: Carry - Forward price without cash flows"}, {"edge": false, "id": "equity-index-price", "topic": "Equity Forwards and Futures: Equity - Index futures price"}, {"edge": true, "id": "equity-discrete-dividend", "topic": "Equity Forwards and Futures: Equity - Single-stock forward with dividend"}, {"edge": true, "id": "equity-futures-reset", "topic": "Equity Forwards and Futures: Equity - Value after futures settlement"}, {"edge": false, "id": "fra-deposit-interest", "topic": "Interest Rate Forwards and Futures: Interest rate - MRR deposit interest"}, {"edge": true, "id": "fra-underlying-period", "topic": "Interest Rate Forwards and Futures: Interest rate - FRA underlying period"}, {"edge": false, "id": "fra-rate-count", "topic": "Interest Rate Forwards and Futures: Interest rate - Number of FRA rates"}, {"edge": false, "id": "bond-accrued-interest", "topic": "Fixed-Income Forwards and Futures: Fixed income - Accrued interest"}, {"edge": false, "id": "bond-dirty-price", "topic": "Fixed-Income Forwards and Futures: Fixed income - Full bond price"}, {"edge": false, "id": "bond-adjusted-futures", "topic": "Fixed-Income Forwards and Futures: Fixed income - Conversion-factor adjusted price"}, {"edge": false, "id": "irs-net-payment", "topic": "Interest Rate Swaps: Interest swap - Receive-fixed net payment"}, {"edge": false, "id": "irs-pv-factor", "topic": "Interest Rate Swaps: Interest swap - Present value factor"}, {"edge": true, "id": "irs-synthetic-floating", "topic": "Interest Rate Swaps: Interest swap - Synthetic floating-rate liability"}, {"edge": false, "id": "currency-notional", "topic": "Currency Swaps: Currency swap - Matched notional amount"}, {"edge": false, "id": "currency-initial-value", "topic": "Currency Swaps: Currency swap - Initial value from bond notionals"}, {"edge": true, "id": "currency-final-payment", "topic": "Currency Swaps: Currency swap - Final leg payment"}, {"edge": false, "id": "equity-swap-positive", "topic": "Equity Swaps: Equity swap - Positive equity return"}, {"edge": true, "id": "equity-swap-negative", "topic": "Equity Swaps: Equity swap - Negative equity return"}, {"edge": false, "id": "equity-for-equity", "topic": "Equity Swaps: Equity swap - Equity-for-equity cash flow"}, {"edge": false, "id": "carry-continuous-price", "topic": "Carry Arbitrage and Generic Forwards: Carry - Continuous-compounding forward price"}, {"edge": false, "id": "carry-overpriced-profit", "topic": "Carry Arbitrage and Generic Forwards: Carry - Overpriced forward arbitrage profit"}, {"edge": false, "id": "carry-underpriced-profit", "topic": "Carry Arbitrage and Generic Forwards: Carry - Reverse-carry arbitrage profit"}, {"edge": false, "id": "carry-interim-value", "topic": "Carry Arbitrage and Generic Forwards: Carry - Interim long-forward value"}, {"edge": false, "id": "carry-cost-benefit-price", "topic": "Carry Arbitrage and Generic Forwards: Carry - Price with costs and benefits"}, {"edge": false, "id": "equity-forward-current-value", "topic": "Equity Forwards and Futures: Equity - Existing forward value"}, {"edge": true, "id": "equity-short-dividend-value", "topic": "Equity Forwards and Futures: Equity - Short forward after dividend announcement"}, {"edge": false, "id": "equity-multiple-dividends", "topic": "Equity Forwards and Futures: Equity - Forward with two dividends"}, {"edge": false, "id": "equity-futures-position", "topic": "Equity Forwards and Futures: Equity - Intraday futures position"}, {"edge": false, "id": "equity-implied-spot", "topic": "Equity Forwards and Futures: Equity - Spot index implied by futures"}, {"edge": false, "id": "fra-fixed-rate", "topic": "Interest Rate Forwards and Futures: Interest rate - Price a 3 by 9 FRA"}, {"edge": true, "id": "fra-long-settlement", "topic": "Interest Rate Forwards and Futures: Interest rate - Long FRA advanced settlement"}, {"edge": true, "id": "fra-short-settlement", "topic": "Interest Rate Forwards and Futures: Interest rate - Short FRA advanced settlement"}, {"edge": false, "id": "fra-interim-value", "topic": "Interest Rate Forwards and Futures: Interest rate - Existing long FRA value"}, {"edge": false, "id": "fra-value-from-spots", "topic": "Interest Rate Forwards and Futures: Interest rate - Reprice then value an FRA"}, {"edge": false, "id": "bond-equilibrium-quote", "topic": "Fixed-Income Forwards and Futures: Fixed income - Equilibrium quoted futures price"}, {"edge": true, "id": "bond-coupon-carry", "topic": "Fixed-Income Forwards and Futures: Fixed income - Futures price with coupon carry"}, {"edge": false, "id": "bond-forward-value", "topic": "Fixed-Income Forwards and Futures: Fixed income - Bond forward position value"}, {"edge": false, "id": "bond-arbitrage-expiry", "topic": "Fixed-Income Forwards and Futures: Fixed income - Overpriced futures arbitrage profit"}, {"edge": false, "id": "bond-arbitrage-pv", "topic": "Fixed-Income Forwards and Futures: Fixed income - Present value of arbitrage profit"}, {"edge": false, "id": "irs-annual-swap-rate", "topic": "Interest Rate Swaps: Interest swap - Annual fixed swap rate"}, {"edge": true, "id": "irs-quarterly-swap-rate", "topic": "Interest Rate Swaps: Interest swap - Quarterly fixed swap rate"}, {"edge": false, "id": "irs-fixed-bond-value", "topic": "Interest Rate Swaps: Interest swap - Fixed-bond replication value"}, {"edge": false, "id": "irs-receive-fixed-value", "topic": "Interest Rate Swaps: Interest swap - Receive-fixed swap value"}, {"edge": false, "id": "irs-pay-fixed-value", "topic": "Interest Rate Swaps: Interest swap - Pay-fixed swap value"}, {"edge": false, "id": "currency-rate-a", "topic": "Currency Swaps: Currency swap - Fixed rate in currency A"}, {"edge": false, "id": "currency-rate-b", "topic": "Currency Swaps: Currency swap - Fixed rate in currency B"}, {"edge": false, "id": "currency-value-a", "topic": "Currency Swaps: Currency swap - Value in currency A"}, {"edge": true, "id": "currency-opposite-value", "topic": "Currency Swaps: Currency swap - Opposite-party value in currency B"}, {"edge": true, "id": "currency-periodic-payment", "topic": "Currency Swaps: Currency swap - Periodic fixed-leg payment"}, {"edge": false, "id": "equity-pay-floating", "topic": "Equity Swaps: Equity swap - Pay-floating cash flow"}, {"edge": false, "id": "equity-fixed-rate", "topic": "Equity Swaps: Equity swap - Comparable fixed rate"}, {"edge": true, "id": "equity-total-return", "topic": "Equity Swaps: Equity swap - Total-return leg with dividend"}, {"edge": false, "id": "equity-swap-current-value", "topic": "Equity Swaps: Equity swap - Current receive-fixed value"}, {"edge": false, "id": "equity-break-even-level", "topic": "Equity Swaps: Equity swap - Break-even equity level"}, {"edge": false, "id": "carry-interim-cost-benefit", "topic": "Carry Arbitrage and Generic Forwards: Carry - Interim value with costs and benefits"}, {"edge": false, "id": "carry-implied-benefit-yield", "topic": "Carry Arbitrage and Generic Forwards: Carry - Implied continuous carry benefit"}, {"edge": false, "id": "equity-implied-dividend-yield", "topic": "Equity Forwards and Futures: Equity - Implied continuous dividend yield"}, {"edge": false, "id": "equity-target-short-value", "topic": "Equity Forwards and Futures: Equity - Spot level for a target short value"}, {"edge": false, "id": "fra-implied-long-spot", "topic": "Interest Rate Forwards and Futures: Interest rate - Recover the longer spot rate"}, {"edge": false, "id": "fra-target-notional", "topic": "Interest Rate Forwards and Futures: Interest rate - Notional for a target settlement"}, {"edge": true, "id": "bond-cheapest-deliverable", "topic": "Fixed-Income Forwards and Futures: Fixed income - Cheapest-to-deliver net cost"}, {"edge": false, "id": "bond-implied-conversion-factor", "topic": "Fixed-Income Forwards and Futures: Fixed income - Implied equilibrium conversion factor"}, {"edge": false, "id": "irs-implied-current-rate", "topic": "Interest Rate Swaps: Interest swap - Rate implied by target value"}, {"edge": false, "id": "irs-bond-replication-value", "topic": "Interest Rate Swaps: Interest swap - Full bond-replication value"}, {"edge": false, "id": "currency-full-valuation", "topic": "Currency Swaps: Currency swap - Full two-bond valuation"}, {"edge": false, "id": "currency-break-even-spot", "topic": "Currency Swaps: Currency swap - Break-even spot exchange rate"}, {"edge": true, "id": "equity-par-difference", "topic": "Equity Swaps: Equity swap - Value when par differs from notional"}, {"edge": false, "id": "equity-break-even-from-pv", "topic": "Equity Swaps: Equity swap - Break-even level from cash-flow PVs"}], "coverage_count": 70, "difficulty_counts": {"CFA-style exam level": 35, "Easy": 21, "Very difficult": 14}, "edge_count": 18, "question_count": 70, "questions": [{"answer": "640.00 currency units", "coverage_ids": ["carry-expiration-payoff"], "difficulty": "Easy", "id": 1}, {"answer": "720.00 currency units", "coverage_ids": ["carry-futures-intraday"], "difficulty": "Easy", "id": 2}, {"answer": "127.48 currency units", "coverage_ids": ["carry-annual-price"], "difficulty": "Easy", "id": 3}, {"answer": "4,191.61 index points", "coverage_ids": ["equity-index-price"], "difficulty": "Easy", "id": 4}, {"answer": "83.03 currency units", "coverage_ids": ["equity-discrete-dividend"], "difficulty": "Easy", "id": 5}, {"answer": "0.00 currency units", "coverage_ids": ["equity-futures-reset"], "difficulty": "Easy", "id": 6}, {"answer": "96,000 currency units", "coverage_ids": ["fra-deposit-interest"], "difficulty": "Easy", "id": 7}, {"answer": "180 days", "coverage_ids": ["fra-underlying-period"], "difficulty": "Easy", "id": 8}, {"answer": "10 rates", "coverage_ids": ["fra-rate-count"], "difficulty": "Easy", "id": 9}, {"answer": "12.50 currency units", "coverage_ids": ["bond-accrued-interest"], "difficulty": "Easy", "id": 10}, {"answer": "103.25 per 100 par", "coverage_ids": ["bond-dirty-price"], "difficulty": "Easy", "id": 11}, {"answer": "105.370 per 100 par", "coverage_ids": ["bond-adjusted-futures"], "difficulty": "Easy", "id": 12}, {"answer": "-50,000 currency units", "coverage_ids": ["irs-net-payment"], "difficulty": "Easy", "id": 13}, {"answer": "0.980152", "coverage_ids": ["irs-pv-factor"], "difficulty": "Easy", "id": 14}, {"answer": "-920,000 currency units", "coverage_ids": ["irs-synthetic-floating"], "difficulty": "Easy", "id": 15}, {"answer": "120,000,000 currency units", "coverage_ids": ["currency-notional"], "difficulty": "Easy", "id": 16}, {"answer": "0 currency units", "coverage_ids": ["currency-initial-value"], "difficulty": "Easy", "id": 17}, {"answer": "50,250,000 currency units", "coverage_ids": ["currency-final-payment"], "difficulty": "Easy", "id": 18}, {"answer": "130,000 currency units", "coverage_ids": ["equity-swap-positive"], "difficulty": "Easy", "id": 19}, {"answer": "-385,000 currency units", "coverage_ids": ["equity-swap-negative"], "difficulty": "Easy", "id": 20}, {"answer": "350,000 currency units", "coverage_ids": ["equity-for-equity"], "difficulty": "Easy", "id": 21}, {"answer": "921.86 currency units", "coverage_ids": ["carry-continuous-price"], "difficulty": "CFA-style exam level", "id": 22}, {"answer": "70.00 currency units", "coverage_ids": ["carry-overpriced-profit"], "difficulty": "CFA-style exam level", "id": 23}, {"answer": "129.33 currency units", "coverage_ids": ["carry-underpriced-profit"], "difficulty": "CFA-style exam level", "id": 24}, {"answer": "786.04 currency units", "coverage_ids": ["carry-interim-value"], "difficulty": "CFA-style exam level", "id": 25}, {"answer": "807.46 currency units", "coverage_ids": ["carry-cost-benefit-price"], "difficulty": "CFA-style exam level", "id": 26}, {"answer": "947.89 currency units", "coverage_ids": ["equity-forward-current-value"], "difficulty": "CFA-style exam level", "id": 27}, {"answer": "670.41 currency units", "coverage_ids": ["equity-short-dividend-value"], "difficulty": "CFA-style exam level", "id": 28}, {"answer": "150.83 currency units", "coverage_ids": ["equity-multiple-dividends"], "difficulty": "CFA-style exam level", "id": 29}, {"answer": "2,490.00 currency units", "coverage_ids": ["equity-futures-position"], "difficulty": "CFA-style exam level", "id": 30}, {"answer": "3,967.28 index points", "coverage_ids": ["equity-implied-spot"], "difficulty": "CFA-style exam level", "id": 31}, {"answer": "3.083 %", "coverage_ids": ["fra-fixed-rate"], "difficulty": "CFA-style exam level", "id": 32}, {"answer": "18,601 currency units", "coverage_ids": ["fra-long-settlement"], "difficulty": "CFA-style exam level", "id": 33}, {"answer": "-17,621 currency units", "coverage_ids": ["fra-short-settlement"], "difficulty": "CFA-style exam level", "id": 34}, {"answer": "36,982 currency units", "coverage_ids": ["fra-interim-value"], "difficulty": "CFA-style exam level", "id": 35}, {"answer": "44,000 currency units", "coverage_ids": ["fra-value-from-spots"], "difficulty": "CFA-style exam level", "id": 36}, {"answer": "146.359 per 100 par", "coverage_ids": ["bond-equilibrium-quote"], "difficulty": "CFA-style exam level", "id": 37}, {"answer": "106.235 per 100 par", "coverage_ids": ["bond-coupon-carry"], "difficulty": "CFA-style exam level", "id": 38}, {"answer": "19,950 currency units", "coverage_ids": ["bond-forward-value"], "difficulty": "CFA-style exam level", "id": 39}, {"answer": "2.6753 per 100 par", "coverage_ids": ["bond-arbitrage-expiry"], "difficulty": "CFA-style exam level", "id": 40}, {"answer": "2.6554 per 100 par", "coverage_ids": ["bond-arbitrage-pv"], "difficulty": "CFA-style exam level", "id": 41}, {"answer": "3.243 %", "coverage_ids": ["irs-annual-swap-rate"], "difficulty": "CFA-style exam level", "id": 42}, {"answer": "2.949 %", "coverage_ids": ["irs-quarterly-swap-rate"], "difficulty": "CFA-style exam level", "id": 43}, {"answer": "1.010340 per 1 par", "coverage_ids": ["irs-fixed-bond-value"], "difficulty": "CFA-style exam level", "id": 44}, {"answer": "1,680,000 currency units", "coverage_ids": ["irs-receive-fixed-value"], "difficulty": "CFA-style exam level", "id": 45}, {"answer": "555,000 currency units", "coverage_ids": ["irs-pay-fixed-value"], "difficulty": "CFA-style exam level", "id": 46}, {"answer": "5.151 %", "coverage_ids": ["currency-rate-a"], "difficulty": "CFA-style exam level", "id": 47}, {"answer": "1.818 %", "coverage_ids": ["currency-rate-b"], "difficulty": "CFA-style exam level", "id": 48}, {"answer": "3,320,000 currency units", "coverage_ids": ["currency-value-a"], "difficulty": "CFA-style exam level", "id": 49}, {"answer": "-1,016,949 currency units", "coverage_ids": ["currency-opposite-value"], "difficulty": "CFA-style exam level", "id": 50}, {"answer": "675,000 currency units", "coverage_ids": ["currency-periodic-payment"], "difficulty": "CFA-style exam level", "id": 51}, {"answer": "120,000 currency units", "coverage_ids": ["equity-pay-floating"], "difficulty": "CFA-style exam level", "id": 52}, {"answer": "3.079 %", "coverage_ids": ["equity-fixed-rate"], "difficulty": "CFA-style exam level", "id": 53}, {"answer": "400,000 currency units", "coverage_ids": ["equity-total-return"], "difficulty": "CFA-style exam level", "id": 54}, {"answer": "-120,000 currency units", "coverage_ids": ["equity-swap-current-value"], "difficulty": "CFA-style exam level", "id": 55}, {"answer": "122.880 index points", "coverage_ids": ["equity-break-even-level"], "difficulty": "CFA-style exam level", "id": 56}, {"answer": "403.38 currency units", "coverage_ids": ["carry-interim-cost-benefit"], "difficulty": "Very difficult", "id": 57}, {"answer": "6.476 %", "coverage_ids": ["carry-implied-benefit-yield"], "difficulty": "Very difficult", "id": 58}, {"answer": "6.252 %", "coverage_ids": ["equity-implied-dividend-yield"], "difficulty": "Very difficult", "id": 59}, {"answer": "236.12 currency units", "coverage_ids": ["equity-target-short-value"], "difficulty": "Very difficult", "id": 60}, {"answer": "3.012 %", "coverage_ids": ["fra-implied-long-spot"], "difficulty": "Very difficult", "id": 61}, {"answer": "20,500,000 currency units", "coverage_ids": ["fra-target-notional"], "difficulty": "Very difficult", "id": 62}, {"answer": "-0.930 per 100 par", "coverage_ids": ["bond-cheapest-deliverable"], "difficulty": "Very difficult", "id": 63}, {"answer": "0.854506", "coverage_ids": ["bond-implied-conversion-factor"], "difficulty": "Very difficult", "id": 64}, {"answer": "3.467 %", "coverage_ids": ["irs-implied-current-rate"], "difficulty": "Very difficult", "id": 65}, {"answer": "-2,026,875 currency units", "coverage_ids": ["irs-bond-replication-value"], "difficulty": "Very difficult", "id": 66}, {"answer": "2,367,822 currency units", "coverage_ids": ["currency-full-valuation"], "difficulty": "Very difficult", "id": 67}, {"answer": "1.271878", "coverage_ids": ["currency-break-even-spot"], "difficulty": "Very difficult", "id": 68}, {"answer": "-300,000 currency units", "coverage_ids": ["equity-par-difference"], "difficulty": "Very difficult", "id": 69}, {"answer": "124.575 index points", "coverage_ids": ["equity-break-even-from-pv"], "difficulty": "Very difficult", "id": 70}], "spec_sha256": "a7651a7edbe1770c02fcc12cd2ae037dee2f8a0297c4343b50f04e6d90553e05"}</script>
+</body>
+</html>
