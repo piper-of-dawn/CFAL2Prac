@@ -1,0 +1,4228 @@
+{
+  "title": "Derivatives LM2 - Numerical Workbook",
+  "subtitle": "Original numerical practice | Valuation of Contingent Claims",
+  "disclaimer": "Not official CFA Institute material. Questions are original and numerically validated.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 B7 DERIVATIVES.pdf",
+    "module": "Learning Module 2: Valuation of Contingent Claims",
+    "printed_pages": "81-155",
+    "pdf_pages": "87-161"
+  },
+  "submodules": [
+    "Foundations and One-Period Binomial",
+    "Two-Period European Options",
+    "American Options and Dividends",
+    "Interest-Rate Trees and Multiperiod Models",
+    "BSM Assumptions and Components",
+    "BSM Equity and Currency Applications",
+    "Black Futures Options",
+    "Interest-Rate Options, Caps, and Floors",
+    "Swaptions",
+    "Greeks and Implied Volatility"
+  ],
+  "coverage": [
+    {
+      "id": "foundation-call-expiration",
+      "topic": "Foundations and One-Period Binomial: One-period - Call expiration payoff",
+      "source_ref": "LM2 printed pp. 85-86, PDF pp. 91-92",
+      "edge": false
+    },
+    {
+      "id": "foundation-put-time-value",
+      "topic": "Foundations and One-Period Binomial: One-period - Put time value",
+      "source_ref": "LM2 printed p. 85, PDF p. 91",
+      "edge": false
+    },
+    {
+      "id": "foundation-down-factor",
+      "topic": "Foundations and One-Period Binomial: One-period - Down factor",
+      "source_ref": "LM2 printed pp. 86-87, PDF pp. 92-93",
+      "edge": false
+    },
+    {
+      "id": "two-terminal-node",
+      "topic": "Two-Period European Options: Two-period - Up-down terminal stock",
+      "source_ref": "LM2 printed pp. 93-94, PDF pp. 99-100",
+      "edge": false
+    },
+    {
+      "id": "two-terminal-put-payoff",
+      "topic": "Two-Period European Options: Two-period - Terminal put payoff",
+      "source_ref": "LM2 printed p. 94, PDF p. 100",
+      "edge": false
+    },
+    {
+      "id": "two-period-discount",
+      "topic": "Two-Period European Options: Two-period - Discount terminal amount",
+      "source_ref": "LM2 printed pp. 95-96, PDF pp. 101-102",
+      "edge": false
+    },
+    {
+      "id": "american-node-premium",
+      "topic": "American Options and Dividends: American option - Node exercise premium",
+      "source_ref": "LM2 printed pp. 97-99, PDF pp. 103-105",
+      "edge": false
+    },
+    {
+      "id": "dividend-escrow-stock",
+      "topic": "American Options and Dividends: Dividend tree - Escrowed stock value",
+      "source_ref": "LM2 printed pp. 100-101, PDF pp. 106-107",
+      "edge": false
+    },
+    {
+      "id": "american-call-no-dividend",
+      "topic": "American Options and Dividends: American call - No-dividend premium",
+      "source_ref": "LM2 printed pp. 97-99, PDF pp. 103-105",
+      "edge": true
+    },
+    {
+      "id": "rate-tree-spot",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Spot rate from bond value",
+      "source_ref": "LM2 printed pp. 106-107, PDF pp. 112-113",
+      "edge": false
+    },
+    {
+      "id": "rate-tree-terminal-call",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Terminal call payoff",
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "edge": false
+    },
+    {
+      "id": "multiperiod-step-length",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Multiperiod tree - Step length",
+      "source_ref": "LM2 printed p. 109, PDF p. 115",
+      "edge": false
+    },
+    {
+      "id": "bsm-continuous-discount",
+      "topic": "BSM Assumptions and Components: BSM - Continuous discount factor",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "edge": false
+    },
+    {
+      "id": "bsm-normal-symmetry",
+      "topic": "BSM Assumptions and Components: BSM - Normal symmetry",
+      "source_ref": "LM2 printed p. 113, PDF p. 119",
+      "edge": false
+    },
+    {
+      "id": "bsm-call-components",
+      "topic": "BSM Assumptions and Components: BSM - Call component difference",
+      "source_ref": "LM2 printed pp. 113-115, PDF pp. 119-121",
+      "edge": false
+    },
+    {
+      "id": "carry-stock-component",
+      "topic": "BSM Equity and Currency Applications: Carry BSM - Dividend-adjusted stock component",
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "edge": false
+    },
+    {
+      "id": "carry-adjusted-parity",
+      "topic": "BSM Equity and Currency Applications: Carry BSM - Dividend-adjusted parity",
+      "source_ref": "LM2 printed pp. 116-117, PDF pp. 122-123",
+      "edge": false
+    },
+    {
+      "id": "currency-notional-scale",
+      "topic": "BSM Equity and Currency Applications: Currency option - Notional scaling",
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "edge": false
+    },
+    {
+      "id": "black-futures-component",
+      "topic": "Black Futures Options: Black model - Futures component",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": false
+    },
+    {
+      "id": "black-futures-parity",
+      "topic": "Black Futures Options: Black model - Futures put-call difference",
+      "source_ref": "LM2 printed pp. 120-121, PDF pp. 126-127",
+      "edge": false
+    },
+    {
+      "id": "black-contract-scaling",
+      "topic": "Black Futures Options: Black model - Contract multiplier",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": false
+    },
+    {
+      "id": "rate-option-accrual",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Accrual period",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": false
+    },
+    {
+      "id": "rate-option-settlement-df",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Settlement discount factor",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": false
+    },
+    {
+      "id": "rate-option-terminal-payoff",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Call payoff at settlement",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": false
+    },
+    {
+      "id": "swaption-pva",
+      "topic": "Swaptions: Swaption - Annuity discount factor",
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "edge": false
+    },
+    {
+      "id": "swaption-payer-component",
+      "topic": "Swaptions: Swaption - Payer swap component",
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "edge": false
+    },
+    {
+      "id": "swaption-receiver-component",
+      "topic": "Swaptions: Swaption - Receiver bond component",
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "edge": false
+    },
+    {
+      "id": "greek-delta-change",
+      "topic": "Greeks and Implied Volatility: Delta - Small stock-price move",
+      "source_ref": "LM2 printed pp. 129-131, PDF pp. 135-137",
+      "edge": false
+    },
+    {
+      "id": "greek-theta-decay",
+      "topic": "Greeks and Implied Volatility: Theta - Calendar-time decay",
+      "source_ref": "LM2 printed pp. 135-136, PDF pp. 141-142",
+      "edge": false
+    },
+    {
+      "id": "implied-volatility-spread",
+      "topic": "Greeks and Implied Volatility: Implied volatility - Quote spread",
+      "source_ref": "LM2 printed pp. 138-142, PDF pp. 144-148",
+      "edge": false
+    },
+    {
+      "id": "foundation-call-hedge",
+      "topic": "Foundations and One-Period Binomial: One-period - Call hedge ratio",
+      "source_ref": "LM2 printed pp. 87-89, PDF pp. 93-95",
+      "edge": false
+    },
+    {
+      "id": "foundation-risk-neutral-probability",
+      "topic": "Foundations and One-Period Binomial: One-period - Risk-neutral probability",
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "edge": false
+    },
+    {
+      "id": "foundation-call-expectation",
+      "topic": "Foundations and One-Period Binomial: One-period - Expected call value",
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "edge": false
+    },
+    {
+      "id": "foundation-put-replication",
+      "topic": "Foundations and One-Period Binomial: One-period - Put replication value",
+      "source_ref": "LM2 printed pp. 87-90, PDF pp. 93-96",
+      "edge": false
+    },
+    {
+      "id": "foundation-put-call-parity",
+      "topic": "Foundations and One-Period Binomial: One-period - Put from parity",
+      "source_ref": "LM2 printed p. 92, PDF p. 98",
+      "edge": false
+    },
+    {
+      "id": "two-european-call",
+      "topic": "Two-Period European Options: Two-period - European call value",
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "edge": false
+    },
+    {
+      "id": "two-european-put",
+      "topic": "Two-Period European Options: Two-period - European put value",
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "edge": false
+    },
+    {
+      "id": "two-up-node-value",
+      "topic": "Two-Period European Options: Two-period - Time-1 up-node value",
+      "source_ref": "LM2 printed pp. 94-95, PDF pp. 100-101",
+      "edge": false
+    },
+    {
+      "id": "two-up-node-hedge",
+      "topic": "Two-Period European Options: Two-period - Time-1 hedge ratio",
+      "source_ref": "LM2 printed pp. 94-95, PDF pp. 100-101",
+      "edge": false
+    },
+    {
+      "id": "two-dynamic-rebalance",
+      "topic": "Two-Period European Options: Two-period - Dynamic share rebalance",
+      "source_ref": "LM2 printed pp. 93-95, PDF pp. 99-101",
+      "edge": false
+    },
+    {
+      "id": "american-put-value",
+      "topic": "American Options and Dividends: American put - Two-period value",
+      "source_ref": "LM2 printed pp. 97-100, PDF pp. 103-106",
+      "edge": false
+    },
+    {
+      "id": "american-put-premium",
+      "topic": "American Options and Dividends: American put - Root early-exercise premium",
+      "source_ref": "LM2 printed pp. 98-100, PDF pp. 104-106",
+      "edge": true
+    },
+    {
+      "id": "american-put-hedge",
+      "topic": "American Options and Dividends: American put - Root hedge ratio",
+      "source_ref": "LM2 printed pp. 98-100, PDF pp. 104-106",
+      "edge": true
+    },
+    {
+      "id": "dividend-european-call",
+      "topic": "American Options and Dividends: Dividend tree - European call",
+      "source_ref": "LM2 printed pp. 100-103, PDF pp. 106-109",
+      "edge": false
+    },
+    {
+      "id": "dividend-american-call",
+      "topic": "American Options and Dividends: Dividend tree - American call",
+      "source_ref": "LM2 printed pp. 100-106, PDF pp. 106-112",
+      "edge": true
+    },
+    {
+      "id": "rate-tree-up-node-call",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Up-node call value",
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "edge": false
+    },
+    {
+      "id": "rate-tree-down-node-put",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Down-node put value",
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "edge": false
+    },
+    {
+      "id": "rate-tree-full-call",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Two-period call value",
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "edge": false
+    },
+    {
+      "id": "rate-tree-full-put",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Two-period put value",
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "edge": false
+    },
+    {
+      "id": "rate-tree-notional-scale",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Notional-scaled option value",
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "edge": false
+    },
+    {
+      "id": "bsm-calculate-d1",
+      "topic": "BSM Assumptions and Components: BSM - Calculate d1",
+      "source_ref": "LM2 printed pp. 112-113, PDF pp. 118-119",
+      "edge": false
+    },
+    {
+      "id": "bsm-call-value",
+      "topic": "BSM Assumptions and Components: BSM - European call value",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "edge": false
+    },
+    {
+      "id": "bsm-put-value",
+      "topic": "BSM Assumptions and Components: BSM - European put value",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "edge": false
+    },
+    {
+      "id": "bsm-replicating-shares",
+      "topic": "BSM Assumptions and Components: BSM - Replicating stock position",
+      "source_ref": "LM2 printed pp. 114-116, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "bsm-itm-quantity",
+      "topic": "BSM Assumptions and Components: BSM - Risk-neutral in-the-money quantity",
+      "source_ref": "LM2 printed p. 116, PDF p. 122",
+      "edge": false
+    },
+    {
+      "id": "carry-dividend-call",
+      "topic": "BSM Equity and Currency Applications: Carry BSM - Dividend-paying call",
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "edge": false
+    },
+    {
+      "id": "carry-dividend-put",
+      "topic": "BSM Equity and Currency Applications: Carry BSM - Dividend-paying put",
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "edge": false
+    },
+    {
+      "id": "carry-replicating-units",
+      "topic": "BSM Equity and Currency Applications: Carry BSM - Dividend-adjusted stock units",
+      "source_ref": "LM2 printed pp. 117-118, PDF pp. 123-124",
+      "edge": false
+    },
+    {
+      "id": "currency-call",
+      "topic": "BSM Equity and Currency Applications: Currency option - Foreign-currency call",
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "edge": false
+    },
+    {
+      "id": "currency-put",
+      "topic": "BSM Equity and Currency Applications: Currency option - Foreign-currency put",
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "edge": false
+    },
+    {
+      "id": "black-call-value",
+      "topic": "Black Futures Options: Black model - Futures call",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": false
+    },
+    {
+      "id": "black-put-value",
+      "topic": "Black Futures Options: Black model - Futures put",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": false
+    },
+    {
+      "id": "black-contract-call",
+      "topic": "Black Futures Options: Black model - Total futures call position",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": false
+    },
+    {
+      "id": "black-calculate-d1",
+      "topic": "Black Futures Options: Black model - Calculate d1",
+      "source_ref": "LM2 printed pp. 120-121, PDF pp. 126-127",
+      "edge": false
+    },
+    {
+      "id": "black-spot-input-error",
+      "topic": "Black Futures Options: Black model - Spot-versus-futures component error",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": true
+    },
+    {
+      "id": "rate-option-call",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Black call premium",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": false
+    },
+    {
+      "id": "rate-option-put",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Black put premium",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": false
+    },
+    {
+      "id": "cap-strip-value",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Cap strip value",
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "edge": false
+    },
+    {
+      "id": "floor-strip-value",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Floor strip value",
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "edge": false
+    },
+    {
+      "id": "rate-option-position-scale",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Premium notional scaling",
+      "source_ref": "LM2 printed pp. 123-124, PDF pp. 129-130",
+      "edge": false
+    },
+    {
+      "id": "payer-swaption-value",
+      "topic": "Swaptions: Swaption - Payer premium",
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "edge": false
+    },
+    {
+      "id": "receiver-swaption-value",
+      "topic": "Swaptions: Swaption - Receiver premium",
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "edge": false
+    },
+    {
+      "id": "swaption-notional-scale",
+      "topic": "Swaptions: Swaption - Per-unit premium scaling",
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "edge": false
+    },
+    {
+      "id": "swaption-forward-parity",
+      "topic": "Swaptions: Swaption - Payer-receiver parity",
+      "source_ref": "LM2 printed pp. 127-128, PDF pp. 133-134",
+      "edge": false
+    },
+    {
+      "id": "callable-bond-decomposition",
+      "topic": "Swaptions: Swaption - Callable bond decomposition",
+      "source_ref": "LM2 printed pp. 127-128, PDF pp. 133-134",
+      "edge": true
+    },
+    {
+      "id": "delta-neutral-stock",
+      "topic": "Greeks and Implied Volatility: Delta - Stock hedge units",
+      "source_ref": "LM2 printed pp. 129-132, PDF pp. 135-138",
+      "edge": false
+    },
+    {
+      "id": "gamma-new-delta",
+      "topic": "Greeks and Implied Volatility: Gamma - Updated delta approximation",
+      "source_ref": "LM2 printed pp. 132-134, PDF pp. 138-140",
+      "edge": false
+    },
+    {
+      "id": "delta-gamma-price-change",
+      "topic": "Greeks and Implied Volatility: Gamma - Delta-plus-gamma price change",
+      "source_ref": "LM2 printed pp. 132-134, PDF pp. 138-140",
+      "edge": false
+    },
+    {
+      "id": "vega-position-change",
+      "topic": "Greeks and Implied Volatility: Vega - Volatility repricing",
+      "source_ref": "LM2 printed pp. 136-137, PDF pp. 142-143",
+      "edge": false
+    },
+    {
+      "id": "rho-position-change",
+      "topic": "Greeks and Implied Volatility: Rho - Interest-rate repricing",
+      "source_ref": "LM2 printed pp. 137-138, PDF pp. 143-144",
+      "edge": false
+    },
+    {
+      "id": "foundation-option-arbitrage",
+      "topic": "Foundations and One-Period Binomial: One-period - Mispricing arbitrage profit",
+      "source_ref": "LM2 printed pp. 82-91, PDF pp. 88-97",
+      "edge": true
+    },
+    {
+      "id": "foundation-reverse-down-payoff",
+      "topic": "Foundations and One-Period Binomial: One-period - Reconstruct down-state payoff",
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "edge": true
+    },
+    {
+      "id": "two-option-arbitrage",
+      "topic": "Two-Period European Options: Two-period - European call arbitrage",
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "edge": true
+    },
+    {
+      "id": "two-reconstruct-middle",
+      "topic": "Two-Period European Options: Two-period - Reconstruct middle payoff",
+      "source_ref": "LM2 printed pp. 95-96, PDF pp. 101-102",
+      "edge": true
+    },
+    {
+      "id": "american-deep-put-difference",
+      "topic": "American Options and Dividends: American put - Full early-exercise advantage",
+      "source_ref": "LM2 printed pp. 97-106, PDF pp. 103-112",
+      "edge": true
+    },
+    {
+      "id": "dividend-exercise-boundary",
+      "topic": "American Options and Dividends: American call - Dividend exercise boundary",
+      "source_ref": "LM2 printed pp. 100-101, PDF pp. 106-107",
+      "edge": true
+    },
+    {
+      "id": "rate-tree-target-notional",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Target-value notional",
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "edge": true
+    },
+    {
+      "id": "rate-tree-uniform-error",
+      "topic": "Interest-Rate Trees and Multiperiod Models: Rate tree - Uniform-discounting error",
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "edge": true
+    },
+    {
+      "id": "bsm-market-arbitrage",
+      "topic": "BSM Assumptions and Components: BSM - Replication arbitrage profit",
+      "source_ref": "LM2 printed pp. 110-116, PDF pp. 116-122",
+      "edge": true
+    },
+    {
+      "id": "bsm-linked-put",
+      "topic": "BSM Assumptions and Components: BSM - Linked call and parity put",
+      "source_ref": "LM2 printed pp. 112-116, PDF pp. 118-122",
+      "edge": false
+    },
+    {
+      "id": "currency-hedge-total",
+      "topic": "BSM Equity and Currency Applications: Currency option - Total hedge premium",
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "edge": false
+    },
+    {
+      "id": "currency-target-notional",
+      "topic": "BSM Equity and Currency Applications: Currency option - Target-premium notional",
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "edge": true
+    },
+    {
+      "id": "black-parity-arbitrage",
+      "topic": "Black Futures Options: Black model - Futures parity arbitrage",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": true
+    },
+    {
+      "id": "black-target-contracts",
+      "topic": "Black Futures Options: Black model - Target position contract count",
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "edge": true
+    },
+    {
+      "id": "cap-floor-swap-equivalence",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Cap-floor swap value",
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "edge": true
+    },
+    {
+      "id": "rate-option-timing-error",
+      "topic": "Interest-Rate Options, Caps, and Floors: Rate option - Settlement timing error",
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "edge": true
+    },
+    {
+      "id": "swaption-full-curve-payer",
+      "topic": "Swaptions: Swaption - Curve-based payer value",
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "edge": false
+    },
+    {
+      "id": "swaption-target-notional",
+      "topic": "Swaptions: Swaption - Target-premium notional",
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "edge": true
+    },
+    {
+      "id": "gamma-then-delta-hedge",
+      "topic": "Greeks and Implied Volatility: Gamma risk - Gamma then delta neutralization",
+      "source_ref": "LM2 printed pp. 132-135, PDF pp. 138-141",
+      "edge": true
+    },
+    {
+      "id": "implied-volatility-vega",
+      "topic": "Greeks and Implied Volatility: Implied volatility - Vega-based quote update",
+      "source_ref": "LM2 printed pp. 136-142, PDF pp. 142-148",
+      "edge": true
+    }
+  ],
+  "questions": [
+    {
+      "code": "foundation-call-expiration",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Call expiration payoff",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "foundation-call-expiration"
+      ],
+      "source_ref": "LM2 printed pp. 85-86, PDF pp. 91-92",
+      "stem": "At expiration, a call covers 100 shares. The stock is 64.00 and the exercise price is 58.00. Calculate the call's total payoff.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 600.0,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 600.0,
+        "method": "Primary Python formula call_payoff"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "call_payoff",
+        "inputs": {
+          "S": 64.0,
+          "X": 58.0,
+          "units": 100
+        },
+        "edge": false
+      },
+      "id": 1
+    },
+    {
+      "code": "foundation-put-time-value",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Put time value",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "foundation-put-time-value"
+      ],
+      "source_ref": "LM2 printed p. 85, PDF p. 91",
+      "stem": "Before expiration, a European put costs 8.40. The stock is 43.00 and the exercise price is 49.00. Calculate the put's time value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2.4000000000000004,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 2.4000000000000004,
+        "method": "Primary Python formula time_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "time_value",
+        "inputs": {
+          "premium": 8.4,
+          "kind": "put",
+          "S": 43.0,
+          "X": 49.0
+        },
+        "edge": false
+      },
+      "id": 2
+    },
+    {
+      "code": "foundation-down-factor",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Down factor",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "foundation-down-factor"
+      ],
+      "source_ref": "LM2 printed pp. 86-87, PDF pp. 92-93",
+      "stem": "A stock is 80.00 at Time 0 and its down-state value after one period is 60.00. Calculate the binomial down factor.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.75,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.75,
+        "method": "Primary Python formula factor"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "factor",
+        "inputs": {
+          "node": 60.0,
+          "S": 80.0
+        },
+        "edge": false
+      },
+      "id": 3
+    },
+    {
+      "code": "two-terminal-node",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Up-down terminal stock",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "two-terminal-node"
+      ],
+      "source_ref": "LM2 printed pp. 93-94, PDF pp. 99-100",
+      "stem": "A stock is 75.00 with an up factor of 1.30 and a down factor of 0.80. Calculate its stock price after one up move and one down move in a recombining two-period tree.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 78.0,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 78.0,
+        "method": "Primary Python formula terminal_node"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "terminal_node",
+        "inputs": {
+          "S": 75.0,
+          "u": 1.3,
+          "down": 0.8,
+          "ups": 1,
+          "steps": 2
+        },
+        "edge": false
+      },
+      "id": 4
+    },
+    {
+      "code": "two-terminal-put-payoff",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Terminal put payoff",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "two-terminal-put-payoff"
+      ],
+      "source_ref": "LM2 printed p. 94, PDF p. 100",
+      "stem": "At a terminal node of a two-period tree, the stock price is 42.00 and a put's exercise price is 55.00. Calculate the put payoff at that node.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 13.0,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 13.0,
+        "method": "Primary Python formula put_payoff"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "put_payoff",
+        "inputs": {
+          "S": 42.0,
+          "X": 55.0
+        },
+        "edge": false
+      },
+      "id": 5
+    },
+    {
+      "code": "two-period-discount",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Discount terminal amount",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "two-period-discount"
+      ],
+      "source_ref": "LM2 printed pp. 95-96, PDF pp. 101-102",
+      "stem": "A risk-neutral expected terminal option payoff is 24.00 after two periods. The risk-free growth factor is 1.05 per period. Calculate its present value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 21.768707482993197,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 21.768707482993197,
+        "method": "Primary Python formula two_discount"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "two_discount",
+        "inputs": {
+          "amount": 24.0,
+          "growth": 1.05
+        },
+        "edge": false
+      },
+      "id": 6
+    },
+    {
+      "code": "american-node-premium",
+      "module": "American Options and Dividends",
+      "title": "American option - Node exercise premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "american-node-premium"
+      ],
+      "source_ref": "LM2 printed pp. 97-99, PDF pp. 103-105",
+      "stem": "At a Time-1 node, an American put has an exercise value of 18.20 and a continuation value of 16.75. Calculate the early-exercise premium at this node.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1.4499999999999993,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 1.4499999999999993,
+        "method": "Primary Python formula exercise_premium"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "exercise_premium",
+        "inputs": {
+          "exercise": 18.2,
+          "continuation": 16.75
+        },
+        "edge": false
+      },
+      "id": 7
+    },
+    {
+      "code": "dividend-escrow-stock",
+      "module": "American Options and Dividends",
+      "title": "Dividend tree - Escrowed stock value",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "dividend-escrow-stock"
+      ],
+      "source_ref": "LM2 printed pp. 100-101, PDF pp. 106-107",
+      "stem": "A stock is 100.00 and will pay a known 4.00 dividend in one period. The one-period risk-free growth factor is 1.02. Calculate the current stock value excluding the present value of the dividend under the escrow method.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 96.07843137254902,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 96.07843137254902,
+        "method": "Primary Python formula escrow_stock"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "escrow_stock",
+        "inputs": {
+          "S": 100.0,
+          "dividend": 4.0,
+          "growth": 1.02,
+          "periods_to_dividend": 1
+        },
+        "edge": false
+      },
+      "id": 8
+    },
+    {
+      "code": "american-call-no-dividend",
+      "module": "American Options and Dividends",
+      "title": "American call - No-dividend premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "american-call-no-dividend"
+      ],
+      "source_ref": "LM2 printed pp. 97-99, PDF pp. 103-105",
+      "stem": "A non-dividend-paying stock is 50.00, u = 1.30, d = 0.75, the call exercise price is 52.00, the risk-neutral up probability is 0.55, and the risk-free growth factor is 1.03. Calculate the two-period American call's early-exercise premium over the matching European call.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "Primary Python formula american_premium"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "american_premium",
+        "inputs": {
+          "S": 50.0,
+          "u": 1.3,
+          "d": 0.75,
+          "X": 52.0,
+          "pi": 0.55,
+          "growth": 1.03,
+          "kind": "call"
+        },
+        "edge": true
+      },
+      "id": 9
+    },
+    {
+      "code": "rate-tree-spot",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Spot rate from bond value",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "rate-tree-spot"
+      ],
+      "source_ref": "LM2 printed pp. 106-107, PDF pp. 112-113",
+      "stem": "A one-period zero-coupon bond paying 1.000000 is worth 0.965250. Rates are annually compounded. Calculate the one-period spot rate.",
+      "exhibit": null,
+      "rounding": "Report as a percentage, rounded to 4 decimal places.",
+      "answer": {
+        "value": 3.600103600103588,
+        "decimals": 4,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.600103600103588,
+        "method": "Primary Python formula rate_from_df"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_from_df",
+        "inputs": {
+          "df": 0.96525
+        },
+        "edge": false
+      },
+      "id": 10
+    },
+    {
+      "code": "rate-tree-terminal-call",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Terminal call payoff",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "rate-tree-terminal-call"
+      ],
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "stem": "At option expiration, the one-year spot rate is 4.10%. A call on that rate has exercise rate 3.60% and notional amount 2,000,000. Calculate the cash-settled payoff.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 10000.00000000001,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 10000.00000000001,
+        "method": "Primary Python formula rate_payoff"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_payoff",
+        "inputs": {
+          "kind": "call",
+          "rate": 0.041,
+          "X": 0.036,
+          "NA": 2000000
+        },
+        "edge": false
+      },
+      "id": 11
+    },
+    {
+      "code": "multiperiod-step-length",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Multiperiod tree - Step length",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "multiperiod-step-length"
+      ],
+      "source_ref": "LM2 printed p. 109, PDF p. 115",
+      "stem": "A three-year option is represented with 12 equal time steps. Calculate the length of each step in years.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.25,
+        "decimals": 3,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 0.25,
+        "method": "Primary Python formula step_length"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "step_length",
+        "inputs": {
+          "T": 3.0,
+          "n": 12
+        },
+        "edge": false
+      },
+      "id": 12
+    },
+    {
+      "code": "bsm-continuous-discount",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Continuous discount factor",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bsm-continuous-discount"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "stem": "The continuously compounded risk-free rate is 4.00% and time to expiration is 1.5 years. Calculate the BSM discount factor.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.9417645335842487,
+        "decimals": 6,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.9417645335842487,
+        "method": "Primary Python formula continuous_df"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "continuous_df",
+        "inputs": {
+          "r": 0.04,
+          "T": 1.5
+        },
+        "edge": false
+      },
+      "id": 13
+    },
+    {
+      "code": "bsm-normal-symmetry",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Normal symmetry",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bsm-normal-symmetry"
+      ],
+      "source_ref": "LM2 printed p. 113, PDF p. 119",
+      "stem": "For an option, N(d1) is 0.6840. Using standard-normal symmetry, calculate N(-d1).",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.31599999999999995,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.31599999999999995,
+        "method": "Primary Python formula normal_symmetry"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "normal_symmetry",
+        "inputs": {
+          "Npos": 0.684
+        },
+        "edge": false
+      },
+      "id": 14
+    },
+    {
+      "code": "bsm-call-components",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Call component difference",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bsm-call-components"
+      ],
+      "source_ref": "LM2 printed pp. 113-115, PDF pp. 119-121",
+      "stem": "A BSM call has a stock component of 71.80 and a bond component of 58.25. Calculate the call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 13.549999999999997,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 13.549999999999997,
+        "method": "Primary Python formula component_difference"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "component_difference",
+        "inputs": {
+          "asset_component": 71.8,
+          "bond_component": 58.25
+        },
+        "edge": false
+      },
+      "id": 15
+    },
+    {
+      "code": "carry-stock-component",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Carry BSM - Dividend-adjusted stock component",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "carry-stock-component"
+      ],
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "stem": "A dividend-paying stock is 80.00, its continuous dividend yield is 2.00%, time to expiration is 0.50 years, and N(d1) = 0.6100. Calculate the stock component of a BSM call.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 48.314431886959404,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 48.314431886959404,
+        "method": "Primary Python formula carry_stock_component"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_stock_component",
+        "inputs": {
+          "S": 80.0,
+          "gamma": 0.02,
+          "T": 0.5,
+          "N1": 0.61
+        },
+        "edge": false
+      },
+      "id": 16
+    },
+    {
+      "code": "carry-adjusted-parity",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Carry BSM - Dividend-adjusted parity",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "carry-adjusted-parity"
+      ],
+      "source_ref": "LM2 printed pp. 116-117, PDF pp. 122-123",
+      "stem": "A European call is 9.20, the stock is 75.00, the exercise price is 78.00, the continuous risk-free rate is 3.00%, the continuous dividend yield is 1.50%, and expiration is in one year. Calculate the matching put value using carry-adjusted put-call parity.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 11.011356146553936,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 11.011356146553936,
+        "method": "Primary Python formula carry_parity_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_parity_put",
+        "inputs": {
+          "call": 9.2,
+          "S": 75.0,
+          "X": 78.0,
+          "r": 0.03,
+          "gamma": 0.015,
+          "T": 1.0
+        },
+        "edge": false
+      },
+      "id": 17
+    },
+    {
+      "code": "currency-notional-scale",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Currency option - Notional scaling",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "currency-notional-scale"
+      ],
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "stem": "A currency option is worth 0.0420 domestic-currency units per unit of foreign currency. Its foreign-currency notional is 2,500,000. Calculate the total option value in domestic currency.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 105000.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 105000.0,
+        "method": "Primary Python formula scale_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "scale_value",
+        "inputs": {
+          "per_unit": 0.042,
+          "units": 2500000
+        },
+        "edge": false
+      },
+      "id": 18
+    },
+    {
+      "code": "black-futures-component",
+      "module": "Black Futures Options",
+      "title": "Black model - Futures component",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "black-futures-component"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures price is 2,100, the continuous risk-free rate is 2.00%, time to expiration is 0.50 years, and N(d1) = 0.5400. Calculate the futures component of a Black call.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1122.7165114715567,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 1122.7165114715567,
+        "method": "Primary Python formula black_component"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_component",
+        "inputs": {
+          "F": 2100.0,
+          "r": 0.02,
+          "T": 0.5,
+          "N1": 0.54
+        },
+        "edge": false
+      },
+      "id": 19
+    },
+    {
+      "code": "black-futures-parity",
+      "module": "Black Futures Options",
+      "title": "Black model - Futures put-call difference",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "black-futures-parity"
+      ],
+      "source_ref": "LM2 printed pp. 120-121, PDF pp. 126-127",
+      "stem": "A futures price is 985.00, exercise price is 1,000.00, continuous risk-free rate is 3.00%, and expiration is in 0.75 years. Calculate call value minus put value under futures-option put-call parity.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places. Use a negative sign when the put is more valuable.",
+      "answer": {
+        "value": -14.666268557900045,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": -14.666268557900045,
+        "method": "Primary Python formula black_parity"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_parity",
+        "inputs": {
+          "F": 985.0,
+          "X": 1000.0,
+          "r": 0.03,
+          "T": 0.75
+        },
+        "edge": false
+      },
+      "id": 20
+    },
+    {
+      "code": "black-contract-scaling",
+      "module": "Black Futures Options",
+      "title": "Black model - Contract multiplier",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "black-contract-scaling"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures option is worth 18.60 index points and its contract multiplier is 250. Calculate the total value of one contract.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 4650.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 4650.0,
+        "method": "Primary Python formula scale_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "scale_value",
+        "inputs": {
+          "per_unit": 18.6,
+          "units": 250
+        },
+        "edge": false
+      },
+      "id": 21
+    },
+    {
+      "code": "rate-option-accrual",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Accrual period",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "rate-option-accrual"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "An underlying FRA accrues for 91 days on an ACT/360 convention. Calculate the accrual period used to scale the interest-rate option payoff.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.25277777777777777,
+        "decimals": 6,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.25277777777777777,
+        "method": "Primary Python formula accrual"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "accrual",
+        "inputs": {
+          "days": 91,
+          "basis": 360
+        },
+        "edge": false
+      },
+      "id": 22
+    },
+    {
+      "code": "rate-option-settlement-df",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Settlement discount factor",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "rate-option-settlement-df"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "An interest-rate option expires in 0.50 years and its underlying deposit matures 0.25 years later. The continuous discount rate is 3.00%. Calculate the discount factor to the settlement date.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.9777512371933363,
+        "decimals": 6,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.9777512371933363,
+        "method": "Primary Python formula settlement_df"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "settlement_df",
+        "inputs": {
+          "texp": 0.5,
+          "tm": 0.25,
+          "r": 0.03
+        },
+        "edge": false
+      },
+      "id": 23
+    },
+    {
+      "code": "rate-option-terminal-payoff",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Call payoff at settlement",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "rate-option-terminal-payoff"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "At expiration, a reference rate is 4.20% and a rate call's exercise rate is 3.70%. The notional is 5,000,000 and the accrual period is 0.25. Calculate the cash payment at settlement before discounting.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 6250.0000000000055,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 6250.0000000000055,
+        "method": "Primary Python formula rate_option_payoff"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_option_payoff",
+        "inputs": {
+          "kind": "call",
+          "rate": 0.042,
+          "X": 0.037,
+          "NA": 5000000,
+          "AP": 0.25
+        },
+        "edge": false
+      },
+      "id": 24
+    },
+    {
+      "code": "swaption-pva",
+      "module": "Swaptions",
+      "title": "Swaption - Annuity discount factor",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "swaption-pva"
+      ],
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "stem": "A forward swap has four payment-date present value factors: 0.9850, 0.9630, 0.9400, and 0.9180. Calculate the annuity discount factor PVA.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 3.806,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 3.806,
+        "method": "Primary Python formula pva"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "pva",
+        "inputs": {
+          "pvs": [
+            0.985,
+            0.963,
+            0.94,
+            0.918
+          ]
+        },
+        "edge": false
+      },
+      "id": 25
+    },
+    {
+      "code": "swaption-payer-component",
+      "module": "Swaptions",
+      "title": "Swaption - Payer swap component",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "swaption-payer-component"
+      ],
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "stem": "A payer swaption has notional 10,000,000, accrual period 0.50, annuity present value factors 0.9800, 0.9500, and 0.9200, forward swap rate 3.20%, and N(d1) = 0.5800. Calculate its swap component.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 264480.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 264480.0,
+        "method": "Primary Python formula swaption_component"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swaption_component",
+        "inputs": {
+          "NA": 10000000,
+          "AP": 0.5,
+          "pvs": [
+            0.98,
+            0.95,
+            0.92
+          ],
+          "rate": 0.032,
+          "N": 0.58
+        },
+        "edge": false
+      },
+      "id": 26
+    },
+    {
+      "code": "swaption-receiver-component",
+      "module": "Swaptions",
+      "title": "Swaption - Receiver bond component",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "swaption-receiver-component"
+      ],
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "stem": "A receiver swaption has notional 8,000,000, accrual period 0.25, annuity present value factors 0.9900, 0.9750, 0.9580, and 0.9400, exercise rate 2.80%, and N(-d2) = 0.5600. Calculate its bond component.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 121143.68000000001,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 121143.68000000001,
+        "method": "Primary Python formula swaption_component"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swaption_component",
+        "inputs": {
+          "NA": 8000000,
+          "AP": 0.25,
+          "pvs": [
+            0.99,
+            0.975,
+            0.958,
+            0.94
+          ],
+          "rate": 0.028,
+          "N": 0.56
+        },
+        "edge": false
+      },
+      "id": 27
+    },
+    {
+      "code": "greek-delta-change",
+      "module": "Greeks and Implied Volatility",
+      "title": "Delta - Small stock-price move",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "greek-delta-change"
+      ],
+      "source_ref": "LM2 printed pp. 129-131, PDF pp. 135-137",
+      "stem": "A call delta is 0.62 and the stock rises by 1.50. Using the delta approximation, calculate the change in the call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.9299999999999999,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 0.9299999999999999,
+        "method": "Primary Python formula delta_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "delta_change",
+        "inputs": {
+          "delta": 0.62,
+          "dS": 1.5
+        },
+        "edge": false
+      },
+      "id": 28
+    },
+    {
+      "code": "greek-theta-decay",
+      "module": "Greeks and Implied Volatility",
+      "title": "Theta - Calendar-time decay",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "greek-theta-decay"
+      ],
+      "source_ref": "LM2 printed pp. 135-136, PDF pp. 141-142",
+      "stem": "An option position has theta of -420 per calendar day. Holding other inputs constant, calculate the position's value change over five days.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit. Use a negative sign for a loss.",
+      "answer": {
+        "value": -2100,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": -2100,
+        "method": "Primary Python formula theta_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "theta_change",
+        "inputs": {
+          "theta_per_day": -420,
+          "days": 5
+        },
+        "edge": false
+      },
+      "id": 29
+    },
+    {
+      "code": "implied-volatility-spread",
+      "module": "Greeks and Implied Volatility",
+      "title": "Implied volatility - Quote spread",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "implied-volatility-spread"
+      ],
+      "source_ref": "LM2 printed pp. 138-142, PDF pp. 144-148",
+      "stem": "Two otherwise comparable option quotes have implied volatilities of 18.40% and 16.75%. Calculate the absolute spread in basis points.",
+      "exhibit": null,
+      "rounding": "Round to the nearest basis point.",
+      "answer": {
+        "value": 164.99999999999986,
+        "decimals": 0,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 164.99999999999986,
+        "method": "Primary Python formula iv_spread_bp"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "iv_spread_bp",
+        "inputs": {
+          "iv1": 18.4,
+          "iv2": 16.75
+        },
+        "edge": false
+      },
+      "id": 30
+    },
+    {
+      "code": "foundation-call-hedge",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Call hedge ratio",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "foundation-call-hedge"
+      ],
+      "source_ref": "LM2 printed pp. 87-89, PDF pp. 93-95",
+      "stem": "In a one-period tree, the stock will be 126 or 78 at expiration. A call's corresponding payoffs will be 31 or 0. Calculate the call hedge ratio.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 0.6458333333333334,
+        "decimals": 5,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.6458333333333334,
+        "method": "Primary Python formula hedge"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "hedge",
+        "inputs": {
+          "Ou": 31.0,
+          "Od": 0.0,
+          "Su": 126.0,
+          "Sd": 78.0
+        },
+        "edge": false
+      },
+      "id": 31
+    },
+    {
+      "code": "foundation-risk-neutral-probability",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Risk-neutral probability",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "foundation-risk-neutral-probability"
+      ],
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "stem": "A one-period binomial model has an up factor of 1.28, a down factor of 0.82, and a risk-free growth factor of 1.04. Calculate the risk-neutral probability of an up move.",
+      "exhibit": null,
+      "rounding": "Report as a percentage, rounded to 3 decimal places.",
+      "answer": {
+        "value": 47.82608695652175,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 47.82608695652175,
+        "method": "Primary Python formula rn_probability"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rn_probability",
+        "inputs": {
+          "growth": 1.04,
+          "down": 0.82,
+          "up": 1.28
+        },
+        "edge": false
+      },
+      "id": 32
+    },
+    {
+      "code": "foundation-call-expectation",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Expected call value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "foundation-call-expectation"
+      ],
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "stem": "A one-period European call will pay 28.00 in the up state and 0 in the down state. The risk-neutral up probability is 0.55 and the one-period risk-free growth factor is 1.03. Calculate the current call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 14.951456310679614,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 14.951456310679614,
+        "method": "Primary Python formula one_rn_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "one_rn_value",
+        "inputs": {
+          "pi": 0.55,
+          "Ou": 28.0,
+          "Od": 0.0,
+          "growth": 1.03
+        },
+        "edge": false
+      },
+      "id": 33
+    },
+    {
+      "code": "foundation-put-replication",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Put replication value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "foundation-put-replication"
+      ],
+      "source_ref": "LM2 printed pp. 87-90, PDF pp. 93-96",
+      "stem": "A stock is 92.00. After one period it will be 119.60 or 69.00, while a put will pay 0 or 23.00. The risk-free growth factor is 1.025. Using the replicating-portfolio approach, calculate the put's current value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 11.219512195121958,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 11.219512195121958,
+        "method": "Primary Python formula one_replication"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "one_replication",
+        "inputs": {
+          "S": 92.0,
+          "Su": 119.6,
+          "Sd": 69.0,
+          "Ou": 0.0,
+          "Od": 23.0,
+          "growth": 1.025
+        },
+        "edge": false
+      },
+      "id": 34
+    },
+    {
+      "code": "foundation-put-call-parity",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Put from parity",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "foundation-put-call-parity"
+      ],
+      "source_ref": "LM2 printed p. 92, PDF p. 98",
+      "stem": "A non-dividend-paying stock is 70.00. A one-period European call with exercise price 72.00 is worth 7.60, and the risk-free growth factor is 1.04. Calculate the matching European put value using put-call parity.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 6.830769230769221,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 6.830769230769221,
+        "method": "Primary Python formula parity_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "parity_put",
+        "inputs": {
+          "call": 7.6,
+          "X": 72.0,
+          "growth": 1.04,
+          "S": 70.0
+        },
+        "edge": false
+      },
+      "id": 35
+    },
+    {
+      "code": "two-european-call",
+      "module": "Two-Period European Options",
+      "title": "Two-period - European call value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "two-european-call"
+      ],
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "stem": "A non-dividend-paying stock is 60.00, with u = 1.25 and d = 0.80. A two-period European call has exercise price 62.00. The risk-neutral up probability is 0.56 and the risk-free growth factor is 1.04 per period. Calculate the call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 9.205621301775148,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 9.205621301775148,
+        "method": "Primary Python formula two_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "two_value",
+        "inputs": {
+          "S": 60.0,
+          "u": 1.25,
+          "d": 0.8,
+          "X": 62.0,
+          "pi": 0.56,
+          "growth": 1.04,
+          "kind": "call"
+        },
+        "edge": false
+      },
+      "id": 36
+    },
+    {
+      "code": "two-european-put",
+      "module": "Two-Period European Options",
+      "title": "Two-period - European put value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "two-european-put"
+      ],
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "stem": "A non-dividend-paying stock is 48.00, with u = 1.35 and d = 0.72. A two-period European put has exercise price 50.00. The risk-neutral up probability is 0.50 and the risk-free growth factor is 1.03 per period. Calculate the put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 7.494768592704305,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 7.494768592704305,
+        "method": "Primary Python formula two_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "two_value",
+        "inputs": {
+          "S": 48.0,
+          "u": 1.35,
+          "d": 0.72,
+          "X": 50.0,
+          "pi": 0.5,
+          "growth": 1.03,
+          "kind": "put"
+        },
+        "edge": false
+      },
+      "id": 37
+    },
+    {
+      "code": "two-up-node-value",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Time-1 up-node value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "two-up-node-value"
+      ],
+      "source_ref": "LM2 printed pp. 94-95, PDF pp. 100-101",
+      "stem": "At a Time-1 up node, a call's two possible terminal payoffs are 44.00 and 6.00. The risk-neutral up probability is 0.58 and the one-period risk-free growth factor is 1.035. Calculate the call value at the Time-1 up node.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 27.091787439613526,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 27.091787439613526,
+        "method": "Primary Python formula two_node_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "two_node_value",
+        "inputs": {
+          "pi": 0.58,
+          "Ou": 44.0,
+          "Od": 6.0,
+          "growth": 1.035
+        },
+        "edge": false
+      },
+      "id": 38
+    },
+    {
+      "code": "two-up-node-hedge",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Time-1 hedge ratio",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "two-up-node-hedge"
+      ],
+      "source_ref": "LM2 printed pp. 94-95, PDF pp. 100-101",
+      "stem": "At the Time-1 up node, the next stock prices are 156.00 and 96.00 and the corresponding call payoffs are 61.00 and 1.00. Calculate the hedge ratio at this node.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 1.0,
+        "decimals": 5,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 1.0,
+        "method": "Primary Python formula two_node_hedge"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "two_node_hedge",
+        "inputs": {
+          "Ouu": 61.0,
+          "Oud": 1.0,
+          "Suu": 156.0,
+          "Sud": 96.0
+        },
+        "edge": false
+      },
+      "id": 39
+    },
+    {
+      "code": "two-dynamic-rebalance",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Dynamic share rebalance",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "two-dynamic-rebalance"
+      ],
+      "source_ref": "LM2 printed pp. 93-95, PDF pp. 99-101",
+      "stem": "A call-replicating portfolio initially holds 0.46 shares per option. After an up move, its required hedge ratio becomes 0.71 shares per option. For 4,000 options, calculate the additional shares that must be purchased at that node.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share.",
+      "answer": {
+        "value": 999.9999999999998,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": 999.9999999999998,
+        "method": "Primary Python formula rebalance_shares"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rebalance_shares",
+        "inputs": {
+          "h_new": 0.71,
+          "h_old": 0.46,
+          "shares": 4000
+        },
+        "edge": false
+      },
+      "id": 40
+    },
+    {
+      "code": "american-put-value",
+      "module": "American Options and Dividends",
+      "title": "American put - Two-period value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "american-put-value"
+      ],
+      "source_ref": "LM2 printed pp. 97-100, PDF pp. 103-106",
+      "stem": "A non-dividend-paying stock is 70.00, u = 1.30, d = 0.65, and a two-period American put has exercise price 75.00. The risk-neutral up probability is 0.56 and the risk-free growth factor is 1.03 per period. Calculate the American put value by testing exercise at each Time-1 node.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 16.28319351494014,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 16.28319351494014,
+        "method": "Primary Python formula american_value"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "american_value",
+        "inputs": {
+          "S": 70.0,
+          "u": 1.3,
+          "d": 0.65,
+          "X": 75.0,
+          "pi": 0.56,
+          "growth": 1.03,
+          "kind": "put"
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 41
+    },
+    {
+      "code": "american-put-premium",
+      "module": "American Options and Dividends",
+      "title": "American put - Root early-exercise premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "american-put-premium"
+      ],
+      "source_ref": "LM2 printed pp. 98-100, PDF pp. 104-106",
+      "stem": "A stock is 40.00, u = 1.40, d = 0.60, and a two-period put has exercise price 44.00. The risk-neutral up probability is 0.54 and the risk-free growth factor is 1.025. Calculate the American put's root value minus the matching European put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.5551743010113039,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 0.5551743010113039,
+        "method": "Primary Python formula american_premium"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "american_premium",
+        "inputs": {
+          "S": 40.0,
+          "u": 1.4,
+          "d": 0.6,
+          "X": 44.0,
+          "pi": 0.54,
+          "growth": 1.025,
+          "kind": "put"
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 42
+    },
+    {
+      "code": "american-put-hedge",
+      "module": "American Options and Dividends",
+      "title": "American put - Root hedge ratio",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "american-put-hedge"
+      ],
+      "source_ref": "LM2 printed pp. 98-100, PDF pp. 104-106",
+      "stem": "A stock is 64.00, u = 1.35, d = 0.62, and a two-period American put has exercise price 70.00. The risk-neutral up probability is 0.50 and the risk-free growth factor is 1.04. After replacing any Time-1 continuation value with the larger exercise value, calculate the root hedge ratio.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": -0.47988013698630133,
+        "decimals": 5,
+        "unit": ""
+      },
+      "verification": {
+        "computed": -0.47988013698630133,
+        "method": "Primary Python formula american_hedge"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "american_hedge",
+        "inputs": {
+          "S": 64.0,
+          "u": 1.35,
+          "d": 0.62,
+          "X": 70.0,
+          "pi": 0.5,
+          "growth": 1.04,
+          "kind": "put"
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 43
+    },
+    {
+      "code": "dividend-european-call",
+      "module": "American Options and Dividends",
+      "title": "Dividend tree - European call",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "dividend-european-call"
+      ],
+      "source_ref": "LM2 printed pp. 100-103, PDF pp. 106-109",
+      "stem": "A stock is 90.00 and will pay a known 3.00 dividend at Time 1. A two-period European call has exercise price 92.00, u = 1.25, d = 0.80, risk-neutral up probability 0.55, and risk-free growth factor 1.02 per period. Using the escrow method, calculate the call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 12.801708053463603,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 12.801708053463603,
+        "method": "Primary Python formula dividend_european_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "dividend_european_call",
+        "inputs": {
+          "S": 90.0,
+          "dividend": 3.0,
+          "periods_to_dividend": 1,
+          "growth": 1.02,
+          "X": 92.0,
+          "u": 1.25,
+          "down": 0.8,
+          "d": 0.8,
+          "pi": 0.55
+        },
+        "edge": false
+      },
+      "id": 44
+    },
+    {
+      "code": "dividend-american-call",
+      "module": "American Options and Dividends",
+      "title": "Dividend tree - American call",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "dividend-american-call"
+      ],
+      "source_ref": "LM2 printed pp. 100-106, PDF pp. 106-112",
+      "stem": "A stock is 100.00 and will pay a known 5.00 dividend at Time 1. A two-period American call has exercise price 94.00, u = 1.24, d = 0.79, risk-neutral up probability 0.52, and risk-free growth factor 1.02 per period. Use the escrow tree and test exercise immediately before the dividend at both Time-1 nodes. Calculate the call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 14.744329104190696,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 14.744329104190696,
+        "method": "Primary Python formula dividend_american_call"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "dividend_american_call",
+        "inputs": {
+          "S": 100.0,
+          "dividend": 5.0,
+          "periods_to_dividend": 1,
+          "growth": 1.02,
+          "X": 94.0,
+          "u": 1.24,
+          "down": 0.79,
+          "pi": 0.52
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 45
+    },
+    {
+      "code": "rate-tree-up-node-call",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Up-node call value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-tree-up-node-call"
+      ],
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "stem": "At a Time-1 up node, a rate call's terminal payoffs are 0.0080 and 0.0015 per unit notional. The risk-neutral up probability is 50%, and the node-specific one-period discount factor is 0.9620. Calculate the call value per unit notional at this node.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.0045695,
+        "decimals": 6,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.0045695,
+        "method": "Primary Python formula rate_node"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_node",
+        "inputs": {
+          "df": 0.962,
+          "pi": 0.5,
+          "Ou": 0.008,
+          "Od": 0.0015
+        },
+        "edge": false
+      },
+      "id": 46
+    },
+    {
+      "code": "rate-tree-down-node-put",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Down-node put value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-tree-down-node-put"
+      ],
+      "source_ref": "LM2 printed pp. 107-108, PDF pp. 113-114",
+      "stem": "At a Time-1 down node, a rate put's terminal payoffs are 0.0010 and 0.0090 per unit notional. The risk-neutral up probability is 50%, and the node-specific discount factor is 0.9750. Calculate the put value per unit notional at this node.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.004874999999999999,
+        "decimals": 6,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.004874999999999999,
+        "method": "Primary Python formula rate_node"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_node",
+        "inputs": {
+          "df": 0.975,
+          "pi": 0.5,
+          "Ou": 0.001,
+          "Od": 0.009
+        },
+        "edge": false
+      },
+      "id": 47
+    },
+    {
+      "code": "rate-tree-full-call",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Two-period call value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-tree-full-call"
+      ],
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "stem": "A two-period European call on a one-year spot rate has exercise rate 3.20%. Terminal rates are 4.30%, 3.35%, and 2.40%. The Time-1 up- and down-node discount factors are 0.9600 and 0.9740; the Time-0 discount factor is 0.9680. The risk-neutral up probability is 50%, and notional is 3,000,000. Calculate the call value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 9772.685999999998,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 9772.685999999998,
+        "method": "Primary Python formula rate_tree"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_tree",
+        "inputs": {
+          "kind": "call",
+          "X": 0.032,
+          "rates2": [
+            0.043,
+            0.0335,
+            0.024
+          ],
+          "dfs1": [
+            0.96,
+            0.974
+          ],
+          "df0": 0.968,
+          "pi": 0.5,
+          "NA": 3000000
+        },
+        "edge": false
+      },
+      "working_lines": 20,
+      "id": 48
+    },
+    {
+      "code": "rate-tree-full-put",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Two-period put value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-tree-full-put"
+      ],
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "stem": "A two-period European put on a one-year spot rate has exercise rate 3.50%. Terminal rates are 4.60%, 3.40%, and 2.30%. The Time-1 up- and down-node discount factors are 0.9580 and 0.9760; the Time-0 discount factor is 0.9690. The risk-neutral up probability is 50%, and notional is 4,000,000. Calculate the put value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 13222.974000000006,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 13222.974000000006,
+        "method": "Primary Python formula rate_tree"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_tree",
+        "inputs": {
+          "kind": "put",
+          "X": 0.035,
+          "rates2": [
+            0.046,
+            0.034,
+            0.023
+          ],
+          "dfs1": [
+            0.958,
+            0.976
+          ],
+          "df0": 0.969,
+          "pi": 0.5,
+          "NA": 4000000
+        },
+        "edge": false
+      },
+      "working_lines": 20,
+      "id": 49
+    },
+    {
+      "code": "rate-tree-notional-scale",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Notional-scaled option value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-tree-notional-scale"
+      ],
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "stem": "A two-period rate call has exercise rate 2.90%, terminal rates 3.90%, 3.00%, and 2.10%, Time-1 discount factors 0.9630 and 0.9780, Time-0 discount factor 0.9720, and a 50% risk-neutral up probability. The notional is 8,000,000. Calculate the current call value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 22494.02399999999,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 22494.02399999999,
+        "method": "Primary Python formula rate_tree"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_tree",
+        "inputs": {
+          "kind": "call",
+          "X": 0.029,
+          "rates2": [
+            0.039,
+            0.03,
+            0.021
+          ],
+          "dfs1": [
+            0.963,
+            0.978
+          ],
+          "df0": 0.972,
+          "pi": 0.5,
+          "NA": 8000000
+        },
+        "edge": false
+      },
+      "working_lines": 20,
+      "id": 50
+    },
+    {
+      "code": "bsm-calculate-d1",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Calculate d1",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bsm-calculate-d1"
+      ],
+      "source_ref": "LM2 printed pp. 112-113, PDF pp. 118-119",
+      "stem": "A non-dividend-paying stock is 105.00, the exercise price is 100.00, the continuously compounded risk-free rate is 3.00%, volatility is 25.00%, and time to expiration is 0.75 years. Calculate d1.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.43752833926340845,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.43752833926340845,
+        "method": "Primary Python formula d1"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "d1",
+        "inputs": {
+          "S": 105.0,
+          "X": 100.0,
+          "r": 0.03,
+          "sigma": 0.25,
+          "T": 0.75
+        },
+        "edge": false
+      },
+      "id": 51
+    },
+    {
+      "code": "bsm-call-value",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - European call value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bsm-call-value"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "stem": "A non-dividend-paying stock is 95.00, the exercise price is 100.00, the continuously compounded risk-free rate is 2.50%, and time to expiration is 0.50 years. For the stated volatility, N(d1) = 0.4920 and N(d2) = 0.4210. Calculate the European call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 5.162974599207594,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 5.162974599207594,
+        "method": "Primary Python formula bsm_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bsm_call",
+        "inputs": {
+          "S": 95.0,
+          "X": 100.0,
+          "r": 0.025,
+          "T": 0.5,
+          "N1": 0.492,
+          "N2": 0.421
+        },
+        "edge": false
+      },
+      "id": 52
+    },
+    {
+      "code": "bsm-put-value",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - European put value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bsm-put-value"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 118-120",
+      "stem": "A non-dividend-paying stock is 110.00, the exercise price is 108.00, the continuously compounded risk-free rate is 3.50%, and time to expiration is 1.00 year. For the stated volatility, N(d1) = 0.6380 and N(d2) = 0.5500. Calculate the European put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 7.108423230117722,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 7.108423230117722,
+        "method": "Primary Python formula bsm_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bsm_put",
+        "inputs": {
+          "S": 110.0,
+          "X": 108.0,
+          "r": 0.035,
+          "T": 1.0,
+          "N1": 0.638,
+          "N2": 0.55
+        },
+        "edge": false
+      },
+      "id": 53
+    },
+    {
+      "code": "bsm-replicating-shares",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Replicating stock position",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bsm-replicating-shares"
+      ],
+      "source_ref": "LM2 printed pp. 114-116, PDF pp. 120-122",
+      "stem": "A call has N(d1) = 0.6120. An investor wants to replicate 80 call contracts, each covering 100 shares. Calculate the number of underlying shares in the initial replicating position.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share.",
+      "answer": {
+        "value": 4896.0,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": 4896.0,
+        "method": "Primary Python formula bsm_stock_units"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bsm_stock_units",
+        "inputs": {
+          "N1": 0.612,
+          "contracts": 80,
+          "multiplier": 100
+        },
+        "edge": false
+      },
+      "id": 54
+    },
+    {
+      "code": "bsm-itm-quantity",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Risk-neutral in-the-money quantity",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bsm-itm-quantity"
+      ],
+      "source_ref": "LM2 printed p. 116, PDF p. 122",
+      "stem": "For a European call, N(d2) = 0.4370. A position contains 25 contracts, each covering 100 shares. Using N(d2) as the risk-neutral probability of expiring in the money, calculate the risk-neutral expected number of covered shares associated with in-the-money expiration.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share.",
+      "answer": {
+        "value": 1092.5,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": 1092.5,
+        "method": "Primary Python formula itm_quantity"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "itm_quantity",
+        "inputs": {
+          "N2": 0.437,
+          "contracts": 25,
+          "multiplier": 100
+        },
+        "edge": false
+      },
+      "id": 55
+    },
+    {
+      "code": "carry-dividend-call",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Carry BSM - Dividend-paying call",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-dividend-call"
+      ],
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "stem": "A stock is 62.00, the exercise price is 60.00, the continuous risk-free rate is 2.50%, the continuous dividend yield is 1.80%, and time to expiration is 0.75 years. N(d1) = 0.5900 and N(d2) = 0.5100. Calculate the European call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 6.05789295782068,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 6.05789295782068,
+        "method": "Primary Python formula carry_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_call",
+        "inputs": {
+          "S": 62.0,
+          "X": 60.0,
+          "r": 0.025,
+          "gamma": 0.018,
+          "T": 0.75,
+          "N1": 0.59,
+          "N2": 0.51
+        },
+        "edge": false
+      },
+      "id": 56
+    },
+    {
+      "code": "carry-dividend-put",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Carry BSM - Dividend-paying put",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-dividend-put"
+      ],
+      "source_ref": "LM2 printed pp. 116-118, PDF pp. 122-124",
+      "stem": "A stock is 54.00, the exercise price is 57.00, the continuous risk-free rate is 3.00%, the continuous dividend yield is 2.20%, and time to expiration is 0.50 years. N(d1) = 0.4700 and N(d2) = 0.3900. Calculate the European put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 5.9454369614474345,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 5.9454369614474345,
+        "method": "Primary Python formula carry_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_put",
+        "inputs": {
+          "S": 54.0,
+          "X": 57.0,
+          "r": 0.03,
+          "gamma": 0.022,
+          "T": 0.5,
+          "N1": 0.47,
+          "N2": 0.39
+        },
+        "edge": false
+      },
+      "id": 57
+    },
+    {
+      "code": "carry-replicating-units",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Carry BSM - Dividend-adjusted stock units",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-replicating-units"
+      ],
+      "source_ref": "LM2 printed pp. 117-118, PDF pp. 123-124",
+      "stem": "A dividend-paying call has N(d1) = 0.6400, continuous dividend yield 2.50%, and 0.80 years to expiration. A dealer replicates calls covering 12,000 shares. Calculate the initial number of shares required after the dividend-yield adjustment.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share.",
+      "answer": {
+        "value": 7527.925810995881,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": 7527.925810995881,
+        "method": "Primary Python formula carry_stock_units"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_stock_units",
+        "inputs": {
+          "gamma": 0.025,
+          "T": 0.8,
+          "N1": 0.64,
+          "units": 12000
+        },
+        "edge": false
+      },
+      "id": 58
+    },
+    {
+      "code": "currency-call",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Currency option - Foreign-currency call",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "currency-call"
+      ],
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "stem": "The spot rate is 1.18 domestic-currency units per unit of foreign currency, and the exercise rate is 1.20. The domestic continuous risk-free rate is 3.00%, the foreign continuous risk-free rate is 1.50%, and expiration is in 0.50 years. N(d1) = 0.4600 and N(d2) = 0.4000. Calculate the call value per unit of foreign currency.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.0658904971463583,
+        "decimals": 4,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 0.0658904971463583,
+        "method": "Primary Python formula carry_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_call",
+        "inputs": {
+          "S": 1.18,
+          "X": 1.2,
+          "r": 0.03,
+          "gamma": 0.015,
+          "T": 0.5,
+          "N1": 0.46,
+          "N2": 0.4
+        },
+        "edge": false
+      },
+      "id": 59
+    },
+    {
+      "code": "currency-put",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Currency option - Foreign-currency put",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "currency-put"
+      ],
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "stem": "The spot rate is 145.00 domestic-currency units per unit of foreign currency, and the exercise rate is 142.00. The domestic continuous risk-free rate is 0.80%, the foreign continuous risk-free rate is 2.00%, and expiration is in 0.25 years. N(d1) = 0.6100 and N(d2) = 0.5500. Calculate the put value per unit of foreign currency.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 7.504372016496383,
+        "decimals": 4,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 7.504372016496383,
+        "method": "Primary Python formula carry_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "carry_put",
+        "inputs": {
+          "S": 145.0,
+          "X": 142.0,
+          "r": 0.008,
+          "gamma": 0.02,
+          "T": 0.25,
+          "N1": 0.61,
+          "N2": 0.55
+        },
+        "edge": false
+      },
+      "id": 60
+    },
+    {
+      "code": "black-call-value",
+      "module": "Black Futures Options",
+      "title": "Black model - Futures call",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "black-call-value"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures price is 1,850.00, exercise price is 1,840.00, continuous risk-free rate is 2.50%, and time to expiration is 0.40 years. N(d1) = 0.5900 and N(d2) = 0.5200. Calculate the European futures call value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 133.35971260601286,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 133.35971260601286,
+        "method": "Primary Python formula black_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_call",
+        "inputs": {
+          "F": 1850.0,
+          "X": 1840.0,
+          "r": 0.025,
+          "T": 0.4,
+          "N1": 0.59,
+          "N2": 0.52
+        },
+        "edge": false
+      },
+      "id": 61
+    },
+    {
+      "code": "black-put-value",
+      "module": "Black Futures Options",
+      "title": "Black model - Futures put",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "black-put-value"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures price is 96.50, exercise price is 98.00, continuous risk-free rate is 3.20%, and time to expiration is 0.60 years. N(d1) = 0.4700 and N(d2) = 0.3900. Calculate the European futures put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 8.470789465646414,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 8.470789465646414,
+        "method": "Primary Python formula black_put"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_put",
+        "inputs": {
+          "F": 96.5,
+          "X": 98.0,
+          "r": 0.032,
+          "T": 0.6,
+          "N1": 0.47,
+          "N2": 0.39
+        },
+        "edge": false
+      },
+      "id": 62
+    },
+    {
+      "code": "black-contract-call",
+      "module": "Black Futures Options",
+      "title": "Black model - Total futures call position",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "black-contract-call"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures price is 4,200, exercise price is 4,250, continuous risk-free rate is 2.00%, time to expiration is 0.25 years, N(d1) = 0.4300, and N(d2) = 0.3800. A position contains 12 call contracts with multiplier 50. Calculate its total Black-model value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 114028.43011548139,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 114028.43011548139,
+        "method": "Primary Python formula black_call"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_call",
+        "inputs": {
+          "F": 4200.0,
+          "X": 4250.0,
+          "r": 0.02,
+          "T": 0.25,
+          "N1": 0.43,
+          "N2": 0.38,
+          "contracts": 12,
+          "multiplier": 50
+        },
+        "edge": false
+      },
+      "id": 63
+    },
+    {
+      "code": "black-calculate-d1",
+      "module": "Black Futures Options",
+      "title": "Black model - Calculate d1",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "black-calculate-d1"
+      ],
+      "source_ref": "LM2 printed pp. 120-121, PDF pp. 126-127",
+      "stem": "A futures price is 112.00, exercise price is 110.00, volatility is 20.00%, and expiration is in 0.50 years. Calculate Black-model d1.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.19812075239656357,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.19812075239656357,
+        "method": "Primary Python formula d1"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "d1",
+        "inputs": {
+          "S": 112.0,
+          "X": 110.0,
+          "r": 0.0,
+          "sigma": 0.2,
+          "T": 0.5
+        },
+        "edge": false
+      },
+      "id": 64
+    },
+    {
+      "code": "black-spot-input-error",
+      "module": "Black Futures Options",
+      "title": "Black model - Spot-versus-futures component error",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "black-spot-input-error"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "An index spot level is 3,950 and its futures price is 3,920. For a futures call, the continuous risk-free rate is 2.50%, time to expiration is 0.50 years, and N(d1) = 0.5700. Calculate the absolute error in the discounted underlying component from inserting the spot level instead of the futures price.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 16.88758038844537,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 16.88758038844537,
+        "method": "Primary Python formula black_spot_error"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "black_spot_error",
+        "inputs": {
+          "F": 3920.0,
+          "spot": 3950.0,
+          "r": 0.025,
+          "T": 0.5,
+          "N1": 0.57
+        },
+        "edge": true
+      },
+      "id": 65
+    },
+    {
+      "code": "rate-option-call",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Black call premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-option-call"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "A rate call has FRA rate 3.80%, exercise rate 3.50%, option expiration 0.50 years, underlying accrual period 0.25, continuous discount rate 2.50%, and notional 20,000,000. N(d1) = 0.5900 and N(d2) = 0.5200. Calculate the premium; settlement occurs at FRA maturity.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 20708.060911478085,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 20708.060911478085,
+        "method": "Primary Python formula rate_black"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_black",
+        "inputs": {
+          "kind": "call",
+          "FRA": 0.038,
+          "X": 0.035,
+          "texp": 0.5,
+          "tm": 0.25,
+          "AP": 0.25,
+          "r": 0.025,
+          "NA": 20000000,
+          "N1": 0.59,
+          "N2": 0.52
+        },
+        "edge": false
+      },
+      "id": 66
+    },
+    {
+      "code": "rate-option-put",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Black put premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-option-put"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "A rate put has FRA rate 2.60%, exercise rate 2.90%, option expiration 0.75 years, underlying accrual period 0.50, continuous discount rate 2.20%, and notional 12,000,000. N(d1) = 0.4500 and N(d2) = 0.3700. Calculate the premium; settlement occurs at FRA maturity.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 23173.874938423283,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 23173.874938423283,
+        "method": "Primary Python formula rate_black"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rate_black",
+        "inputs": {
+          "kind": "put",
+          "FRA": 0.026,
+          "X": 0.029,
+          "texp": 0.75,
+          "tm": 0.5,
+          "AP": 0.5,
+          "r": 0.022,
+          "NA": 12000000,
+          "N1": 0.45,
+          "N2": 0.37
+        },
+        "edge": false
+      },
+      "id": 67
+    },
+    {
+      "code": "cap-strip-value",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Cap strip value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cap-strip-value"
+      ],
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "stem": "An interest-rate cap consists of four caplets whose present premiums are 18,400, 21,700, 24,300, and 20,600. Calculate the cap value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 85000,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 85000,
+        "method": "Primary Python formula strip_sum"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "strip_sum",
+        "inputs": {
+          "premiums": [
+            18400,
+            21700,
+            24300,
+            20600
+          ]
+        },
+        "edge": false
+      },
+      "id": 68
+    },
+    {
+      "code": "floor-strip-value",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Floor strip value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "floor-strip-value"
+      ],
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "stem": "An interest-rate floor consists of five floorlets whose present premiums are 12,800, 14,100, 15,900, 17,300, and 16,400. Calculate the floor value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 76500,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 76500,
+        "method": "Primary Python formula strip_sum"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "strip_sum",
+        "inputs": {
+          "premiums": [
+            12800,
+            14100,
+            15900,
+            17300,
+            16400
+          ]
+        },
+        "edge": false
+      },
+      "id": 69
+    },
+    {
+      "code": "rate-option-position-scale",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Premium notional scaling",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rate-option-position-scale"
+      ],
+      "source_ref": "LM2 printed pp. 123-124, PDF pp. 129-130",
+      "stem": "A standard-market-model rate option is worth 0.00185 per unit of notional after applying its accrual period and settlement discount. The notional is 35,000,000. Calculate the full premium.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 64750.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 64750.0,
+        "method": "Primary Python formula scale_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "scale_value",
+        "inputs": {
+          "per_unit": 0.00185,
+          "units": 35000000
+        },
+        "edge": false
+      },
+      "id": 70
+    },
+    {
+      "code": "payer-swaption-value",
+      "module": "Swaptions",
+      "title": "Swaption - Payer premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "payer-swaption-value"
+      ],
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "stem": "A payer swaption has forward swap rate 3.60%, exercise rate 3.30%, semiannual accrual, notional 25,000,000, and payment-date present value factors 0.9850, 0.9620, 0.9380, and 0.9130. N(d1) = 0.6000 and N(d2) = 0.5300. Calculate the premium.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 195122.2499999998,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 195122.2499999998,
+        "method": "Primary Python formula swaption"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swaption",
+        "inputs": {
+          "kind": "payer",
+          "Rfix": 0.036,
+          "X": 0.033,
+          "AP": 0.5,
+          "NA": 25000000,
+          "pvs": [
+            0.985,
+            0.962,
+            0.938,
+            0.913
+          ],
+          "N1": 0.6,
+          "N2": 0.53
+        },
+        "edge": false
+      },
+      "id": 71
+    },
+    {
+      "code": "receiver-swaption-value",
+      "module": "Swaptions",
+      "title": "Swaption - Receiver premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "receiver-swaption-value"
+      ],
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "stem": "A receiver swaption has forward swap rate 2.40%, exercise rate 2.70%, quarterly accrual, notional 40,000,000, and payment-date present value factors 0.9920, 0.9810, 0.9690, and 0.9560. N(d1) = 0.4400 and N(d2) = 0.3700. Calculate the premium.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 139158.59999999995,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 139158.59999999995,
+        "method": "Primary Python formula swaption"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swaption",
+        "inputs": {
+          "kind": "receiver",
+          "Rfix": 0.024,
+          "X": 0.027,
+          "AP": 0.25,
+          "NA": 40000000,
+          "pvs": [
+            0.992,
+            0.981,
+            0.969,
+            0.956
+          ],
+          "N1": 0.44,
+          "N2": 0.37
+        },
+        "edge": false
+      },
+      "id": 72
+    },
+    {
+      "code": "swaption-notional-scale",
+      "module": "Swaptions",
+      "title": "Swaption - Per-unit premium scaling",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "swaption-notional-scale"
+      ],
+      "source_ref": "LM2 printed pp. 126-127, PDF pp. 132-133",
+      "stem": "A swaption is worth 0.00840 per unit of notional after its accrual and annuity adjustments. Its notional is 60,000,000. Calculate the total premium.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 503999.99999999994,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 503999.99999999994,
+        "method": "Primary Python formula scale_value"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "scale_value",
+        "inputs": {
+          "per_unit": 0.0084,
+          "units": 60000000
+        },
+        "edge": false
+      },
+      "id": 73
+    },
+    {
+      "code": "swaption-forward-parity",
+      "module": "Swaptions",
+      "title": "Swaption - Payer-receiver parity",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "swaption-forward-parity"
+      ],
+      "source_ref": "LM2 printed pp. 127-128, PDF pp. 133-134",
+      "stem": "A forward swap rate is 3.10%, and matching payer and receiver swaptions have exercise rate 2.90%, semiannual accrual, notional 30,000,000, and annuity present value factors 0.9860, 0.9650, 0.9420, and 0.9180. Calculate payer swaption value minus receiver swaption value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit. Use a negative sign if the receiver is more valuable.",
+      "answer": {
+        "value": 114329.9999999999,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 114329.9999999999,
+        "method": "Primary Python formula swaption_parity"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swaption_parity",
+        "inputs": {
+          "Rfix": 0.031,
+          "X": 0.029,
+          "AP": 0.5,
+          "NA": 30000000,
+          "pvs": [
+            0.986,
+            0.965,
+            0.942,
+            0.918
+          ]
+        },
+        "edge": false
+      },
+      "id": 74
+    },
+    {
+      "code": "callable-bond-decomposition",
+      "module": "Swaptions",
+      "title": "Swaption - Callable bond decomposition",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "callable-bond-decomposition"
+      ],
+      "source_ref": "LM2 printed pp. 127-128, PDF pp. 133-134",
+      "stem": "A straight fixed-rate bond is worth 102.80 per 100 par. The embedded call feature, represented by a receiver swaption sold by the bondholder, is worth 3.45 per 100 par. Calculate the callable bond value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 99.35,
+        "decimals": 2,
+        "unit": "per 100 par"
+      },
+      "verification": {
+        "computed": 99.35,
+        "method": "Primary Python formula callable_bond"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "callable_bond",
+        "inputs": {
+          "straight": 102.8,
+          "receiver": 3.45
+        },
+        "edge": true
+      },
+      "id": 75
+    },
+    {
+      "code": "delta-neutral-stock",
+      "module": "Greeks and Implied Volatility",
+      "title": "Delta - Stock hedge units",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "delta-neutral-stock"
+      ],
+      "source_ref": "LM2 printed pp. 129-132, PDF pp. 135-138",
+      "stem": "An option portfolio has delta of +6,800. Stock is used as the hedging instrument and has delta +1 per share. Calculate the stock shares required for a delta-neutral hedge.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share. Use a negative sign for a short position.",
+      "answer": {
+        "value": -6800.0,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": -6800.0,
+        "method": "Primary Python formula delta_hedge"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "delta_hedge",
+        "inputs": {
+          "portfolio_delta": 6800,
+          "hedge_delta": 1.0
+        },
+        "edge": false
+      },
+      "id": 76
+    },
+    {
+      "code": "gamma-new-delta",
+      "module": "Greeks and Implied Volatility",
+      "title": "Gamma - Updated delta approximation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "gamma-new-delta"
+      ],
+      "source_ref": "LM2 printed pp. 132-134, PDF pp. 138-140",
+      "stem": "An option has current delta 0.48 and gamma 0.018 per currency unit of stock movement. The stock rises by 4.00. Using gamma, calculate the option's approximated new delta.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.5519999999999999,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.5519999999999999,
+        "method": "Primary Python formula gamma_new_delta"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "gamma_new_delta",
+        "inputs": {
+          "delta": 0.48,
+          "gamma": 0.018,
+          "dS": 4.0
+        },
+        "edge": false
+      },
+      "id": 77
+    },
+    {
+      "code": "delta-gamma-price-change",
+      "module": "Greeks and Implied Volatility",
+      "title": "Gamma - Delta-plus-gamma price change",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "delta-gamma-price-change"
+      ],
+      "source_ref": "LM2 printed pp. 132-134, PDF pp. 138-140",
+      "stem": "A call has delta 0.55 and gamma 0.024. The stock rises by 6.00. Calculate the call-value change using the delta-plus-gamma approximation.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.732,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 3.732,
+        "method": "Primary Python formula delta_gamma_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "delta_gamma_change",
+        "inputs": {
+          "delta": 0.55,
+          "gamma": 0.024,
+          "dS": 6.0
+        },
+        "edge": false
+      },
+      "id": 78
+    },
+    {
+      "code": "vega-position-change",
+      "module": "Greeks and Implied Volatility",
+      "title": "Vega - Volatility repricing",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "vega-position-change"
+      ],
+      "source_ref": "LM2 printed pp. 136-137, PDF pp. 142-143",
+      "stem": "An option position has vega of 85 per one-percentage-point change in volatility for each contract. The position is long 40 contracts and implied volatility rises by 1.5 percentage points. Calculate the approximate position-value change.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 5100.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 5100.0,
+        "method": "Primary Python formula vega_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "vega_change",
+        "inputs": {
+          "vega_per_point": 85,
+          "vol_points": 1.5,
+          "contracts": 40
+        },
+        "edge": false
+      },
+      "id": 79
+    },
+    {
+      "code": "rho-position-change",
+      "module": "Greeks and Implied Volatility",
+      "title": "Rho - Interest-rate repricing",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "rho-position-change"
+      ],
+      "source_ref": "LM2 printed pp. 137-138, PDF pp. 143-144",
+      "stem": "A long call position has rho of 62 per one-percentage-point increase in the risk-free rate for each contract. The position contains 25 contracts and the risk-free rate rises by 0.40 percentage points. Calculate the approximate position-value change.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 620.0,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 620.0,
+        "method": "Primary Python formula rho_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "rho_change",
+        "inputs": {
+          "rho_per_point": 62,
+          "rate_points": 0.4,
+          "contracts": 25
+        },
+        "edge": false
+      },
+      "id": 80
+    },
+    {
+      "code": "foundation-option-arbitrage",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Mispricing arbitrage profit",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "foundation-option-arbitrage"
+      ],
+      "source_ref": "LM2 printed pp. 82-91, PDF pp. 88-97",
+      "stem": "A one-period call has up- and down-state payoffs of 36.00 and 0. The risk-neutral up probability is 0.48 and the risk-free growth factor is 1.035. The call trades for 14.80. An arbitrageur trades 2,000 otherwise identical calls against the replicating portfolio. Calculate the initial arbitrage profit.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 3791.3043478260915,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 3791.3043478260915,
+        "method": "Primary Python formula one_arbitrage"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "one_arbitrage",
+        "inputs": {
+          "Ou": 36.0,
+          "Od": 0.0,
+          "pi": 0.48,
+          "growth": 1.035,
+          "market": 14.8,
+          "contracts": 2000
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 81
+    },
+    {
+      "code": "foundation-reverse-down-payoff",
+      "module": "Foundations and One-Period Binomial",
+      "title": "One-period - Reconstruct down-state payoff",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "foundation-reverse-down-payoff"
+      ],
+      "source_ref": "LM2 printed pp. 89-91, PDF pp. 95-97",
+      "stem": "A one-period European option is worth 9.50. Its up-state payoff is 18.00, the risk-neutral up probability is 0.40, and the one-period risk-free growth factor is 1.025. Calculate the option's down-state payoff implied by no-arbitrage valuation.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.229166666666665,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 4.229166666666665,
+        "method": "Primary Python formula reverse_down_payoff"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "reverse_down_payoff",
+        "inputs": {
+          "value": 9.5,
+          "growth": 1.025,
+          "pi": 0.4,
+          "Ou": 18.0
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 82
+    },
+    {
+      "code": "two-option-arbitrage",
+      "module": "Two-Period European Options",
+      "title": "Two-period - European call arbitrage",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "two-option-arbitrage"
+      ],
+      "source_ref": "LM2 printed pp. 93-96, PDF pp. 99-102",
+      "stem": "A stock is 85.00, u = 1.32, d = 0.76, the exercise price is 90.00, the risk-neutral up probability is 0.52, and the risk-free growth factor is 1.025 per period. A two-period European call trades for 12.40. For 500 calls, calculate the initial arbitrage profit relative to the no-arbitrage tree value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 1277.1310410469985,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 1277.1310410469985,
+        "method": "Primary Python formula two_arbitrage"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "two_arbitrage",
+        "inputs": {
+          "S": 85.0,
+          "u": 1.32,
+          "d": 0.76,
+          "X": 90.0,
+          "pi": 0.52,
+          "growth": 1.025,
+          "kind": "call",
+          "market": 12.4,
+          "contracts": 500
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 83
+    },
+    {
+      "code": "two-reconstruct-middle",
+      "module": "Two-Period European Options",
+      "title": "Two-period - Reconstruct middle payoff",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "two-reconstruct-middle"
+      ],
+      "source_ref": "LM2 printed pp. 95-96, PDF pp. 101-102",
+      "stem": "A two-period European option is worth 11.00. Its terminal up-up payoff is 30.00 and down-down payoff is 2.00. The risk-neutral up probability is 0.45 and the risk-free growth factor is 1.04 per period. Calculate the recombining middle-node terminal payoff implied by the expectations approach.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 10.54060606060606,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 10.54060606060606,
+        "method": "Primary Python formula reverse_middle_payoff"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "reverse_middle_payoff",
+        "inputs": {
+          "value": 11.0,
+          "growth": 1.04,
+          "pi": 0.45,
+          "Ouu": 30.0,
+          "Odd": 2.0
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 84
+    },
+    {
+      "code": "american-deep-put-difference",
+      "module": "American Options and Dividends",
+      "title": "American put - Full early-exercise advantage",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "american-deep-put-difference"
+      ],
+      "source_ref": "LM2 printed pp. 97-106, PDF pp. 103-112",
+      "stem": "A non-dividend-paying stock is 55.00, u = 1.42, d = 0.58, and a two-period put has exercise price 65.00. The risk-neutral up probability is 0.53 and the risk-free growth factor is 1.035. Calculate the American put value minus the European put value after testing early exercise at both Time-1 nodes.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.8609942822469598,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 0.8609942822469598,
+        "method": "Primary Python formula american_premium"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "american_premium",
+        "inputs": {
+          "S": 55.0,
+          "u": 1.42,
+          "d": 0.58,
+          "X": 65.0,
+          "pi": 0.53,
+          "growth": 1.035,
+          "kind": "put"
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 85
+    },
+    {
+      "code": "dividend-exercise-boundary",
+      "module": "American Options and Dividends",
+      "title": "American call - Dividend exercise boundary",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "dividend-exercise-boundary"
+      ],
+      "source_ref": "LM2 printed pp. 100-101, PDF pp. 106-107",
+      "stem": "Immediately after an upcoming dividend, a stock will be 112.00. At the preceding ex-dividend decision node, an American call has continuation value 20.40 and exercise price 96.00. Calculate the dividend amount that makes immediate exercise exactly equal to continuation.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.400000000000006,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 4.400000000000006,
+        "method": "Primary Python formula dividend_boundary"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "dividend_boundary",
+        "inputs": {
+          "continuation": 20.4,
+          "X": 96.0,
+          "ex_div_stock": 112.0
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 86
+    },
+    {
+      "code": "rate-tree-target-notional",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Target-value notional",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "rate-tree-target-notional"
+      ],
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "stem": "A two-period rate put has exercise rate 3.75%, terminal rates 4.80%, 3.55%, and 2.45%, Time-1 discount factors 0.9560 and 0.9750, Time-0 discount factor 0.9670, and a 50% risk-neutral up probability. Calculate the notional amount that gives the put a current value of exactly 25,000.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 6253408.498469697,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 6253408.498469697,
+        "method": "Primary Python formula rate_target_notional"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_target_notional",
+        "inputs": {
+          "kind": "put",
+          "X": 0.0375,
+          "rates2": [
+            0.048,
+            0.0355,
+            0.0245
+          ],
+          "dfs1": [
+            0.956,
+            0.975
+          ],
+          "df0": 0.967,
+          "pi": 0.5,
+          "target": 25000
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 87
+    },
+    {
+      "code": "rate-tree-uniform-error",
+      "module": "Interest-Rate Trees and Multiperiod Models",
+      "title": "Rate tree - Uniform-discounting error",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "rate-tree-uniform-error"
+      ],
+      "source_ref": "LM2 printed pp. 107-109, PDF pp. 113-115",
+      "stem": "A two-period rate call has exercise rate 3.10%, terminal rates 4.50%, 3.30%, and 2.20%, Time-1 up- and down-node discount factors 0.9550 and 0.9800, Time-0 discount factor 0.9700, 50% risk-neutral up probability, and notional 10,000,000. Calculate the absolute valuation error if 0.9675, the average Time-1 discount factor, is incorrectly used at both Time-1 nodes.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 424.375,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 424.375,
+        "method": "Primary Python formula rate_uniform_error"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_uniform_error",
+        "inputs": {
+          "kind": "call",
+          "X": 0.031,
+          "rates2": [
+            0.045,
+            0.033,
+            0.022
+          ],
+          "dfs1": [
+            0.955,
+            0.98
+          ],
+          "df0": 0.97,
+          "pi": 0.5,
+          "NA": 10000000,
+          "wrong_df": 0.9675
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 88
+    },
+    {
+      "code": "bsm-market-arbitrage",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Replication arbitrage profit",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "bsm-market-arbitrage"
+      ],
+      "source_ref": "LM2 printed pp. 110-116, PDF pp. 116-122",
+      "stem": "A non-dividend-paying stock is 120.00, the exercise price is 115.00, the continuously compounded risk-free rate is 3.00%, and time to expiration is 0.75 years. N(d1) = 0.6700 and N(d2) = 0.5900. The call trades for 17.40. For 40 contracts covering 100 shares each, calculate the initial arbitrage profit relative to the BSM replication value.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 13361.685774271422,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 13361.685774271422,
+        "method": "Primary Python formula bsm_arbitrage"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "bsm_arbitrage",
+        "inputs": {
+          "S": 120.0,
+          "X": 115.0,
+          "r": 0.03,
+          "T": 0.75,
+          "N1": 0.67,
+          "N2": 0.59,
+          "market": 17.4,
+          "contracts": 40,
+          "multiplier": 100
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 89
+    },
+    {
+      "code": "bsm-linked-put",
+      "module": "BSM Assumptions and Components",
+      "title": "BSM - Linked call and parity put",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "bsm-linked-put"
+      ],
+      "source_ref": "LM2 printed pp. 112-116, PDF pp. 118-122",
+      "stem": "A non-dividend-paying stock is 88.00, the exercise price is 92.00, the continuously compounded risk-free rate is 2.00%, and time to expiration is 1.25 years. N(d1) = 0.5200 and N(d2) = 0.4300. First value the call with BSM, then use put-call parity. Calculate the matching European put value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 8.905251786765774,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 8.905251786765774,
+        "method": "Primary Python formula bsm_linked_put"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "bsm_linked_put",
+        "inputs": {
+          "S": 88.0,
+          "X": 92.0,
+          "r": 0.02,
+          "T": 1.25,
+          "N1": 0.52,
+          "N2": 0.43
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 90
+    },
+    {
+      "code": "currency-hedge-total",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Currency option - Total hedge premium",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "currency-hedge-total"
+      ],
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "stem": "An exporter buys puts on 4,000,000 units of foreign currency. The spot rate is 1.32 domestic units per foreign unit, exercise rate is 1.30, domestic continuous rate is 3.20%, foreign continuous rate is 1.20%, and expiration is in 0.75 years. N(d1) = 0.5700 and N(d2) = 0.4800. Calculate the total premium in domestic currency.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 389818.4832194316,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 389818.4832194316,
+        "method": "Primary Python formula currency_total"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "currency_total",
+        "inputs": {
+          "option_formula": "carry_put",
+          "notional": 4000000,
+          "S": 1.32,
+          "X": 1.3,
+          "r": 0.032,
+          "gamma": 0.012,
+          "T": 0.75,
+          "N1": 0.57,
+          "N2": 0.48
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 91
+    },
+    {
+      "code": "currency-target-notional",
+      "module": "BSM Equity and Currency Applications",
+      "title": "Currency option - Target-premium notional",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "currency-target-notional"
+      ],
+      "source_ref": "LM2 printed pp. 119-120, PDF pp. 125-126",
+      "stem": "A currency call has spot rate 0.9200 domestic units per foreign unit, exercise rate 0.9000, domestic continuous rate 2.80%, foreign continuous rate 1.00%, and 0.50 years to expiration. N(d1) = 0.6300 and N(d2) = 0.5600. Calculate the foreign-currency notional that gives a total call premium of exactly 75,000 domestic units.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 940839.1483143803,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 940839.1483143803,
+        "method": "Primary Python formula target_notional"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "target_notional",
+        "inputs": {
+          "option_formula": "carry_call",
+          "target": 75000,
+          "S": 0.92,
+          "X": 0.9,
+          "r": 0.028,
+          "gamma": 0.01,
+          "T": 0.5,
+          "N1": 0.63,
+          "N2": 0.56
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 92
+    },
+    {
+      "code": "black-parity-arbitrage",
+      "module": "Black Futures Options",
+      "title": "Black model - Futures parity arbitrage",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "black-parity-arbitrage"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures call is 42.00 and matching put is 37.50. The futures price is 1,525, exercise price is 1,520, continuous risk-free rate is 2.00%, and expiration is in 0.50 years. For 20 contracts with multiplier 100, calculate the initial arbitrage profit implied by the departure from futures-option put-call parity.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 900.4983374916816,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 900.4983374916816,
+        "method": "Primary Python formula black_parity_arbitrage"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "black_parity_arbitrage",
+        "inputs": {
+          "call": 42.0,
+          "put": 37.5,
+          "F": 1525.0,
+          "X": 1520.0,
+          "r": 0.02,
+          "T": 0.5,
+          "multiplier": 100,
+          "contracts": 20
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 93
+    },
+    {
+      "code": "black-target-contracts",
+      "module": "Black Futures Options",
+      "title": "Black model - Target position contract count",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "black-target-contracts"
+      ],
+      "source_ref": "LM2 printed pp. 120-122, PDF pp. 126-128",
+      "stem": "A futures put has futures price 78.00, exercise price 80.00, continuous risk-free rate 3.00%, expiration 0.75 years, N(d1) = 0.4600, N(d2) = 0.3700, and multiplier 1,000. Calculate the number of contracts whose Black-model value totals exactly 250,000.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 30.880284847960347,
+        "decimals": 3,
+        "unit": "contracts"
+      },
+      "verification": {
+        "computed": 30.880284847960347,
+        "method": "Primary Python formula black_target_contracts"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "black_target_contracts",
+        "inputs": {
+          "kind": "put",
+          "target": 250000,
+          "F": 78.0,
+          "X": 80.0,
+          "r": 0.03,
+          "T": 0.75,
+          "N1": 0.46,
+          "N2": 0.37,
+          "multiplier": 1000
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 94
+    },
+    {
+      "code": "cap-floor-swap-equivalence",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Cap-floor swap value",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "cap-floor-swap-equivalence"
+      ],
+      "source_ref": "LM2 printed pp. 124-125, PDF pp. 130-131",
+      "stem": "A cap and floor have the same exercise rate and payment dates. The cap value is 315,000 and the floor value is 248,000. Using long cap plus short floor equivalence, calculate the value of the corresponding receive-floating, pay-fixed swap position.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit. Use a negative sign for a liability.",
+      "answer": {
+        "value": 67000,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 67000,
+        "method": "Primary Python formula cap_floor_swap"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "cap_floor_swap",
+        "inputs": {
+          "cap": 315000,
+          "floor": 248000
+        },
+        "edge": true
+      },
+      "working_lines": 20,
+      "id": 95
+    },
+    {
+      "code": "rate-option-timing-error",
+      "module": "Interest-Rate Options, Caps, and Floors",
+      "title": "Rate option - Settlement timing error",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "rate-option-timing-error"
+      ],
+      "source_ref": "LM2 printed pp. 122-124, PDF pp. 128-130",
+      "stem": "A rate call has FRA rate 4.10%, exercise rate 3.80%, option expiration 0.50 years, underlying accrual period 0.50, continuous discount rate 4.00%, and notional 50,000,000. N(d1) = 0.6100 and N(d2) = 0.5400. Calculate the absolute premium error from discounting only to option expiration instead of the underlying FRA maturity.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 2178.6865338350035,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 2178.6865338350035,
+        "method": "Primary Python formula rate_timing_error"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rate_timing_error",
+        "inputs": {
+          "kind": "call",
+          "FRA": 0.041,
+          "X": 0.038,
+          "texp": 0.5,
+          "tm": 0.5,
+          "AP": 0.5,
+          "r": 0.04,
+          "NA": 50000000,
+          "N1": 0.61,
+          "N2": 0.54
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 96
+    },
+    {
+      "code": "swaption-full-curve-payer",
+      "module": "Swaptions",
+      "title": "Swaption - Curve-based payer value",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "swaption-full-curve-payer"
+      ],
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "stem": "A payer swaption has forward swap rate 4.00%, exercise rate 3.60%, quarterly accrual, notional 75,000,000, and six payment-date present value factors: 0.9910, 0.9790, 0.9660, 0.9520, 0.9370, and 0.9210. N(d1) = 0.6200 and N(d2) = 0.5500. First calculate PVA, then calculate the premium.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 538687.4999999998,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 538687.4999999998,
+        "method": "Primary Python formula swaption"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "swaption",
+        "inputs": {
+          "kind": "payer",
+          "Rfix": 0.04,
+          "X": 0.036,
+          "AP": 0.25,
+          "NA": 75000000,
+          "pvs": [
+            0.991,
+            0.979,
+            0.966,
+            0.952,
+            0.937,
+            0.921
+          ],
+          "N1": 0.62,
+          "N2": 0.55
+        },
+        "edge": false
+      },
+      "working_lines": 24,
+      "id": 97
+    },
+    {
+      "code": "swaption-target-notional",
+      "module": "Swaptions",
+      "title": "Swaption - Target-premium notional",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "swaption-target-notional"
+      ],
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 132-134",
+      "stem": "A receiver swaption has forward swap rate 2.50%, exercise rate 2.90%, semiannual accrual, and payment-date present value factors 0.9820, 0.9580, 0.9330, and 0.9070. N(d1) = 0.4300 and N(d2) = 0.3500. Calculate the notional amount that gives a receiver premium of exactly 1,200,000.",
+      "exhibit": null,
+      "rounding": "Round to the nearest currency unit.",
+      "answer": {
+        "value": 138026224.98274672,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 138026224.98274672,
+        "method": "Primary Python formula swaption_target_notional"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "swaption_target_notional",
+        "inputs": {
+          "kind": "receiver",
+          "Rfix": 0.025,
+          "X": 0.029,
+          "AP": 0.5,
+          "pvs": [
+            0.982,
+            0.958,
+            0.933,
+            0.907
+          ],
+          "N1": 0.43,
+          "N2": 0.35,
+          "target": 1200000
+        },
+        "edge": true
+      },
+      "working_lines": 24,
+      "id": 98
+    },
+    {
+      "code": "gamma-then-delta-hedge",
+      "module": "Greeks and Implied Volatility",
+      "title": "Gamma risk - Gamma then delta neutralization",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "gamma-then-delta-hedge"
+      ],
+      "source_ref": "LM2 printed pp. 132-135, PDF pp. 138-141",
+      "stem": "An option portfolio has delta +12,000 and gamma -900. A traded call used to neutralize gamma has delta 0.60 and gamma 0.15 per option. First neutralize gamma with calls, then use stock with delta +1 to restore delta neutrality. Calculate the required stock position after the call trade.",
+      "exhibit": null,
+      "rounding": "Round to the nearest share. Use a negative sign for a short stock position.",
+      "answer": {
+        "value": -15600.0,
+        "decimals": 0,
+        "unit": "shares"
+      },
+      "verification": {
+        "computed": -15600.0,
+        "method": "Primary Python formula gamma_then_delta"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "gamma_then_delta",
+        "inputs": {
+          "portfolio_delta": 12000,
+          "portfolio_gamma": -900,
+          "hedge_delta": 0.6,
+          "hedge_gamma": 0.15
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 99
+    },
+    {
+      "code": "implied-volatility-vega",
+      "module": "Greeks and Implied Volatility",
+      "title": "Implied volatility - Vega-based quote update",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "implied-volatility-vega"
+      ],
+      "source_ref": "LM2 printed pp. 136-142, PDF pp. 142-148",
+      "stem": "An option is quoted at 17.00% implied volatility. Its price rises by 1.80 while all observable inputs are unchanged, and its vega is 0.45 per one-percentage-point change in volatility. Using the local vega approximation, calculate the new implied-volatility quote.",
+      "exhibit": null,
+      "rounding": "Report as a percentage, rounded to 2 decimal places.",
+      "answer": {
+        "value": 21.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 21.0,
+        "method": "Primary Python formula iv_from_vega"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "iv_from_vega",
+        "inputs": {
+          "initial_iv": 17.0,
+          "price_change": 1.8,
+          "vega_per_point": 0.45
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 100
+    }
+  ]
+}
