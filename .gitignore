@@ -12,3 +12,4 @@ mcq/quiz/AI/PDF/
 assets/fonts/
 *.pdf
 PDF/
+.vercel

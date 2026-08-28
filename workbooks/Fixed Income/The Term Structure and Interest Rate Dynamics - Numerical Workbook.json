@@ -1,0 +1,1674 @@
+{
+  "title": "Fixed Income LM1 - Numerical Workbook",
+  "subtitle": "Original numerical practice | The Term Structure and Interest Rate Dynamics",
+  "disclaimer": "Not official CFA Institute material. Questions are original and numerically validated.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 1: The Term Structure and Interest Rate Dynamics, printed pp. 3-67, PDF pp. 11-75"
+  },
+  "submodules": [
+    "Spot, Forward, and Par Curves",
+    "Returns and Active Management",
+    "Swap Curves and Spread Pricing",
+    "Volatility, Factor Risk, and Rate Views"
+  ],
+  "coverage": [
+    {
+      "id": "spot-discount-factor",
+      "topic": "Discount factor",
+      "source_ref": "LM1 printed pp. 4-5, PDF pp. 12-13",
+      "edge": false
+    },
+    {
+      "id": "spot-from-discount-factor",
+      "topic": "Spot rate from price",
+      "source_ref": "LM1 printed pp. 4-5, PDF pp. 12-13",
+      "edge": false
+    },
+    {
+      "id": "forward-contract-price",
+      "topic": "Forward price from discount factors",
+      "source_ref": "LM1 printed pp. 5-7, PDF pp. 13-15",
+      "edge": false
+    },
+    {
+      "id": "one-year-zero-return",
+      "topic": "One-period zero-coupon return",
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "edge": false
+    },
+    {
+      "id": "two-year-zero-hpr",
+      "topic": "Zero-coupon holding-period return",
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "edge": false
+    },
+    {
+      "id": "realized-return-reinvestment",
+      "topic": "Realized return with reinvestment",
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "edge": false
+    },
+    {
+      "id": "swap-fixed-rate",
+      "topic": "Par swap fixed rate",
+      "source_ref": "LM1 printed pp. 25-26, PDF pp. 33-34",
+      "edge": false
+    },
+    {
+      "id": "swap-spread",
+      "topic": "Swap spread",
+      "source_ref": "LM1 printed pp. 26-30, PDF pp. 34-38",
+      "edge": false
+    },
+    {
+      "id": "ted-spread",
+      "topic": "TED spread",
+      "source_ref": "LM1 printed pp. 29-30, PDF pp. 37-38",
+      "edge": false
+    },
+    {
+      "id": "annualized-yield-volatility",
+      "topic": "Annualized yield volatility",
+      "source_ref": "LM1 printed pp. 38-39, PDF pp. 46-47",
+      "edge": false
+    },
+    {
+      "id": "bond-risk-premium",
+      "topic": "Bond risk premium",
+      "source_ref": "LM1 printed pp. 42-43, PDF pp. 50-51",
+      "edge": false
+    },
+    {
+      "id": "portfolio-effective-duration",
+      "topic": "Portfolio effective duration",
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "edge": false
+    },
+    {
+      "id": "one-year-forward-rate",
+      "topic": "One-year forward rate",
+      "source_ref": "LM1 printed pp. 7-10, PDF pp. 15-18",
+      "edge": false
+    },
+    {
+      "id": "multi-year-forward-rate",
+      "topic": "Multi-year forward rate",
+      "source_ref": "LM1 printed pp. 7-10, PDF pp. 15-18",
+      "edge": false
+    },
+    {
+      "id": "spot-from-forward-chain",
+      "topic": "Spot rate from forward rates",
+      "source_ref": "LM1 printed pp. 8-10, PDF pp. 16-18",
+      "edge": false
+    },
+    {
+      "id": "coupon-price-from-spots",
+      "topic": "Coupon bond price from spot rates",
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "edge": false
+    },
+    {
+      "id": "bootstrap-three-year-spot",
+      "topic": "Bootstrap a spot rate",
+      "source_ref": "LM1 printed pp. 11-13, PDF pp. 19-21",
+      "edge": false
+    },
+    {
+      "id": "forward-implied-hpr",
+      "topic": "Return when forwards are realized",
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "edge": false
+    },
+    {
+      "id": "active-lower-future-spot",
+      "topic": "Active view on future spot rates",
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "edge": false
+    },
+    {
+      "id": "coupon-bond-hpr",
+      "topic": "Coupon-bond holding-period return",
+      "source_ref": "LM1 printed pp. 18-22, PDF pp. 26-30",
+      "edge": false
+    },
+    {
+      "id": "unchanged-curve-rolldown",
+      "topic": "Roll down an unchanged curve",
+      "source_ref": "LM1 printed pp. 20-22, PDF pp. 28-30",
+      "edge": false
+    },
+    {
+      "id": "forward-price-evolution",
+      "topic": "Forward-price evolution",
+      "source_ref": "LM1 printed pp. 17-18, PDF pp. 25-26",
+      "edge": true
+    },
+    {
+      "id": "interpolated-i-spread",
+      "topic": "Interpolated spread",
+      "source_ref": "LM1 printed pp. 26-29, PDF pp. 34-37",
+      "edge": false
+    },
+    {
+      "id": "mrr-ois-spread",
+      "topic": "MRR-OIS spread",
+      "source_ref": "LM1 printed pp. 29-30, PDF pp. 37-38",
+      "edge": false
+    },
+    {
+      "id": "swapped-funding-cost",
+      "topic": "Funding cost after swaps",
+      "source_ref": "LM1 printed pp. 24-25, PDF pp. 32-33",
+      "edge": false
+    },
+    {
+      "id": "zspread-bond-price",
+      "topic": "Price from a Z-spread",
+      "source_ref": "LM1 printed pp. 28-29, PDF pp. 36-37",
+      "edge": false
+    },
+    {
+      "id": "clean-from-invoice",
+      "topic": "Clean price from invoice price",
+      "source_ref": "LM1 printed pp. 27-29, PDF pp. 35-37",
+      "edge": false
+    },
+    {
+      "id": "key-rate-price-effect",
+      "topic": "Key-rate duration price effect",
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "edge": false
+    },
+    {
+      "id": "key-rates-to-effective",
+      "topic": "Effective duration from key rates",
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "edge": false
+    },
+    {
+      "id": "three-factor-price-effect",
+      "topic": "Level, steepness, and curvature",
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "edge": false
+    },
+    {
+      "id": "slope-from-key-rates",
+      "topic": "Steepness sensitivity",
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "edge": false
+    },
+    {
+      "id": "macro-factor-attribution",
+      "topic": "Macroeconomic yield attribution",
+      "source_ref": "LM1 printed pp. 42-43, PDF pp. 50-51",
+      "edge": false
+    },
+    {
+      "id": "reverse-bootstrap-four-year",
+      "topic": "Reverse bootstrap",
+      "source_ref": "LM1 printed pp. 11-13, PDF pp. 19-21",
+      "edge": true
+    },
+    {
+      "id": "bootstrap-then-forward",
+      "topic": "Bootstrap and derive a forward rate",
+      "source_ref": "LM1 printed pp. 7-13, PDF pp. 15-21",
+      "edge": false
+    },
+    {
+      "id": "three-year-reinvestment-return",
+      "topic": "Multi-coupon realized return",
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "edge": false
+    },
+    {
+      "id": "rolldown-excess-return",
+      "topic": "Roll-down excess return",
+      "source_ref": "LM1 printed pp. 20-22, PDF pp. 28-30",
+      "edge": false
+    },
+    {
+      "id": "reverse-swap-discount-factor",
+      "topic": "Recover a discount factor",
+      "source_ref": "LM1 printed pp. 25-26, PDF pp. 33-34",
+      "edge": true
+    },
+    {
+      "id": "interpolated-invoice-price",
+      "topic": "Interpolated spread bond price",
+      "source_ref": "LM1 printed pp. 27-29, PDF pp. 35-37",
+      "edge": false
+    },
+    {
+      "id": "reverse-key-rate-move",
+      "topic": "Infer a missing key-rate move",
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "edge": true
+    },
+    {
+      "id": "reverse-curvature-move",
+      "topic": "Infer a curvature factor move",
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "edge": true
+    }
+  ],
+  "questions": [
+    {
+      "code": "spot-discount-factor",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Discount factor",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spot-discount-factor"
+      ],
+      "source_ref": "LM1 printed pp. 4-5, PDF pp. 12-13",
+      "stem": "A default-risk-free zero-coupon bond pays 1.0000 in three years. Its annually compounded three-year spot rate is 4.20%. Calculate its current discount factor.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.8838871967320272,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.8838871967320272,
+        "method": "Primary Python formula discount_factor"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "discount_factor",
+        "inputs": {
+          "z": 0.042,
+          "n": 3
+        },
+        "edge": false
+      },
+      "id": 1
+    },
+    {
+      "code": "spot-from-discount-factor",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Spot rate from price",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spot-from-discount-factor"
+      ],
+      "source_ref": "LM1 printed pp. 4-5, PDF pp. 12-13",
+      "stem": "A four-year zero-coupon government bond with principal 1.0000 has a current price of 0.8125. Calculate its annually compounded four-year spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 5.328077569585332,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 5.328077569585332,
+        "method": "Primary Python formula spot_from_df"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "spot_from_df",
+        "inputs": {
+          "df": 0.8125,
+          "n": 4
+        },
+        "edge": false
+      },
+      "id": 2
+    },
+    {
+      "code": "forward-contract-price",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Forward price from discount factors",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "forward-contract-price"
+      ],
+      "source_ref": "LM1 printed pp. 5-7, PDF pp. 13-15",
+      "stem": "The one-year and three-year discount factors are 0.9720 and 0.9150. Calculate the no-arbitrage forward price, paid in one year, for a two-year zero-coupon bond paying 1.0000 at maturity.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.9413580246913581,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.9413580246913581,
+        "method": "Primary Python formula forward_price"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "forward_price",
+        "inputs": {
+          "df_a": 0.972,
+          "df_b": 0.915
+        },
+        "edge": false
+      },
+      "id": 3
+    },
+    {
+      "code": "one-year-zero-return",
+      "module": "Returns and Active Management",
+      "title": "One-period zero-coupon return",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "one-year-zero-return"
+      ],
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "stem": "A one-year zero-coupon bond is purchased at a 3.60% spot rate and held to maturity. Calculate its one-year holding-period return.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.600000000000003,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.600000000000003,
+        "method": "Primary Python formula zero_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "zero_hpr",
+        "inputs": {
+          "z_initial": 0.036,
+          "initial_n": 1,
+          "z_future": 0,
+          "remaining_n": 0
+        },
+        "edge": false
+      },
+      "id": 4
+    },
+    {
+      "code": "two-year-zero-hpr",
+      "module": "Returns and Active Management",
+      "title": "Zero-coupon holding-period return",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "two-year-zero-hpr"
+      ],
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "stem": "A two-year zero-coupon bond is purchased when its spot rate is 4.40%. One year later, its remaining one-year spot rate is 5.10%. Calculate the one-year holding-period return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.7046622264510054,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.7046622264510054,
+        "method": "Primary Python formula zero_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "zero_hpr",
+        "inputs": {
+          "z_initial": 0.044,
+          "initial_n": 2,
+          "z_future": 0.051,
+          "remaining_n": 1
+        },
+        "edge": false
+      },
+      "id": 5
+    },
+    {
+      "code": "realized-return-reinvestment",
+      "module": "Returns and Active Management",
+      "title": "Realized return with reinvestment",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "realized-return-reinvestment"
+      ],
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "stem": "A two-year annual-pay bond is purchased for 100.00, pays a 4.00 coupon after one year, and pays 104.00 at maturity. The first coupon is reinvested for one year at 2.00%. Calculate the annualized realized return over the two years.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.961531346936198,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.961531346936198,
+        "method": "Primary Python formula realized_annual_return"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "realized_annual_return",
+        "inputs": {
+          "coupon": 4,
+          "r1": 0.02,
+          "face": 100,
+          "price": 100
+        },
+        "edge": false
+      },
+      "id": 6
+    },
+    {
+      "code": "swap-fixed-rate",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Par swap fixed rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "swap-fixed-rate"
+      ],
+      "source_ref": "LM1 printed pp. 25-26, PDF pp. 33-34",
+      "stem": "Annual discount factors for Years 1 through 3 are 0.9650, 0.9250, and 0.8750. Calculate the three-year par swap fixed rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.520795660036166,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.520795660036166,
+        "method": "Primary Python formula swap_rate"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swap_rate",
+        "inputs": {
+          "dfs": [
+            0.965,
+            0.925,
+            0.875
+          ]
+        },
+        "edge": false
+      },
+      "id": 7
+    },
+    {
+      "code": "swap-spread",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Swap spread",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "swap-spread"
+      ],
+      "source_ref": "LM1 printed pp. 26-30, PDF pp. 34-38",
+      "stem": "A seven-year swap fixed rate is 3.42% and the on-the-run seven-year government yield is 3.08%. Calculate the swap spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 34.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 34.0,
+        "method": "Primary Python formula swap_spread"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "swap_spread",
+        "inputs": {
+          "swap": 0.0342,
+          "gov": 0.0308
+        },
+        "edge": false
+      },
+      "id": 8
+    },
+    {
+      "code": "ted-spread",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "TED spread",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "ted-spread"
+      ],
+      "source_ref": "LM1 printed pp. 29-30, PDF pp. 37-38",
+      "stem": "Three-month MRR is 4.82% and the three-month Treasury bill yield is 4.36%. Calculate the TED spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 46.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 46.0,
+        "method": "Primary Python formula ted_spread"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "ted_spread",
+        "inputs": {
+          "mrr": 0.0482,
+          "tbill": 0.0436
+        },
+        "edge": false
+      },
+      "id": 9
+    },
+    {
+      "code": "annualized-yield-volatility",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Annualized yield volatility",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "annualized-yield-volatility"
+      ],
+      "source_ref": "LM1 printed pp. 38-39, PDF pp. 46-47",
+      "stem": "The monthly standard deviation of proportional changes in a two-year yield is 7.20%. Using a one-month interval of 1/12 year, calculate the annualized yield volatility.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 24.941531628991832,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 24.941531628991832,
+        "method": "Primary Python formula annualized_vol"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "annualized_vol",
+        "inputs": {
+          "periodic_sd": 0.072,
+          "delta_t": 0.08333333333333333
+        },
+        "edge": false
+      },
+      "id": 10
+    },
+    {
+      "code": "bond-risk-premium",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Bond risk premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bond-risk-premium"
+      ],
+      "source_ref": "LM1 printed pp. 42-43, PDF pp. 50-51",
+      "stem": "A default-free long-term government bond has an expected one-year return of 5.30%. The one-year risk-free rate is 3.10%. Calculate the bond risk premium.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 220.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 220.0,
+        "method": "Primary Python formula bond_risk_premium"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bond_risk_premium",
+        "inputs": {
+          "expected_return": 0.053,
+          "risk_free": 0.031
+        },
+        "edge": false
+      },
+      "id": 11
+    },
+    {
+      "code": "portfolio-effective-duration",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Portfolio effective duration",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "portfolio-effective-duration"
+      ],
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "stem": "A portfolio holds 2 million of bonds with effective duration 2.0, 3 million with duration 5.0, and 5 million with duration 8.0. Calculate the portfolio effective duration.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 5.9,
+        "decimals": 3,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 5.9,
+        "method": "Primary Python formula effective_duration"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "effective_duration",
+        "inputs": {
+          "values": [
+            2,
+            3,
+            5
+          ],
+          "durations": [
+            2,
+            5,
+            8
+          ]
+        },
+        "edge": false
+      },
+      "id": 12
+    },
+    {
+      "code": "one-year-forward-rate",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "One-year forward rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "one-year-forward-rate"
+      ],
+      "source_ref": "LM1 printed pp. 7-10, PDF pp. 15-18",
+      "stem": "The one-year spot rate is 3.00% and the two-year spot rate is 4.20%, both annually compounded. Calculate the one-year forward rate beginning one year from today.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 5.4139805825242915,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 5.4139805825242915,
+        "method": "Primary Python formula forward_rate_spots"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "forward_rate_spots",
+        "inputs": {
+          "z_a": 0.03,
+          "a": 1,
+          "z_b": 0.042,
+          "b": 2
+        },
+        "edge": false
+      },
+      "id": 13
+    },
+    {
+      "code": "multi-year-forward-rate",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Multi-year forward rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "multi-year-forward-rate"
+      ],
+      "source_ref": "LM1 printed pp. 7-10, PDF pp. 15-18",
+      "stem": "The two-year and five-year spot rates are 3.40% and 5.10%. Calculate the annualized three-year forward rate beginning two years from today.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 6.248832738680443,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 6.248832738680443,
+        "method": "Primary Python formula forward_rate_spots"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "forward_rate_spots",
+        "inputs": {
+          "z_a": 0.034,
+          "a": 2,
+          "z_b": 0.051,
+          "b": 5
+        },
+        "edge": false
+      },
+      "id": 14
+    },
+    {
+      "code": "spot-from-forward-chain",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Spot rate from forward rates",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-from-forward-chain"
+      ],
+      "source_ref": "LM1 printed pp. 8-10, PDF pp. 16-18",
+      "stem": "The one-year spot rate is 2.20%. The successive one-year forward rates beginning in Years 1, 2, and 3 are 3.10%, 4.00%, and 4.80%. Calculate the four-year spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.5204248679268746,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.5204248679268746,
+        "method": "Primary Python formula spot_from_forwards"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "spot_from_forwards",
+        "inputs": {
+          "z1": 0.022,
+          "forwards": [
+            0.031,
+            0.04,
+            0.048
+          ]
+        },
+        "edge": false
+      },
+      "id": 15
+    },
+    {
+      "code": "coupon-price-from-spots",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Coupon bond price from spot rates",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "coupon-price-from-spots"
+      ],
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "stem": "A three-year annual-pay government bond has 100 par and a 5.00% coupon. The one-, two-, and three-year spot rates are 3.00%, 3.70%, and 4.40%. Calculate the bond price.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 101.77973233250614,
+        "decimals": 3,
+        "unit": "per 100 par"
+      },
+      "verification": {
+        "computed": 101.77973233250614,
+        "method": "Primary Python formula bond_price_spots"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bond_price_spots",
+        "inputs": {
+          "face": 100,
+          "coupon_rate": 0.05,
+          "spots": [
+            0.03,
+            0.037,
+            0.044
+          ]
+        },
+        "edge": false
+      },
+      "id": 16
+    },
+    {
+      "code": "bootstrap-three-year-spot",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Bootstrap a spot rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "bootstrap-three-year-spot"
+      ],
+      "source_ref": "LM1 printed pp. 11-13, PDF pp. 19-21",
+      "stem": "Annual-pay government bonds trade at par. Their one-, two-, and three-year par rates are 2.00%, 2.60%, and 3.20%. Bootstrap the three-year spot rate, using full precision at intermediate steps.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.2261203909360603,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.2261203909360603,
+        "method": "Primary Python formula bootstrap_z3"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "bootstrap_z3",
+        "inputs": {
+          "par1": 0.02,
+          "par2": 0.026,
+          "par3": 0.032
+        },
+        "edge": false
+      },
+      "id": 17
+    },
+    {
+      "code": "forward-implied-hpr",
+      "module": "Returns and Active Management",
+      "title": "Return when forwards are realized",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "forward-implied-hpr"
+      ],
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "stem": "The current one-year spot rate is 3.00% and the current three-year spot rate is 5.00%. A three-year zero-coupon bond is purchased today. One year later, the two-year spot rate is exactly the rate implied by today's forward curve. Calculate the bond's one-year holding-period return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.0000000000000027,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.0000000000000027,
+        "method": "Primary Python formula forward_implied_zero_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "forward_implied_zero_hpr",
+        "inputs": {
+          "z1": 0.03,
+          "z_long": 0.05,
+          "n_long": 3
+        },
+        "edge": false
+      },
+      "id": 18
+    },
+    {
+      "code": "active-lower-future-spot",
+      "module": "Returns and Active Management",
+      "title": "Active view on future spot rates",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "active-lower-future-spot"
+      ],
+      "source_ref": "LM1 printed pp. 18-20, PDF pp. 26-28",
+      "stem": "A three-year zero-coupon bond is purchased at a 4.80% spot rate. The market-implied two-year spot rate one year later is 5.70%, but a manager forecasts 4.90%. If the manager's forecast is realized, calculate the bond's one-year holding-period return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.600285895778011,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.600285895778011,
+        "method": "Primary Python formula zero_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "zero_hpr",
+        "inputs": {
+          "z_initial": 0.048,
+          "initial_n": 3,
+          "z_future": 0.049,
+          "remaining_n": 2
+        },
+        "edge": false
+      },
+      "id": 19
+    },
+    {
+      "code": "coupon-bond-hpr",
+      "module": "Returns and Active Management",
+      "title": "Coupon-bond holding-period return",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "coupon-bond-hpr"
+      ],
+      "source_ref": "LM1 printed pp. 18-22, PDF pp. 26-30",
+      "stem": "A three-year annual-pay bond has 100 par and a 4.50% coupon. Current one-, two-, and three-year spot rates are 2.80%, 3.40%, and 4.10%. One year later, the one- and two-year spot rates are 3.20% and 3.80%. Calculate the one-year holding-period return, including the coupon received.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.574488744589567,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.574488744589567,
+        "method": "Primary Python formula coupon_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "coupon_hpr",
+        "inputs": {
+          "face": 100,
+          "coupon_rate": 0.045,
+          "spots_now": [
+            0.028,
+            0.034,
+            0.041
+          ],
+          "spots_future": [
+            0.032,
+            0.038
+          ]
+        },
+        "edge": false
+      },
+      "id": 20
+    },
+    {
+      "code": "unchanged-curve-rolldown",
+      "module": "Returns and Active Management",
+      "title": "Roll down an unchanged curve",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "unchanged-curve-rolldown"
+      ],
+      "source_ref": "LM1 printed pp. 20-22, PDF pp. 28-30",
+      "stem": "A five-year zero-coupon bond is purchased at a 5.20% spot rate. After one year, the yield curve is unchanged and the four-year spot rate is 4.60%. Calculate the one-year holding-period return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 7.634614812518592,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 7.634614812518592,
+        "method": "Primary Python formula zero_hpr"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "zero_hpr",
+        "inputs": {
+          "z_initial": 0.052,
+          "initial_n": 5,
+          "z_future": 0.046,
+          "remaining_n": 4
+        },
+        "edge": false
+      },
+      "id": 21
+    },
+    {
+      "code": "forward-price-evolution",
+      "module": "Returns and Active Management",
+      "title": "Forward-price evolution",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "forward-price-evolution"
+      ],
+      "source_ref": "LM1 printed pp. 17-18, PDF pp. 25-26",
+      "stem": "At initiation, the one- and four-year discount factors are 0.9700 and 0.8200. One year later, the discount factors to the original delivery and maturity dates are 1.0000 and 0.8500. Calculate the percentage change in the prevailing forward price for the underlying three-year zero-coupon bond.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.5487804878048674,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.5487804878048674,
+        "method": "Primary Python formula forward_price_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "forward_price_change",
+        "inputs": {
+          "df_a0": 0.97,
+          "df_b0": 0.82,
+          "df_a1": 1.0,
+          "df_b1": 0.85
+        },
+        "edge": true
+      },
+      "id": 22
+    },
+    {
+      "code": "interpolated-i-spread",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Interpolated spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "interpolated-i-spread"
+      ],
+      "source_ref": "LM1 printed pp. 26-29, PDF pp. 34-37",
+      "stem": "A 2.4-year corporate bond yields 4.10%. The two- and three-year swap rates are 3.20% and 3.55%. Using straight-line interpolation, calculate the bond's I-spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 76.00000000000003,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 76.00000000000003,
+        "method": "Primary Python formula i_spread"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "i_spread",
+        "inputs": {
+          "maturity": 2.4,
+          "t_low": 2,
+          "t_high": 3,
+          "s_low": 0.032,
+          "s_high": 0.0355,
+          "bond_yield": 0.041
+        },
+        "edge": false
+      },
+      "id": 23
+    },
+    {
+      "code": "mrr-ois-spread",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "MRR-OIS spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mrr-ois-spread"
+      ],
+      "source_ref": "LM1 printed pp. 29-30, PDF pp. 37-38",
+      "stem": "A three-month MRR is 5.05% and the corresponding overnight indexed swap rate is 4.72%. Calculate the MRR-OIS spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 33.00000000000004,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 33.00000000000004,
+        "method": "Primary Python formula mrr_ois"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "mrr_ois",
+        "inputs": {
+          "mrr": 0.0505,
+          "ois": 0.0472
+        },
+        "edge": false
+      },
+      "id": 24
+    },
+    {
+      "code": "swapped-funding-cost",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Funding cost after swaps",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "swapped-funding-cost"
+      ],
+      "source_ref": "LM1 printed pp. 24-25, PDF pp. 32-33",
+      "stem": "A bank funds 12 million at a fixed rate and swaps it to MRR minus 8 bp. It funds another 18 million and swaps it to MRR minus 14 bp. If MRR is 3.60%, calculate the bank's combined annual funding cost in currency units.",
+      "exhibit": null,
+      "rounding": "Round to 0 decimal places.",
+      "answer": {
+        "value": 1045199.9999999999,
+        "decimals": 0,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 1045199.9999999999,
+        "method": "Primary Python formula funding_cost"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "funding_cost",
+        "inputs": {
+          "notionals": [
+            12000000,
+            18000000
+          ],
+          "margins": [
+            -0.0008,
+            -0.0014
+          ],
+          "mrr": 0.036
+        },
+        "edge": false
+      },
+      "id": 25
+    },
+    {
+      "code": "zspread-bond-price",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Price from a Z-spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "zspread-bond-price"
+      ],
+      "source_ref": "LM1 printed pp. 28-29, PDF pp. 36-37",
+      "stem": "A three-year annual-pay corporate bond has 100 par and a 5.20% coupon. Government spot rates are 2.50%, 3.10%, and 3.70%. Its Z-spread is given as 85 bp. Calculate the bond price; do not solve for the spread.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 101.89796925793922,
+        "decimals": 3,
+        "unit": "per 100 par"
+      },
+      "verification": {
+        "computed": 101.89796925793922,
+        "method": "Primary Python formula zspread_price"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "zspread_price",
+        "inputs": {
+          "face": 100,
+          "coupon_rate": 0.052,
+          "spots": [
+            0.025,
+            0.031,
+            0.037
+          ],
+          "zspread": 0.0085
+        },
+        "edge": false
+      },
+      "id": 26
+    },
+    {
+      "code": "clean-from-invoice",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Clean price from invoice price",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "clean-from-invoice"
+      ],
+      "source_ref": "LM1 printed pp. 27-29, PDF pp. 35-37",
+      "stem": "A semiannual-pay bond has 1,000,000 par, a 3.60% annual coupon, and an invoice price of 1,012,420. Settlement is 52 days into a 182-day coupon period. Using actual days for accrued interest, calculate the clean price.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1007277.1428571428,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 1007277.1428571428,
+        "method": "Primary Python formula clean_price"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "clean_price",
+        "inputs": {
+          "face": 1000000,
+          "coupon_rate": 0.036,
+          "frequency": 2,
+          "days": 52,
+          "period_days": 182,
+          "invoice": 1012420
+        },
+        "edge": false
+      },
+      "id": 27
+    },
+    {
+      "code": "key-rate-price-effect",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Key-rate duration price effect",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "key-rate-price-effect"
+      ],
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "stem": "A portfolio has key rate durations of 0.6, 2.4, and 4.1 at the 2-, 5-, and 10-year maturities. Those rates change by +10 bp, -20 bp, and +15 bp, respectively. Calculate the approximate percentage change in portfolio value.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": -0.19499999999999995,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": -0.19499999999999995,
+        "method": "Primary Python formula key_rate_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "key_rate_change",
+        "inputs": {
+          "key_durations": [
+            0.6,
+            2.4,
+            4.1
+          ],
+          "rate_changes": [
+            0.001,
+            -0.002,
+            0.0015
+          ]
+        },
+        "edge": false
+      },
+      "id": 28
+    },
+    {
+      "code": "key-rates-to-effective",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Effective duration from key rates",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "key-rates-to-effective"
+      ],
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "stem": "A portfolio's key rate durations are 0.35, 1.25, 2.10, and 3.40. Calculate its effective duration for a parallel shift.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 7.1,
+        "decimals": 2,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 7.1,
+        "method": "Primary Python formula effective_from_keys"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "effective_from_keys",
+        "inputs": {
+          "key_durations": [
+            0.35,
+            1.25,
+            2.1,
+            3.4
+          ]
+        },
+        "edge": false
+      },
+      "id": 29
+    },
+    {
+      "code": "three-factor-price-effect",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Level, steepness, and curvature",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "three-factor-price-effect"
+      ],
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "stem": "A portfolio's level, steepness, and curvature sensitivities are 6.20, 2.10, and 1.40. The corresponding factor changes are -30 bp, +12 bp, and -8 bp. Calculate the approximate percentage change in portfolio value.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 1.7200000000000004,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.7200000000000004,
+        "method": "Primary Python formula factor_change"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "factor_change",
+        "inputs": {
+          "factor_durations": [
+            6.2,
+            2.1,
+            1.4
+          ],
+          "factor_changes": [
+            -0.003,
+            0.0012,
+            -0.0008
+          ]
+        },
+        "edge": false
+      },
+      "id": 30
+    },
+    {
+      "code": "slope-from-key-rates",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Steepness sensitivity",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "slope-from-key-rates"
+      ],
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "stem": "Under the module's three-key-rate construction, the short- and long-maturity key rate durations are 0.80 and 4.60. Calculate the portfolio's steepness sensitivity.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.8,
+        "decimals": 2,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 3.8,
+        "method": "Primary Python formula slope_duration"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "slope_duration",
+        "inputs": {
+          "key_short": 0.8,
+          "key_long": 4.6
+        },
+        "edge": false
+      },
+      "id": 31
+    },
+    {
+      "code": "macro-factor-attribution",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Macroeconomic yield attribution",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "macro-factor-attribution"
+      ],
+      "source_ref": "LM1 printed pp. 42-43, PDF pp. 50-51",
+      "stem": "A 90 bp short-term yield movement is evaluated using the module's approximate two-thirds monetary-policy attribution. A 60 bp long-term yield movement is evaluated using its approximate two-thirds inflation attribution. Calculate the monetary-policy-attributed short-rate movement minus the inflation-attributed long-rate movement.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 20.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 20.0,
+        "method": "Primary Python formula macro_attribution_difference"
+      },
+      "layout": "half",
+      "audit": {
+        "formula": "macro_attribution_difference",
+        "inputs": {
+          "short_move_bp": 90,
+          "short_monetary_share": 0.6666666666666666,
+          "long_move_bp": 60,
+          "long_inflation_share": 0.6666666666666666
+        },
+        "edge": false
+      },
+      "id": 32
+    },
+    {
+      "code": "reverse-bootstrap-four-year",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Reverse bootstrap",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-bootstrap-four-year"
+      ],
+      "source_ref": "LM1 printed pp. 11-13, PDF pp. 19-21",
+      "stem": "A four-year annual-pay government bond trades at par with a 4.00% coupon. The one-, two-, and three-year spot rates are 2.20%, 3.00%, and 3.60%. Bootstrap the four-year spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.053076139607326,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.053076139607326,
+        "method": "Primary Python formula bootstrap_z4"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "bootstrap_z4",
+        "inputs": {
+          "par4": 0.04,
+          "spots": [
+            0.022,
+            0.03,
+            0.036
+          ]
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 33
+    },
+    {
+      "code": "bootstrap-then-forward",
+      "module": "Spot, Forward, and Par Curves",
+      "title": "Bootstrap and derive a forward rate",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "bootstrap-then-forward"
+      ],
+      "source_ref": "LM1 printed pp. 7-13, PDF pp. 15-21",
+      "stem": "Annual-pay government bonds trade at par. The one-, two-, and three-year par rates are 1.80%, 2.50%, and 3.30%. First bootstrap the spot curve. Then calculate the annualized two-year forward rate beginning one year from today. Report only the forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.111048262962158,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.111048262962158,
+        "method": "Primary Python formula bootstrap_forward"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "bootstrap_forward",
+        "inputs": {
+          "par1": 0.018,
+          "par2": 0.025,
+          "par3": 0.033
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 34
+    },
+    {
+      "code": "three-year-reinvestment-return",
+      "module": "Returns and Active Management",
+      "title": "Multi-coupon realized return",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "three-year-reinvestment-return"
+      ],
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "stem": "A three-year annual-pay 5.00% bond with 100 par is purchased for 99.20 and held to maturity. The Year 1 coupon is reinvested for two years at 3.00% annually, and the Year 2 coupon is reinvested for one year at 4.00%. Calculate the annualized realized return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 5.2032308469676325,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 5.2032308469676325,
+        "method": "Primary Python formula reinvestment_return_3y"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "reinvestment_return_3y",
+        "inputs": {
+          "face": 100,
+          "coupon_rate": 0.05,
+          "price": 99.2,
+          "r_two": 0.03,
+          "r_one": 0.04
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 35
+    },
+    {
+      "code": "rolldown-excess-return",
+      "module": "Returns and Active Management",
+      "title": "Roll-down excess return",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "rolldown-excess-return"
+      ],
+      "source_ref": "LM1 printed pp. 20-22, PDF pp. 28-30",
+      "stem": "An investor has a one-year horizon. A one-year zero yields 2.10%. A six-year zero yields 5.40%; if the curve is unchanged, it will become a five-year zero yielding 4.90% after one year. Calculate the six-year bond's holding-period return minus the maturity-matched return, in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 583.5976335366512,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 583.5976335366512,
+        "method": "Primary Python formula rolldown_excess"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "rolldown_excess",
+        "inputs": {
+          "z_long": 0.054,
+          "n_long": 6,
+          "z_roll": 0.049,
+          "z_short": 0.021
+        },
+        "edge": false
+      },
+      "working_lines": 22,
+      "id": 36
+    },
+    {
+      "code": "reverse-swap-discount-factor",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Recover a discount factor",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-swap-discount-factor"
+      ],
+      "source_ref": "LM1 printed pp. 25-26, PDF pp. 33-34",
+      "stem": "The annual three-year par swap rate is 4.25%. The one- and two-year discount factors are 0.9610 and 0.9180. Recover the three-year discount factor implied by the swap rate.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 0.882630695443645,
+        "decimals": 5,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.882630695443645,
+        "method": "Primary Python formula missing_df_swap"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "missing_df_swap",
+        "inputs": {
+          "swap": 0.0425,
+          "known_dfs": [
+            0.961,
+            0.918
+          ]
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 37
+    },
+    {
+      "code": "interpolated-invoice-price",
+      "module": "Swap Curves and Spread Pricing",
+      "title": "Interpolated spread bond price",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "interpolated-invoice-price"
+      ],
+      "source_ref": "LM1 printed pp. 27-29, PDF pp. 35-37",
+      "stem": "A 2.75-year semiannual-pay bond has 100,000 par and a 4.40% annual coupon. The two- and three-year government yields are 2.80% and 3.20%; interpolate linearly. Add a 75 bp swap spread to obtain the bond yield. Settlement is halfway through the current coupon period, so discount the next six payments at exponents 0.5 through 5.5. Calculate the invoice price.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102517.0049911428,
+        "decimals": 2,
+        "unit": "currency units"
+      },
+      "verification": {
+        "computed": 102517.0049911428,
+        "method": "Primary Python formula interpolated_invoice"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "interpolated_invoice",
+        "inputs": {
+          "face": 100000,
+          "coupon_rate": 0.044,
+          "frequency": 2,
+          "maturity": 2.75,
+          "t_low": 2,
+          "t_high": 3,
+          "y_low": 0.028,
+          "y_high": 0.032,
+          "spread": 0.0075,
+          "fraction": 0.5
+        },
+        "edge": false
+      },
+      "working_lines": 24,
+      "id": 38
+    },
+    {
+      "code": "reverse-key-rate-move",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Infer a missing key-rate move",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-key-rate-move"
+      ],
+      "source_ref": "LM1 printed pp. 39-41, PDF pp. 47-49",
+      "stem": "A portfolio has key rate durations 0.50, 2.00, and 4.50. The short key rate rises 8 bp and the long key rate falls 12 bp. The portfolio value rises 0.30%. Using the key-rate-duration approximation, calculate the change in the middle key rate in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 9.999999999999996,
+        "decimals": 2,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 9.999999999999996,
+        "method": "Primary Python formula reverse_key_change"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "reverse_key_change",
+        "inputs": {
+          "known_durations": [
+            0.5,
+            4.5
+          ],
+          "known_changes": [
+            0.0008,
+            -0.0012
+          ],
+          "missing_duration": 2.0,
+          "portfolio_change": 0.3
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 39
+    },
+    {
+      "code": "reverse-curvature-move",
+      "module": "Volatility, Factor Risk, and Rate Views",
+      "title": "Infer a curvature factor move",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-curvature-move"
+      ],
+      "source_ref": "LM1 printed pp. 40-42, PDF pp. 48-50",
+      "stem": "A portfolio's level, steepness, and curvature sensitivities are 5.50, 2.20, and 1.60. The level factor falls 20 bp and the steepness factor rises 10 bp. The portfolio value rises 1.04%. Calculate the curvature-factor change in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -10.000000000000005,
+        "decimals": 2,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": -10.000000000000005,
+        "method": "Primary Python formula reverse_factor_change"
+      },
+      "layout": "full",
+      "audit": {
+        "formula": "reverse_factor_change",
+        "inputs": {
+          "known_durations": [
+            5.5,
+            2.2
+          ],
+          "known_changes": [
+            -0.002,
+            0.001
+          ],
+          "missing_duration": 1.6,
+          "portfolio_change": 1.04
+        },
+        "edge": true
+      },
+      "working_lines": 22,
+      "id": 40
+    }
+  ]
+}

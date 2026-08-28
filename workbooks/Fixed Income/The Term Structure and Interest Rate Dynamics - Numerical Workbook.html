@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="generate-cfa-numerical-workbook">
+  <meta name="workbook-spec-sha256" content="333ca00876148c96ebca509aca0312f866d636a6921738196a13502e2f8d694e">
+  <title>Fixed Income LM1 - Numerical Workbook</title>
+  <style>
+    :root { color-scheme: light; font-family: "Times New Roman", Times, Georgia, serif; color: #111; background: #eee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 12mm 13mm 9mm; background: #fff; display: flex; flex-direction: column; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+    .page-header { border-bottom: 0.3mm solid #888; padding-bottom: 2.2mm; margin-bottom: 3.2mm; }
+    .header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8mm; }
+    h1 { font-size: 15pt; line-height: 1.15; margin: 0; }
+    .subtitle, .page-progress { color: #555; font-size: 8.5pt; line-height: 1.25; }
+    .subtitle { margin-top: 1mm; }
+    .page-progress { white-space: nowrap; }
+    .questions { flex: 1; display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+    .question { flex: 1 1 0; min-height: 0; border: 0.3mm solid #aaa; border-radius: 2.5mm; padding: 3mm 3.5mm; display: flex; flex-direction: column; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
+    .question.full { flex: 1 1 auto; }
+    h2 { font-size: 12.5pt; line-height: 1.15; margin: 0 0 1.3mm; }
+    .difficulty, .answer-line, .working-label { font-size: 8.8pt; font-weight: 700; color: #4d4d4d; }
+    .stem { font-size: 9.6pt; line-height: 1.28; margin: 2mm 0 1.5mm; white-space: pre-line; }
+    .rounding { margin: 1.2mm 0 0.7mm; color: #4d4d4d; font-size: 8.8pt; font-style: italic; }
+    .answer-line { color: #111; display: flex; align-items: flex-end; gap: 3mm; }
+    .answer-rule { flex: 1; border-bottom: 0.25mm solid #333; height: 3.5mm; }
+    .working-label { margin-top: 2.2mm; }
+    .working-space { flex: 1; min-height: 16mm; margin-top: 1.2mm; display: flex; flex-direction: column; }
+    .writing-rule { flex: 1 1 0; min-height: 2mm; border-bottom: 0.2mm solid #c9c9c9; }
+    table { width: 100%; border-collapse: collapse; }
+    .exhibit { margin: 1.2mm 0; font-size: 8.2pt; }
+    th, td { border: 0.2mm solid #aaa; text-align: left; padding: 1mm 1.4mm; vertical-align: top; }
+    th { background: #e8e8e8; font-weight: 700; }
+    .page-footer { display: flex; justify-content: space-between; gap: 6mm; padding-top: 2mm; color: #666; font-size: 7.2pt; }
+    .answer-sheet h1 { font-size: 18pt; margin-bottom: 1.2mm; }
+    .answer-intro { color: #555; font-size: 9pt; margin: 0 0 4mm; }
+    .answer-table { font-size: 8pt; }
+    .answer-table th, .answer-table td { padding: 1.2mm 1.5mm; }
+    .answer-table .q-col { width: 8%; }
+    .answer-table .difficulty-col { width: 23%; }
+    .answer-table .answer-col { width: 22%; }
+    .answer-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; width: 210mm; height: 297mm; min-height: 297mm; box-shadow: none; }
+    }
+    @media screen {
+      .sheet { box-shadow: 0 1mm 4mm rgba(0,0,0,.16); }
+    }
+  </style>
+</head>
+<body>
+<section class="sheet question-sheet" aria-label="Question page 1 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 1/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="1" data-difficulty="Easy">
+  <h2>Question 1 - Discount factor</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A default-risk-free zero-coupon bond pays 1.0000 in three years. Its annually compounded three-year spot rate is 4.20%. Calculate its current discount factor.</p>
+  <p class="rounding">Round to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="2" data-difficulty="Easy">
+  <h2>Question 2 - Spot rate from price</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A four-year zero-coupon government bond with principal 1.0000 has a current price of 0.8125. Calculate its annually compounded four-year spot rate.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>1</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 2 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 2/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="3" data-difficulty="Easy">
+  <h2>Question 3 - Forward price from discount factors</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">The one-year and three-year discount factors are 0.9720 and 0.9150. Calculate the no-arbitrage forward price, paid in one year, for a two-year zero-coupon bond paying 1.0000 at maturity.</p>
+  <p class="rounding">Round to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="4" data-difficulty="Easy">
+  <h2>Question 4 - One-period zero-coupon return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A one-year zero-coupon bond is purchased at a 3.60% spot rate and held to maturity. Calculate its one-year holding-period return.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>2</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 3 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 3/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="5" data-difficulty="Easy">
+  <h2>Question 5 - Zero-coupon holding-period return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A two-year zero-coupon bond is purchased when its spot rate is 4.40%. One year later, its remaining one-year spot rate is 5.10%. Calculate the one-year holding-period return.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="6" data-difficulty="Easy">
+  <h2>Question 6 - Realized return with reinvestment</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A two-year annual-pay bond is purchased for 100.00, pays a 4.00 coupon after one year, and pays 104.00 at maturity. The first coupon is reinvested for one year at 2.00%. Calculate the annualized realized return over the two years.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>3</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 4 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 4/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="7" data-difficulty="Easy">
+  <h2>Question 7 - Par swap fixed rate</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">Annual discount factors for Years 1 through 3 are 0.9650, 0.9250, and 0.8750. Calculate the three-year par swap fixed rate.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="8" data-difficulty="Easy">
+  <h2>Question 8 - Swap spread</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A seven-year swap fixed rate is 3.42% and the on-the-run seven-year government yield is 3.08%. Calculate the swap spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>4</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 5 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 5/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="9" data-difficulty="Easy">
+  <h2>Question 9 - TED spread</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">Three-month MRR is 4.82% and the three-month Treasury bill yield is 4.36%. Calculate the TED spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="10" data-difficulty="Easy">
+  <h2>Question 10 - Annualized yield volatility</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">The monthly standard deviation of proportional changes in a two-year yield is 7.20%. Using a one-month interval of 1/12 year, calculate the annualized yield volatility.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>5</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 6 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 6/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="11" data-difficulty="Easy">
+  <h2>Question 11 - Bond risk premium</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A default-free long-term government bond has an expected one-year return of 5.30%. The one-year risk-free rate is 3.10%. Calculate the bond risk premium.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="12" data-difficulty="Easy">
+  <h2>Question 12 - Portfolio effective duration</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A portfolio holds 2 million of bonds with effective duration 2.0, 3 million with duration 5.0, and 5 million with duration 8.0. Calculate the portfolio effective duration.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>6</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 7 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 7/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="13" data-difficulty="CFA-style exam level">
+  <h2>Question 13 - One-year forward rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The one-year spot rate is 3.00% and the two-year spot rate is 4.20%, both annually compounded. Calculate the one-year forward rate beginning one year from today.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="14" data-difficulty="CFA-style exam level">
+  <h2>Question 14 - Multi-year forward rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The two-year and five-year spot rates are 3.40% and 5.10%. Calculate the annualized three-year forward rate beginning two years from today.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>7</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 8 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 8/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="15" data-difficulty="CFA-style exam level">
+  <h2>Question 15 - Spot rate from forward rates</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The one-year spot rate is 2.20%. The successive one-year forward rates beginning in Years 1, 2, and 3 are 3.10%, 4.00%, and 4.80%. Calculate the four-year spot rate.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="16" data-difficulty="CFA-style exam level">
+  <h2>Question 16 - Coupon bond price from spot rates</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A three-year annual-pay government bond has 100 par and a 5.00% coupon. The one-, two-, and three-year spot rates are 3.00%, 3.70%, and 4.40%. Calculate the bond price.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>8</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 9 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 9/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="17" data-difficulty="CFA-style exam level">
+  <h2>Question 17 - Bootstrap a spot rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Annual-pay government bonds trade at par. Their one-, two-, and three-year par rates are 2.00%, 2.60%, and 3.20%. Bootstrap the three-year spot rate, using full precision at intermediate steps.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="18" data-difficulty="CFA-style exam level">
+  <h2>Question 18 - Return when forwards are realized</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The current one-year spot rate is 3.00% and the current three-year spot rate is 5.00%. A three-year zero-coupon bond is purchased today. One year later, the two-year spot rate is exactly the rate implied by today&#x27;s forward curve. Calculate the bond&#x27;s one-year holding-period return.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>9</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 10 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 10/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="19" data-difficulty="CFA-style exam level">
+  <h2>Question 19 - Active view on future spot rates</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A three-year zero-coupon bond is purchased at a 4.80% spot rate. The market-implied two-year spot rate one year later is 5.70%, but a manager forecasts 4.90%. If the manager&#x27;s forecast is realized, calculate the bond&#x27;s one-year holding-period return.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="20" data-difficulty="CFA-style exam level">
+  <h2>Question 20 - Coupon-bond holding-period return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A three-year annual-pay bond has 100 par and a 4.50% coupon. Current one-, two-, and three-year spot rates are 2.80%, 3.40%, and 4.10%. One year later, the one- and two-year spot rates are 3.20% and 3.80%. Calculate the one-year holding-period return, including the coupon received.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>10</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 11 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 11/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="21" data-difficulty="CFA-style exam level">
+  <h2>Question 21 - Roll down an unchanged curve</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A five-year zero-coupon bond is purchased at a 5.20% spot rate. After one year, the yield curve is unchanged and the four-year spot rate is 4.60%. Calculate the one-year holding-period return.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="22" data-difficulty="CFA-style exam level">
+  <h2>Question 22 - Forward-price evolution</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">At initiation, the one- and four-year discount factors are 0.9700 and 0.8200. One year later, the discount factors to the original delivery and maturity dates are 1.0000 and 0.8500. Calculate the percentage change in the prevailing forward price for the underlying three-year zero-coupon bond.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>11</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 12 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 12/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="23" data-difficulty="CFA-style exam level">
+  <h2>Question 23 - Interpolated spread</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A 2.4-year corporate bond yields 4.10%. The two- and three-year swap rates are 3.20% and 3.55%. Using straight-line interpolation, calculate the bond&#x27;s I-spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="24" data-difficulty="CFA-style exam level">
+  <h2>Question 24 - MRR-OIS spread</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A three-month MRR is 5.05% and the corresponding overnight indexed swap rate is 4.72%. Calculate the MRR-OIS spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>12</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 13 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 13/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="25" data-difficulty="CFA-style exam level">
+  <h2>Question 25 - Funding cost after swaps</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A bank funds 12 million at a fixed rate and swaps it to MRR minus 8 bp. It funds another 18 million and swaps it to MRR minus 14 bp. If MRR is 3.60%, calculate the bank&#x27;s combined annual funding cost in currency units.</p>
+  <p class="rounding">Round to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="26" data-difficulty="CFA-style exam level">
+  <h2>Question 26 - Price from a Z-spread</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A three-year annual-pay corporate bond has 100 par and a 5.20% coupon. Government spot rates are 2.50%, 3.10%, and 3.70%. Its Z-spread is given as 85 bp. Calculate the bond price; do not solve for the spread.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>13</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 14 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 14/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="27" data-difficulty="CFA-style exam level">
+  <h2>Question 27 - Clean price from invoice price</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A semiannual-pay bond has 1,000,000 par, a 3.60% annual coupon, and an invoice price of 1,012,420. Settlement is 52 days into a 182-day coupon period. Using actual days for accrued interest, calculate the clean price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="28" data-difficulty="CFA-style exam level">
+  <h2>Question 28 - Key-rate duration price effect</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A portfolio has key rate durations of 0.6, 2.4, and 4.1 at the 2-, 5-, and 10-year maturities. Those rates change by +10 bp, -20 bp, and +15 bp, respectively. Calculate the approximate percentage change in portfolio value.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>14</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 15 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 15/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="29" data-difficulty="CFA-style exam level">
+  <h2>Question 29 - Effective duration from key rates</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A portfolio&#x27;s key rate durations are 0.35, 1.25, 2.10, and 3.40. Calculate its effective duration for a parallel shift.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="30" data-difficulty="CFA-style exam level">
+  <h2>Question 30 - Level, steepness, and curvature</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A portfolio&#x27;s level, steepness, and curvature sensitivities are 6.20, 2.10, and 1.40. The corresponding factor changes are -30 bp, +12 bp, and -8 bp. Calculate the approximate percentage change in portfolio value.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>15</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 16 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 16/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="31" data-difficulty="CFA-style exam level">
+  <h2>Question 31 - Steepness sensitivity</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Under the module&#x27;s three-key-rate construction, the short- and long-maturity key rate durations are 0.80 and 4.60. Calculate the portfolio&#x27;s steepness sensitivity.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="32" data-difficulty="CFA-style exam level">
+  <h2>Question 32 - Macroeconomic yield attribution</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A 90 bp short-term yield movement is evaluated using the module&#x27;s approximate two-thirds monetary-policy attribution. A 60 bp long-term yield movement is evaluated using its approximate two-thirds inflation attribution. Calculate the monetary-policy-attributed short-rate movement minus the inflation-attributed long-rate movement.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>16</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 17 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 17/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="33" data-difficulty="Very difficult">
+  <h2>Question 33 - Reverse bootstrap</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A four-year annual-pay government bond trades at par with a 4.00% coupon. The one-, two-, and three-year spot rates are 2.20%, 3.00%, and 3.60%. Bootstrap the four-year spot rate.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>17</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 18 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 18/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="34" data-difficulty="Very difficult">
+  <h2>Question 34 - Bootstrap and derive a forward rate</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">Annual-pay government bonds trade at par. The one-, two-, and three-year par rates are 1.80%, 2.50%, and 3.30%. First bootstrap the spot curve. Then calculate the annualized two-year forward rate beginning one year from today. Report only the forward rate.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>18</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 19 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 19/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="35" data-difficulty="Very difficult">
+  <h2>Question 35 - Multi-coupon realized return</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A three-year annual-pay 5.00% bond with 100 par is purchased for 99.20 and held to maturity. The Year 1 coupon is reinvested for two years at 3.00% annually, and the Year 2 coupon is reinvested for one year at 4.00%. Calculate the annualized realized return.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>19</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 20 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 20/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="36" data-difficulty="Very difficult">
+  <h2>Question 36 - Roll-down excess return</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor has a one-year horizon. A one-year zero yields 2.10%. A six-year zero yields 5.40%; if the curve is unchanged, it will become a five-year zero yielding 4.90% after one year. Calculate the six-year bond&#x27;s holding-period return minus the maturity-matched return, in basis points.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>20</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 21 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 21/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="37" data-difficulty="Very difficult">
+  <h2>Question 37 - Recover a discount factor</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">The annual three-year par swap rate is 4.25%. The one- and two-year discount factors are 0.9610 and 0.9180. Recover the three-year discount factor implied by the swap rate.</p>
+  <p class="rounding">Round to 5 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>21</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 22 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 22/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="38" data-difficulty="Very difficult">
+  <h2>Question 38 - Interpolated spread bond price</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A 2.75-year semiannual-pay bond has 100,000 par and a 4.40% annual coupon. The two- and three-year government yields are 2.80% and 3.20%; interpolate linearly. Add a 75 bp swap spread to obtain the bond yield. Settlement is halfway through the current coupon period, so discount the next six payments at exponents 0.5 through 5.5. Calculate the invoice price.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>22</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 23 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 23/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="39" data-difficulty="Very difficult">
+  <h2>Question 39 - Infer a missing key-rate move</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A portfolio has key rate durations 0.50, 2.00, and 4.50. The short key rate rises 8 bp and the long key rate falls 12 bp. The portfolio value rises 0.30%. Using the key-rate-duration approximation, calculate the change in the middle key rate in basis points.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>23</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 24 of 24">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM1 - Numerical Workbook</h1><span class="page-progress">Question pages: 24/24</span></div>
+    <div class="subtitle">Original numerical practice | The Term Structure and Interest Rate Dynamics</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="40" data-difficulty="Very difficult">
+  <h2>Question 40 - Infer a curvature factor move</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A portfolio&#x27;s level, steepness, and curvature sensitivities are 5.50, 2.20, and 1.60. The level factor falls 20 bp and the steepness factor rises 10 bp. The portfolio value rises 1.04%. Calculate the curvature-factor change in basis points.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>24</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 1 of 2">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="1"><td>1</td><td>Easy</td><td>Discount factor</td><td>0.8839</td></tr><tr data-answer-id="2"><td>2</td><td>Easy</td><td>Spot rate from price</td><td>5.328 %</td></tr><tr data-answer-id="3"><td>3</td><td>Easy</td><td>Forward price from discount factors</td><td>0.9414</td></tr><tr data-answer-id="4"><td>4</td><td>Easy</td><td>One-period zero-coupon return</td><td>3.60 %</td></tr><tr data-answer-id="5"><td>5</td><td>Easy</td><td>Zero-coupon holding-period return</td><td>3.705 %</td></tr><tr data-answer-id="6"><td>6</td><td>Easy</td><td>Realized return with reinvestment</td><td>3.962 %</td></tr><tr data-answer-id="7"><td>7</td><td>Easy</td><td>Par swap fixed rate</td><td>4.521 %</td></tr><tr data-answer-id="8"><td>8</td><td>Easy</td><td>Swap spread</td><td>34.0 bp</td></tr><tr data-answer-id="9"><td>9</td><td>Easy</td><td>TED spread</td><td>46.0 bp</td></tr><tr data-answer-id="10"><td>10</td><td>Easy</td><td>Annualized yield volatility</td><td>24.94 %</td></tr><tr data-answer-id="11"><td>11</td><td>Easy</td><td>Bond risk premium</td><td>220.0 bp</td></tr><tr data-answer-id="12"><td>12</td><td>Easy</td><td>Portfolio effective duration</td><td>5.900 years</td></tr><tr data-answer-id="13"><td>13</td><td>CFA-style exam level</td><td>One-year forward rate</td><td>5.414 %</td></tr><tr data-answer-id="14"><td>14</td><td>CFA-style exam level</td><td>Multi-year forward rate</td><td>6.249 %</td></tr><tr data-answer-id="15"><td>15</td><td>CFA-style exam level</td><td>Spot rate from forward rates</td><td>3.520 %</td></tr><tr data-answer-id="16"><td>16</td><td>CFA-style exam level</td><td>Coupon bond price from spot rates</td><td>101.780 per 100 par</td></tr><tr data-answer-id="17"><td>17</td><td>CFA-style exam level</td><td>Bootstrap a spot rate</td><td>3.226 %</td></tr><tr data-answer-id="18"><td>18</td><td>CFA-style exam level</td><td>Return when forwards are realized</td><td>3.000 %</td></tr><tr data-answer-id="19"><td>19</td><td>CFA-style exam level</td><td>Active view on future spot rates</td><td>4.600 %</td></tr><tr data-answer-id="20"><td>20</td><td>CFA-style exam level</td><td>Coupon-bond holding-period return</td><td>4.574 %</td></tr><tr data-answer-id="21"><td>21</td><td>CFA-style exam level</td><td>Roll down an unchanged curve</td><td>7.635 %</td></tr><tr data-answer-id="22"><td>22</td><td>CFA-style exam level</td><td>Forward-price evolution</td><td>0.549 %</td></tr><tr data-answer-id="23"><td>23</td><td>CFA-style exam level</td><td>Interpolated spread</td><td>76.0 bp</td></tr><tr data-answer-id="24"><td>24</td><td>CFA-style exam level</td><td>MRR-OIS spread</td><td>33.0 bp</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 1/2</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 2 of 2">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="25"><td>25</td><td>CFA-style exam level</td><td>Funding cost after swaps</td><td>1,045,200 currency units</td></tr><tr data-answer-id="26"><td>26</td><td>CFA-style exam level</td><td>Price from a Z-spread</td><td>101.898 per 100 par</td></tr><tr data-answer-id="27"><td>27</td><td>CFA-style exam level</td><td>Clean price from invoice price</td><td>1,007,277.14 currency units</td></tr><tr data-answer-id="28"><td>28</td><td>CFA-style exam level</td><td>Key-rate duration price effect</td><td>-0.195 %</td></tr><tr data-answer-id="29"><td>29</td><td>CFA-style exam level</td><td>Effective duration from key rates</td><td>7.10 years</td></tr><tr data-answer-id="30"><td>30</td><td>CFA-style exam level</td><td>Level, steepness, and curvature</td><td>1.720 %</td></tr><tr data-answer-id="31"><td>31</td><td>CFA-style exam level</td><td>Steepness sensitivity</td><td>3.80 years</td></tr><tr data-answer-id="32"><td>32</td><td>CFA-style exam level</td><td>Macroeconomic yield attribution</td><td>20.0 bp</td></tr><tr data-answer-id="33"><td>33</td><td>Very difficult</td><td>Reverse bootstrap</td><td>4.053 %</td></tr><tr data-answer-id="34"><td>34</td><td>Very difficult</td><td>Bootstrap and derive a forward rate</td><td>4.111 %</td></tr><tr data-answer-id="35"><td>35</td><td>Very difficult</td><td>Multi-coupon realized return</td><td>5.203 %</td></tr><tr data-answer-id="36"><td>36</td><td>Very difficult</td><td>Roll-down excess return</td><td>583.6 bp</td></tr><tr data-answer-id="37"><td>37</td><td>Very difficult</td><td>Recover a discount factor</td><td>0.88263</td></tr><tr data-answer-id="38"><td>38</td><td>Very difficult</td><td>Interpolated spread bond price</td><td>102,517.00 currency units</td></tr><tr data-answer-id="39"><td>39</td><td>Very difficult</td><td>Infer a missing key-rate move</td><td>10.00 bp</td></tr><tr data-answer-id="40"><td>40</td><td>Very difficult</td><td>Infer a curvature factor move</td><td>-10.00 bp</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 2/2</span></footer>
+</section>
+<script id="workbook-manifest" type="application/json">{"coverage": [{"edge": false, "id": "spot-discount-factor", "topic": "Discount factor"}, {"edge": false, "id": "spot-from-discount-factor", "topic": "Spot rate from price"}, {"edge": false, "id": "forward-contract-price", "topic": "Forward price from discount factors"}, {"edge": false, "id": "one-year-zero-return", "topic": "One-period zero-coupon return"}, {"edge": false, "id": "two-year-zero-hpr", "topic": "Zero-coupon holding-period return"}, {"edge": false, "id": "realized-return-reinvestment", "topic": "Realized return with reinvestment"}, {"edge": false, "id": "swap-fixed-rate", "topic": "Par swap fixed rate"}, {"edge": false, "id": "swap-spread", "topic": "Swap spread"}, {"edge": false, "id": "ted-spread", "topic": "TED spread"}, {"edge": false, "id": "annualized-yield-volatility", "topic": "Annualized yield volatility"}, {"edge": false, "id": "bond-risk-premium", "topic": "Bond risk premium"}, {"edge": false, "id": "portfolio-effective-duration", "topic": "Portfolio effective duration"}, {"edge": false, "id": "one-year-forward-rate", "topic": "One-year forward rate"}, {"edge": false, "id": "multi-year-forward-rate", "topic": "Multi-year forward rate"}, {"edge": false, "id": "spot-from-forward-chain", "topic": "Spot rate from forward rates"}, {"edge": false, "id": "coupon-price-from-spots", "topic": "Coupon bond price from spot rates"}, {"edge": false, "id": "bootstrap-three-year-spot", "topic": "Bootstrap a spot rate"}, {"edge": false, "id": "forward-implied-hpr", "topic": "Return when forwards are realized"}, {"edge": false, "id": "active-lower-future-spot", "topic": "Active view on future spot rates"}, {"edge": false, "id": "coupon-bond-hpr", "topic": "Coupon-bond holding-period return"}, {"edge": false, "id": "unchanged-curve-rolldown", "topic": "Roll down an unchanged curve"}, {"edge": true, "id": "forward-price-evolution", "topic": "Forward-price evolution"}, {"edge": false, "id": "interpolated-i-spread", "topic": "Interpolated spread"}, {"edge": false, "id": "mrr-ois-spread", "topic": "MRR-OIS spread"}, {"edge": false, "id": "swapped-funding-cost", "topic": "Funding cost after swaps"}, {"edge": false, "id": "zspread-bond-price", "topic": "Price from a Z-spread"}, {"edge": false, "id": "clean-from-invoice", "topic": "Clean price from invoice price"}, {"edge": false, "id": "key-rate-price-effect", "topic": "Key-rate duration price effect"}, {"edge": false, "id": "key-rates-to-effective", "topic": "Effective duration from key rates"}, {"edge": false, "id": "three-factor-price-effect", "topic": "Level, steepness, and curvature"}, {"edge": false, "id": "slope-from-key-rates", "topic": "Steepness sensitivity"}, {"edge": false, "id": "macro-factor-attribution", "topic": "Macroeconomic yield attribution"}, {"edge": true, "id": "reverse-bootstrap-four-year", "topic": "Reverse bootstrap"}, {"edge": false, "id": "bootstrap-then-forward", "topic": "Bootstrap and derive a forward rate"}, {"edge": false, "id": "three-year-reinvestment-return", "topic": "Multi-coupon realized return"}, {"edge": false, "id": "rolldown-excess-return", "topic": "Roll-down excess return"}, {"edge": true, "id": "reverse-swap-discount-factor", "topic": "Recover a discount factor"}, {"edge": false, "id": "interpolated-invoice-price", "topic": "Interpolated spread bond price"}, {"edge": true, "id": "reverse-key-rate-move", "topic": "Infer a missing key-rate move"}, {"edge": true, "id": "reverse-curvature-move", "topic": "Infer a curvature factor move"}], "coverage_count": 40, "difficulty_counts": {"CFA-style exam level": 20, "Easy": 12, "Very difficult": 8}, "edge_count": 5, "question_count": 40, "questions": [{"answer": "0.8839", "coverage_ids": ["spot-discount-factor"], "difficulty": "Easy", "id": 1}, {"answer": "5.328 %", "coverage_ids": ["spot-from-discount-factor"], "difficulty": "Easy", "id": 2}, {"answer": "0.9414", "coverage_ids": ["forward-contract-price"], "difficulty": "Easy", "id": 3}, {"answer": "3.60 %", "coverage_ids": ["one-year-zero-return"], "difficulty": "Easy", "id": 4}, {"answer": "3.705 %", "coverage_ids": ["two-year-zero-hpr"], "difficulty": "Easy", "id": 5}, {"answer": "3.962 %", "coverage_ids": ["realized-return-reinvestment"], "difficulty": "Easy", "id": 6}, {"answer": "4.521 %", "coverage_ids": ["swap-fixed-rate"], "difficulty": "Easy", "id": 7}, {"answer": "34.0 bp", "coverage_ids": ["swap-spread"], "difficulty": "Easy", "id": 8}, {"answer": "46.0 bp", "coverage_ids": ["ted-spread"], "difficulty": "Easy", "id": 9}, {"answer": "24.94 %", "coverage_ids": ["annualized-yield-volatility"], "difficulty": "Easy", "id": 10}, {"answer": "220.0 bp", "coverage_ids": ["bond-risk-premium"], "difficulty": "Easy", "id": 11}, {"answer": "5.900 years", "coverage_ids": ["portfolio-effective-duration"], "difficulty": "Easy", "id": 12}, {"answer": "5.414 %", "coverage_ids": ["one-year-forward-rate"], "difficulty": "CFA-style exam level", "id": 13}, {"answer": "6.249 %", "coverage_ids": ["multi-year-forward-rate"], "difficulty": "CFA-style exam level", "id": 14}, {"answer": "3.520 %", "coverage_ids": ["spot-from-forward-chain"], "difficulty": "CFA-style exam level", "id": 15}, {"answer": "101.780 per 100 par", "coverage_ids": ["coupon-price-from-spots"], "difficulty": "CFA-style exam level", "id": 16}, {"answer": "3.226 %", "coverage_ids": ["bootstrap-three-year-spot"], "difficulty": "CFA-style exam level", "id": 17}, {"answer": "3.000 %", "coverage_ids": ["forward-implied-hpr"], "difficulty": "CFA-style exam level", "id": 18}, {"answer": "4.600 %", "coverage_ids": ["active-lower-future-spot"], "difficulty": "CFA-style exam level", "id": 19}, {"answer": "4.574 %", "coverage_ids": ["coupon-bond-hpr"], "difficulty": "CFA-style exam level", "id": 20}, {"answer": "7.635 %", "coverage_ids": ["unchanged-curve-rolldown"], "difficulty": "CFA-style exam level", "id": 21}, {"answer": "0.549 %", "coverage_ids": ["forward-price-evolution"], "difficulty": "CFA-style exam level", "id": 22}, {"answer": "76.0 bp", "coverage_ids": ["interpolated-i-spread"], "difficulty": "CFA-style exam level", "id": 23}, {"answer": "33.0 bp", "coverage_ids": ["mrr-ois-spread"], "difficulty": "CFA-style exam level", "id": 24}, {"answer": "1,045,200 currency units", "coverage_ids": ["swapped-funding-cost"], "difficulty": "CFA-style exam level", "id": 25}, {"answer": "101.898 per 100 par", "coverage_ids": ["zspread-bond-price"], "difficulty": "CFA-style exam level", "id": 26}, {"answer": "1,007,277.14 currency units", "coverage_ids": ["clean-from-invoice"], "difficulty": "CFA-style exam level", "id": 27}, {"answer": "-0.195 %", "coverage_ids": ["key-rate-price-effect"], "difficulty": "CFA-style exam level", "id": 28}, {"answer": "7.10 years", "coverage_ids": ["key-rates-to-effective"], "difficulty": "CFA-style exam level", "id": 29}, {"answer": "1.720 %", "coverage_ids": ["three-factor-price-effect"], "difficulty": "CFA-style exam level", "id": 30}, {"answer": "3.80 years", "coverage_ids": ["slope-from-key-rates"], "difficulty": "CFA-style exam level", "id": 31}, {"answer": "20.0 bp", "coverage_ids": ["macro-factor-attribution"], "difficulty": "CFA-style exam level", "id": 32}, {"answer": "4.053 %", "coverage_ids": ["reverse-bootstrap-four-year"], "difficulty": "Very difficult", "id": 33}, {"answer": "4.111 %", "coverage_ids": ["bootstrap-then-forward"], "difficulty": "Very difficult", "id": 34}, {"answer": "5.203 %", "coverage_ids": ["three-year-reinvestment-return"], "difficulty": "Very difficult", "id": 35}, {"answer": "583.6 bp", "coverage_ids": ["rolldown-excess-return"], "difficulty": "Very difficult", "id": 36}, {"answer": "0.88263", "coverage_ids": ["reverse-swap-discount-factor"], "difficulty": "Very difficult", "id": 37}, {"answer": "102,517.00 currency units", "coverage_ids": ["interpolated-invoice-price"], "difficulty": "Very difficult", "id": 38}, {"answer": "10.00 bp", "coverage_ids": ["reverse-key-rate-move"], "difficulty": "Very difficult", "id": 39}, {"answer": "-10.00 bp", "coverage_ids": ["reverse-curvature-move"], "difficulty": "Very difficult", "id": 40}], "spec_sha256": "333ca00876148c96ebca509aca0312f866d636a6921738196a13502e2f8d694e"}</script>
+</body>
+</html>

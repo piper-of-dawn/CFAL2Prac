@@ -1,0 +1,4159 @@
+{
+  "title": "Economics LM1 - Currency Exchange Rates Numerical Workbook",
+  "subtitle": "Original numerical practice | Currency Exchange Rates: Understanding Equilibrium Value",
+  "disclaimer": "Not official CFA Institute material. Questions are original and numerically validated.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 ECON.pdf",
+    "module": "Learning Module 1: Currency Exchange Rates: Understanding Equilibrium Value, printed pp. 3-80, PDF pp. 9-86"
+  },
+  "submodules": [
+    "Spot Quote Mechanics",
+    "Cross Rates and Triangular Arbitrage",
+    "Covered Interest Rate Parity",
+    "Forward Points and Broken Dates",
+    "Forward Contract Mark-to-Market",
+    "Uncovered Interest Parity and Forecasts",
+    "Purchasing Power Parity and Fair Value",
+    "Fisher Relations and Linked Parity Conditions",
+    "Carry Trades",
+    "External Flows, Policy, and Crisis Metrics"
+  ],
+  "coverage": [
+    {
+      "id": "spot-spread-pips-eur",
+      "topic": "Bid-offer spread in pips",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "spot-sell-base",
+      "topic": "Selling the base currency",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "spot-buy-base",
+      "topic": "Buying the base currency",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "cross-multiply-bid",
+      "topic": "Cross-rate bid by multiplication",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cross-multiply-offer",
+      "topic": "Cross-rate offer by multiplication",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cross-divide-bid",
+      "topic": "Cross-rate bid by division",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cirp-basic-forward",
+      "topic": "CIRP forward rate",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "cirp-forward-premium",
+      "topic": "Annualized forward premium",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "cirp-price-rate",
+      "topic": "Implied price-currency rate",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "points-basic",
+      "topic": "Forward points",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "outright-from-points",
+      "topic": "Outright forward from points",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "jpy-points",
+      "topic": "JPY forward points",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": true
+    },
+    {
+      "id": "mtm-long-basic",
+      "topic": "Value of a long base-currency forward",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "mtm-short-basic",
+      "topic": "Value of a short base-currency forward",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "mtm-long-discounted",
+      "topic": "Discounted forward value",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "uip-change-basic",
+      "topic": "UIP expected currency change",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "uip-exact-spot",
+      "topic": "UIP expected spot",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "forecast-from-change",
+      "topic": "Spot forecast from an expected change",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "absolute-ppp",
+      "topic": "Absolute PPP exchange rate",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "relative-ppp-approx",
+      "topic": "Approximate relative PPP change",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "relative-ppp-exact",
+      "topic": "Exact relative PPP forecast",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "fisher-real-basic",
+      "topic": "Approximate real interest rate",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "fisher-nominal",
+      "topic": "Nominal rate from Fisher relation",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "exact-real-rate",
+      "topic": "Exact real interest rate",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "carry-profit-basic",
+      "topic": "Carry-trade profit",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-return-basic",
+      "topic": "Carry-trade return",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-breakeven",
+      "topic": "Carry-trade break-even spot",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "bop-offset",
+      "topic": "Balance-of-payments offset",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "reserve-months",
+      "topic": "Import cover",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "pass-through",
+      "topic": "Exchange-rate pass-through",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "spot-reciprocal-bid",
+      "topic": "Reciprocal quote bid",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "spot-reciprocal-offer",
+      "topic": "Reciprocal quote offer",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "spot-percent-spread",
+      "topic": "Percentage bid-offer spread",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "spot-jpy-pips",
+      "topic": "JPY quote spread",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": true
+    },
+    {
+      "id": "spot-roundtrip-loss",
+      "topic": "Immediate round-trip cost",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": false
+    },
+    {
+      "id": "cross-divide-offer",
+      "topic": "Cross-rate offer with correct sides",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "triangle-profit-usd",
+      "topic": "Three-leg arbitrage profit",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "triangle-return-eur",
+      "topic": "Triangular arbitrage return",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cross-gap-pips",
+      "topic": "Dealer cross-rate gap",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "max-noarb-cross-offer",
+      "topic": "Synthetic cross-rate offer",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cirp-base-rate",
+      "topic": "Implied base-currency rate",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "cirp-45-day",
+      "topic": "Short-dated CIRP",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "cirp-365-basis",
+      "topic": "CIRP on a 365-day basis",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": true
+    },
+    {
+      "id": "cash-carry-profit",
+      "topic": "Cash-and-carry arbitrage",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "reverse-carry-profit",
+      "topic": "Reverse cash-and-carry arbitrage",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "interpolate-points-75",
+      "topic": "Broken-date point interpolation",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "broken-outright",
+      "topic": "Broken-date outright forward",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "negative-point-interpolation",
+      "topic": "Interpolate negative points",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": true
+    },
+    {
+      "id": "annualized-point-premium",
+      "topic": "Annualized premium from points",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "recover-broken-days",
+      "topic": "Recover a broken-date tenor",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "mtm-long-allin",
+      "topic": "Offset rate from spot and points",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "mtm-short-allin",
+      "topic": "Short forward using the offer side",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": true
+    },
+    {
+      "id": "mtm-negative-long",
+      "topic": "Negative long-forward value",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": true
+    },
+    {
+      "id": "mtm-price-notional",
+      "topic": "Position stated in price currency",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": true
+    },
+    {
+      "id": "mtm-recover-offset",
+      "topic": "Recover the offsetting rate",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "unhedged-base-return",
+      "topic": "Unhedged foreign investment return",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "unhedged-price-return",
+      "topic": "Return to a base-currency investor",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "uip-rate-from-forecast",
+      "topic": "Interest rate implied by UIP",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "forecast-error",
+      "topic": "Percentage forecast error",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "spot-versus-forward-forecast",
+      "topic": "Current-spot versus forward forecast",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "ppp-overvaluation",
+      "topic": "Currency overvaluation",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "ppp-two-year",
+      "topic": "Multi-year relative PPP",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "ppp-recover-inflation",
+      "topic": "Recover expected inflation",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "absolute-ppp-domestic-price",
+      "topic": "Price level implied by absolute PPP",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "law-one-price-gap",
+      "topic": "Law-of-one-price gap",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": true
+    },
+    {
+      "id": "real-rate-differential",
+      "topic": "Real interest-rate differential",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "parity-gap-bp",
+      "topic": "Covered-parity deviation",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "inflation-diff-forward",
+      "topic": "Inflation differential from forward premium",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "linked-forward-ppp",
+      "topic": "Forward rate from linked parity",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "exact-vs-approx-real",
+      "topic": "Exact versus approximate Fisher result",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "carry-six-month",
+      "topic": "Six-month carry profit",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-negative",
+      "topic": "Loss despite positive carry",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": true
+    },
+    {
+      "id": "carry-max-depreciation",
+      "topic": "Maximum target-currency depreciation",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-target-rate",
+      "topic": "Required target interest rate",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-forward-hedged",
+      "topic": "Forward-hedged carry result",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": true
+    },
+    {
+      "id": "m2-reserves",
+      "topic": "Broad money to reserves",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "terms-trade",
+      "topic": "Terms-of-trade index",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "money-model",
+      "topic": "Pure monetary-model depreciation",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "external-debt-gdp",
+      "topic": "External debt ratio",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "current-account-gdp",
+      "topic": "Current-account ratio",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "spot-reconstruct-offer",
+      "topic": "Reconstruct an original two-way spread",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": true
+    },
+    {
+      "id": "spot-dealer-markup",
+      "topic": "Markup from a reciprocal client quote",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "edge": true
+    },
+    {
+      "id": "triangle-reverse-route",
+      "topic": "Reverse triangular route",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "triangle-four-step-return",
+      "topic": "Cross-market arbitrage return",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "edge": false
+    },
+    {
+      "id": "cirp-reverse-spot",
+      "topic": "Recover spot from the forward",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": true
+    },
+    {
+      "id": "cirp-arb-profit-large",
+      "topic": "Covered arbitrage with a nonstandard tenor",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "edge": false
+    },
+    {
+      "id": "two-stage-broken-outright",
+      "topic": "Broken-date outright with JPY scaling",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": true
+    },
+    {
+      "id": "reverse-interpolation-dense",
+      "topic": "Reverse broken-date interpolation",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "edge": false
+    },
+    {
+      "id": "mtm-broken-date-long",
+      "topic": "Broken-date mark-to-market",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "mtm-broken-date-short",
+      "topic": "Broken-date short-forward valuation",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "edge": false
+    },
+    {
+      "id": "uip-multiyear-exact",
+      "topic": "Linked two-year UIP forecast",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "uip-return-gap",
+      "topic": "Return after an exchange-rate surprise",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "edge": false
+    },
+    {
+      "id": "ppp-reverse-base-year",
+      "topic": "Reverse a PPP path",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "ppp-comparison-gap",
+      "topic": "PPP forecast comparison",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "edge": false
+    },
+    {
+      "id": "linked-parity-three-year",
+      "topic": "Three-year linked parity chain",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "reverse-linked-inflation",
+      "topic": "Recover inflation from a parity-consistent forward",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "edge": false
+    },
+    {
+      "id": "carry-two-period",
+      "topic": "Two-period carry trade",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "carry-reverse-breakeven",
+      "topic": "Recover the future spot from target profit",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "edge": false
+    },
+    {
+      "id": "reserve-decline",
+      "topic": "Reserve-loss warning metric",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": false
+    },
+    {
+      "id": "m2-reserve-deterioration",
+      "topic": "Deterioration in the M2-to-reserves ratio",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "edge": true
+    }
+  ],
+  "questions": [
+    {
+      "code": "spot-spread-pips-eur",
+      "module": "Spot Quote Mechanics",
+      "title": "Bid-offer spread in pips",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spot-spread-pips-eur"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A dealer quotes USD/EUR at 1.0842-1.0847 (USD per EUR). Calculate the bid-offer spread in pips; one pip is 0.0001.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 4.999999999999449,
+        "decimals": 1,
+        "unit": "pips"
+      },
+      "verification": {
+        "computed": 4.999999999999449,
+        "method": "Builder calculation: spread_pips"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "spread_pips",
+        "inputs": {
+          "bid": 1.0842,
+          "offer": 1.0847,
+          "scale": 10000
+        },
+        "edge": false
+      },
+      "id": 1
+    },
+    {
+      "code": "spot-sell-base",
+      "module": "Spot Quote Mechanics",
+      "title": "Selling the base currency",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spot-sell-base"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A dealer quotes CAD/GBP at 1.7210-1.7224. A client sells GBP 85,000 to the dealer. Calculate the CAD proceeds.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 146285.0,
+        "decimals": 2,
+        "unit": "CAD"
+      },
+      "verification": {
+        "computed": 146285.0,
+        "method": "Builder calculation: sell_base"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "sell_base",
+        "inputs": {
+          "base": 85000,
+          "bid": 1.721
+        },
+        "edge": false
+      },
+      "id": 2
+    },
+    {
+      "code": "spot-buy-base",
+      "module": "Spot Quote Mechanics",
+      "title": "Buying the base currency",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spot-buy-base"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A dealer quotes CHF/USD at 0.8790-0.8796. A client spends CHF 140,000 to buy US dollars. Calculate the USD purchased.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 159163.2560254661,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 159163.2560254661,
+        "method": "Builder calculation: buy_base"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "buy_base",
+        "inputs": {
+          "price": 140000,
+          "offer": 0.8796
+        },
+        "edge": false
+      },
+      "id": 3
+    },
+    {
+      "code": "cross-multiply-bid",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Cross-rate bid by multiplication",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cross-multiply-bid"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The USD/EUR bid is 1.0820 and the JPY/USD bid is 148.40. Calculate the implied JPY/EUR bid.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 160.5688,
+        "decimals": 4,
+        "unit": "JPY per EUR"
+      },
+      "verification": {
+        "computed": 160.5688,
+        "method": "Builder calculation: cross_multiply_bid"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cross_multiply_bid",
+        "inputs": {
+          "x_bid": 1.082,
+          "y_bid": 148.4
+        },
+        "edge": false
+      },
+      "id": 4
+    },
+    {
+      "code": "cross-multiply-offer",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Cross-rate offer by multiplication",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cross-multiply-offer"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The CHF/GBP offer is 1.1190 and the SEK/CHF offer is 11.8050. Calculate the implied SEK/GBP offer.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 13.209795,
+        "decimals": 4,
+        "unit": "SEK per GBP"
+      },
+      "verification": {
+        "computed": 13.209795,
+        "method": "Builder calculation: cross_multiply_offer"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cross_multiply_offer",
+        "inputs": {
+          "x_offer": 1.119,
+          "y_offer": 11.805
+        },
+        "edge": false
+      },
+      "id": 5
+    },
+    {
+      "code": "cross-divide-bid",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Cross-rate bid by division",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cross-divide-bid"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The USD/AUD bid is 0.6580. The USD/NZD offer is 0.6125. Calculate the implied NZD/AUD bid.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.0742857142857143,
+        "decimals": 6,
+        "unit": "NZD per AUD"
+      },
+      "verification": {
+        "computed": 1.0742857142857143,
+        "method": "Builder calculation: cross_divide_bid"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cross_divide_bid",
+        "inputs": {
+          "num_bid": 0.658,
+          "den_offer": 0.6125
+        },
+        "edge": false
+      },
+      "id": 6
+    },
+    {
+      "code": "cirp-basic-forward",
+      "module": "Covered Interest Rate Parity",
+      "title": "CIRP forward rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cirp-basic-forward"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot USD/EUR rate is 1.0900. The 90-day USD and EUR money-market rates are 4.80% and 3.20%, respectively, on a 360-day simple-interest basis. Calculate the no-arbitrage 90-day USD/EUR forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.094325396825397,
+        "decimals": 6,
+        "unit": "USD per EUR"
+      },
+      "verification": {
+        "computed": 1.094325396825397,
+        "method": "Builder calculation: cirp_forward"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cirp_forward",
+        "inputs": {
+          "spot": 1.09,
+          "ip": 0.048,
+          "ib": 0.032,
+          "t": 0.25
+        },
+        "edge": false
+      },
+      "id": 7
+    },
+    {
+      "code": "cirp-forward-premium",
+      "module": "Covered Interest Rate Parity",
+      "title": "Annualized forward premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cirp-forward-premium"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot CAD/USD rate is 1.3500 and the 180-day forward rate is 1.3635. Calculate the annualized forward premium on USD using simple annualization and a 360-day year.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 1.9999999999999574,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.9999999999999574,
+        "method": "Builder calculation: forward_premium"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forward_premium",
+        "inputs": {
+          "spot": 1.35,
+          "forward": 1.3635,
+          "t": 0.5
+        },
+        "edge": false
+      },
+      "id": 8
+    },
+    {
+      "code": "cirp-price-rate",
+      "module": "Covered Interest Rate Parity",
+      "title": "Implied price-currency rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cirp-price-rate"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot CHF/GBP rate is 1.1100 and the one-year forward rate is 1.1265. The GBP interest rate is 3.00%. Under covered interest parity, calculate the CHF interest rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.53108108108109,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.53108108108109,
+        "method": "Builder calculation: cirp_price_rate"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cirp_price_rate",
+        "inputs": {
+          "spot": 1.11,
+          "forward": 1.1265,
+          "ib": 0.03,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 9
+    },
+    {
+      "code": "points-basic",
+      "module": "Forward Points and Broken Dates",
+      "title": "Forward points",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "points-basic"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot USD/EUR rate is 1.0875 and the three-month forward rate is 1.0928. Calculate the forward points, using a 10,000-point scale.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 53.000000000000824,
+        "decimals": 1,
+        "unit": "points"
+      },
+      "verification": {
+        "computed": 53.000000000000824,
+        "method": "Builder calculation: forward_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forward_points",
+        "inputs": {
+          "forward": 1.0928,
+          "spot": 1.0875,
+          "scale": 10000
+        },
+        "edge": false
+      },
+      "id": 10
+    },
+    {
+      "code": "outright-from-points",
+      "module": "Forward Points and Broken Dates",
+      "title": "Outright forward from points",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "outright-from-points"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot CHF/USD rate is 0.8840 and the six-month forward points are -72 on a 10,000-point scale. Calculate the outright forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.8768,
+        "decimals": 6,
+        "unit": "CHF per USD"
+      },
+      "verification": {
+        "computed": 0.8768,
+        "method": "Builder calculation: outright_from_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "outright_from_points",
+        "inputs": {
+          "spot": 0.884,
+          "points": -72,
+          "scale": 10000
+        },
+        "edge": false
+      },
+      "id": 11
+    },
+    {
+      "code": "jpy-points",
+      "module": "Forward Points and Broken Dates",
+      "title": "JPY forward points",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "jpy-points"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot JPY/AUD rate is 98.40 and the forward rate is 97.85. Calculate the forward points using the JPY convention of 100 points per unit.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": -55.00000000000114,
+        "decimals": 1,
+        "unit": "points"
+      },
+      "verification": {
+        "computed": -55.00000000000114,
+        "method": "Builder calculation: forward_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forward_points",
+        "inputs": {
+          "forward": 97.85,
+          "spot": 98.4,
+          "scale": 100
+        },
+        "edge": true
+      },
+      "id": 12
+    },
+    {
+      "code": "mtm-long-basic",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Value of a long base-currency forward",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "mtm-long-basic"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long EUR forward has EUR 500,000 notional and an original rate of 1.0800 USD/EUR. An offsetting forward sale is now available at 1.0950. Settlement is immediate. Calculate the contract value in USD.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 7499.999999999951,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 7499.999999999951,
+        "method": "Builder calculation: mtm_long"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_long",
+        "inputs": {
+          "notional": 500000,
+          "offset": 1.095,
+          "original": 1.08,
+          "discount_rate": 0,
+          "t": 0
+        },
+        "edge": false
+      },
+      "id": 13
+    },
+    {
+      "code": "mtm-short-basic",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Value of a short base-currency forward",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "mtm-short-basic"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A short GBP forward has GBP 300,000 notional and an original rate of 1.2600 USD/GBP. An offsetting purchase is now available at 1.2450. Settlement is immediate. Calculate the contract value in USD.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4499.999999999971,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 4499.999999999971,
+        "method": "Builder calculation: mtm_short"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_short",
+        "inputs": {
+          "notional": 300000,
+          "offset": 1.245,
+          "original": 1.26,
+          "discount_rate": 0,
+          "t": 0
+        },
+        "edge": false
+      },
+      "id": 14
+    },
+    {
+      "code": "mtm-long-discounted",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Discounted forward value",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "mtm-long-discounted"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long AUD forward has AUD 800,000 notional, an original rate of 0.6500 USD/AUD, and a current offsetting sale rate of 0.6580. Settlement is in 90 days. Discount the USD cash flow at 4.00% simple annual interest using a 360-day year. Calculate today's USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 6336.633663366342,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 6336.633663366342,
+        "method": "Builder calculation: mtm_long"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_long",
+        "inputs": {
+          "notional": 800000,
+          "offset": 0.658,
+          "original": 0.65,
+          "discount_rate": 0.04,
+          "t": 0.25
+        },
+        "edge": false
+      },
+      "id": 15
+    },
+    {
+      "code": "uip-change-basic",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "UIP expected currency change",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "uip-change-basic"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "The one-year interest rates are 5.20% in the price-currency country and 3.10% in the base-currency country. Under the approximate UIP relation for a price/base quote, calculate the expected percentage change in the spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2.0999999999999996,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.0999999999999996,
+        "method": "Builder calculation: uip_change"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "uip_change",
+        "inputs": {
+          "ip": 0.052,
+          "ib": 0.031
+        },
+        "edge": false
+      },
+      "id": 16
+    },
+    {
+      "code": "uip-exact-spot",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "UIP expected spot",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "uip-exact-spot"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "The spot USD/EUR rate is 1.0800. One-year USD and EUR interest rates are 4.50% and 3.00%. Using the exact UIP relation, calculate the expected one-year USD/EUR spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.095728155339806,
+        "decimals": 6,
+        "unit": "USD per EUR"
+      },
+      "verification": {
+        "computed": 1.095728155339806,
+        "method": "Builder calculation: uip_expected_spot_exact"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "uip_expected_spot_exact",
+        "inputs": {
+          "spot": 1.08,
+          "ip": 0.045,
+          "ib": 0.03,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 17
+    },
+    {
+      "code": "forecast-from-change",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Spot forecast from an expected change",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "forecast-from-change"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "The current CAD/USD rate is 1.3500. An analyst expects USD to appreciate 2.40% against CAD, expressed as an increase in CAD/USD. Calculate the forecast spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.3824,
+        "decimals": 6,
+        "unit": "CAD per USD"
+      },
+      "verification": {
+        "computed": 1.3824,
+        "method": "Builder calculation: expected_spot_from_change"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "expected_spot_from_change",
+        "inputs": {
+          "spot": 1.35,
+          "change": 0.024
+        },
+        "edge": false
+      },
+      "id": 18
+    },
+    {
+      "code": "absolute-ppp",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Absolute PPP exchange rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "absolute-ppp"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "An identical consumption basket costs FC 5,400 abroad and DC 450 domestically. For a quote in foreign currency per domestic currency, calculate the absolute-PPP exchange rate.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 12.0,
+        "decimals": 4,
+        "unit": "FC per DC"
+      },
+      "verification": {
+        "computed": 12.0,
+        "method": "Builder calculation: absolute_ppp"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "absolute_ppp",
+        "inputs": {
+          "price_foreign": 5400,
+          "price_domestic": 450
+        },
+        "edge": false
+      },
+      "id": 19
+    },
+    {
+      "code": "relative-ppp-approx",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Approximate relative PPP change",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "relative-ppp-approx"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "Annual inflation is expected to be 5.50% in the foreign country and 2.00% in the domestic country for one year. Using approximate relative PPP for a foreign/domestic quote, calculate the expected percentage change in spot.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.5000000000000004,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.5000000000000004,
+        "method": "Builder calculation: relative_ppp_approx_change"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "relative_ppp_approx_change",
+        "inputs": {
+          "infl_foreign": 0.055,
+          "infl_domestic": 0.02,
+          "years": 1
+        },
+        "edge": false
+      },
+      "id": 20
+    },
+    {
+      "code": "relative-ppp-exact",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Exact relative PPP forecast",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "relative-ppp-exact"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "The current PLN/EUR spot rate is 4.3000. Expected one-year inflation is 4.00% in Poland and 2.00% in the euro area. Using exact relative PPP, calculate the one-year fair-value spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 4.384313725490196,
+        "decimals": 6,
+        "unit": "PLN per EUR"
+      },
+      "verification": {
+        "computed": 4.384313725490196,
+        "method": "Builder calculation: relative_ppp_exact"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "relative_ppp_exact",
+        "inputs": {
+          "spot": 4.3,
+          "infl_foreign": 0.04,
+          "infl_domestic": 0.02,
+          "years": 1
+        },
+        "edge": false
+      },
+      "id": 21
+    },
+    {
+      "code": "fisher-real-basic",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Approximate real interest rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "fisher-real-basic"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "A one-year nominal interest rate is 6.20% and expected inflation is 3.10%. Using the approximate Fisher relation, calculate the real interest rate.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.1,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.1,
+        "method": "Builder calculation: fisher_real"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "fisher_real",
+        "inputs": {
+          "nominal": 0.062,
+          "inflation": 0.031
+        },
+        "edge": false
+      },
+      "id": 22
+    },
+    {
+      "code": "fisher-nominal",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Nominal rate from Fisher relation",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "fisher-nominal"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The expected real interest rate is 1.80% and expected inflation is 2.40%. Using the approximate Fisher relation, calculate the nominal interest rate.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.199999999999999,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.199999999999999,
+        "method": "Builder calculation: nominal_from_fisher"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "nominal_from_fisher",
+        "inputs": {
+          "real": 0.018,
+          "inflation": 0.024
+        },
+        "edge": false
+      },
+      "id": 23
+    },
+    {
+      "code": "exact-real-rate",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Exact real interest rate",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "exact-real-rate"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "A nominal one-year return is 7.00% and inflation over the year is 4.00%. Calculate the exact real return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 2.8846153846153966,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.8846153846153966,
+        "method": "Builder calculation: exact_real"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "exact_real",
+        "inputs": {
+          "nominal": 0.07,
+          "inflation": 0.04
+        },
+        "edge": false
+      },
+      "id": 24
+    },
+    {
+      "code": "carry-profit-basic",
+      "module": "Carry Trades",
+      "title": "Carry-trade profit",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "carry-profit-basic"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow USD 100,000 at 4.00%, convert at 18.0000 MXN/USD, invest in MXN at 9.00%, and convert back after one year at 18.3000 MXN/USD. Calculate the USD profit after repaying the loan.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3213.1147540983657,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 3213.1147540983657,
+        "method": "Builder calculation: carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_profit",
+        "inputs": {
+          "borrow": 100000,
+          "spot": 18,
+          "target_rate": 0.09,
+          "funding_rate": 0.04,
+          "t": 1,
+          "future_spot": 18.3
+        },
+        "edge": false
+      },
+      "id": 25
+    },
+    {
+      "code": "carry-return-basic",
+      "module": "Carry Trades",
+      "title": "Carry-trade return",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "carry-return-basic"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow EUR 200,000 at 2.50%, convert at 4.3000 PLN/EUR, invest in PLN at 6.00%, and convert back after one year at 4.3800 PLN/EUR. Calculate profit as a percentage of the borrowed euros.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 1.563926940639285,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.563926940639285,
+        "method": "Builder calculation: carry_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_return",
+        "inputs": {
+          "borrow": 200000,
+          "spot": 4.3,
+          "target_rate": 0.06,
+          "funding_rate": 0.025,
+          "t": 1,
+          "future_spot": 4.38
+        },
+        "edge": false
+      },
+      "id": 26
+    },
+    {
+      "code": "carry-breakeven",
+      "module": "Carry Trades",
+      "title": "Carry-trade break-even spot",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "carry-breakeven"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "A one-year trade funds in USD at 4.50%, converts at 7.2000 CNY/USD, and invests in CNY at 3.00%. Calculate the one-year CNY/USD spot rate at which the trade breaks even.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 7.09665071770335,
+        "decimals": 6,
+        "unit": "CNY per USD"
+      },
+      "verification": {
+        "computed": 7.09665071770335,
+        "method": "Builder calculation: carry_breakeven_spot"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_breakeven_spot",
+        "inputs": {
+          "spot": 7.2,
+          "target_rate": 0.03,
+          "funding_rate": 0.045,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 27
+    },
+    {
+      "code": "bop-offset",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Balance-of-payments offset",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bop-offset"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A country records a current-account deficit of USD 42 billion. Ignoring statistical discrepancies, calculate the required capital-account balance, with inflows positive.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 42,
+        "decimals": 1,
+        "unit": "USD bn"
+      },
+      "verification": {
+        "computed": 42,
+        "method": "Builder calculation: bop_offset"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "bop_offset",
+        "inputs": {
+          "balance": -42
+        },
+        "edge": false
+      },
+      "id": 28
+    },
+    {
+      "code": "reserve-months",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Import cover",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "reserve-months"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Official foreign-exchange reserves are USD 96 billion and annual imports are USD 288 billion. Calculate reserves in months of import cover.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.0,
+        "decimals": 2,
+        "unit": "months"
+      },
+      "verification": {
+        "computed": 4.0,
+        "method": "Builder calculation: reserve_months"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "reserve_months",
+        "inputs": {
+          "reserves": 96,
+          "annual_imports": 288
+        },
+        "edge": false
+      },
+      "id": 29
+    },
+    {
+      "code": "pass-through",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Exchange-rate pass-through",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "pass-through"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "The domestic currency depreciates 8.00%. If the pass-through coefficient to domestic import prices is 0.50, calculate the percentage increase in import prices.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.0,
+        "method": "Builder calculation: pass_through"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "pass_through",
+        "inputs": {
+          "depreciation": 8,
+          "coefficient": 0.5
+        },
+        "edge": false
+      },
+      "id": 30
+    },
+    {
+      "code": "spot-reciprocal-bid",
+      "module": "Spot Quote Mechanics",
+      "title": "Reciprocal quote bid",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-reciprocal-bid"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "The market quote JPY/AUD is 97.20-97.34. Calculate the bid on the reciprocal AUD/JPY quote.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.01027326895418122,
+        "decimals": 6,
+        "unit": "AUD per JPY"
+      },
+      "verification": {
+        "computed": 0.01027326895418122,
+        "method": "Builder calculation: reciprocal_bid"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "reciprocal_bid",
+        "inputs": {
+          "offer": 97.34
+        },
+        "edge": false
+      },
+      "id": 31
+    },
+    {
+      "code": "spot-reciprocal-offer",
+      "module": "Spot Quote Mechanics",
+      "title": "Reciprocal quote offer",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-reciprocal-offer"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "The market quote NOK/EUR is 11.4260-11.4380. Calculate the offer on the reciprocal EUR/NOK quote.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.0875196919306844,
+        "decimals": 6,
+        "unit": "EUR per NOK"
+      },
+      "verification": {
+        "computed": 0.0875196919306844,
+        "method": "Builder calculation: reciprocal_offer"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "reciprocal_offer",
+        "inputs": {
+          "bid": 11.426
+        },
+        "edge": false
+      },
+      "id": 32
+    },
+    {
+      "code": "spot-percent-spread",
+      "module": "Spot Quote Mechanics",
+      "title": "Percentage bid-offer spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-percent-spread"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A currency is quoted at 6.7820-6.7900 in price-currency units per base-currency unit. Using the arithmetic midpoint, calculate the spread as a percentage of the midpoint.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.11788977306218695,
+        "decimals": 4,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.11788977306218695,
+        "method": "Builder calculation: spread_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "spread_pct",
+        "inputs": {
+          "bid": 6.782,
+          "offer": 6.79,
+          "mid": 6.786
+        },
+        "edge": false
+      },
+      "id": 33
+    },
+    {
+      "code": "spot-jpy-pips",
+      "module": "Spot Quote Mechanics",
+      "title": "JPY quote spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-jpy-pips"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A dealer quotes JPY/USD at 149.18-149.27. Calculate the bid-offer spread in pips; for this JPY quote, one pip is 0.01.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 9.000000000000341,
+        "decimals": 1,
+        "unit": "pips"
+      },
+      "verification": {
+        "computed": 9.000000000000341,
+        "method": "Builder calculation: spread_pips"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "spread_pips",
+        "inputs": {
+          "bid": 149.18,
+          "offer": 149.27,
+          "scale": 100
+        },
+        "edge": true
+      },
+      "id": 34
+    },
+    {
+      "code": "spot-roundtrip-loss",
+      "module": "Spot Quote Mechanics",
+      "title": "Immediate round-trip cost",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-roundtrip-loss"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A client starts with EUR 250,000. The dealer quotes USD/EUR at 1.0915-1.0923. The client sells all euros at the bid and immediately buys euros back at the offer. Calculate the loss in euros.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 183.09988098510075,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 183.09988098510075,
+        "method": "Builder calculation: round_trip"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "round_trip",
+        "inputs": {
+          "base": 250000,
+          "bid": 1.0915,
+          "offer": 1.0923
+        },
+        "edge": false
+      },
+      "id": 35
+    },
+    {
+      "code": "cross-divide-offer",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Cross-rate offer with correct sides",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cross-divide-offer"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The EUR/CAD offer is 0.6848 and the EUR/CHF bid is 1.0385. Calculate the implied CHF/CAD offer.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.6594126143476168,
+        "decimals": 6,
+        "unit": "CHF per CAD"
+      },
+      "verification": {
+        "computed": 0.6594126143476168,
+        "method": "Builder calculation: cross_divide_offer"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cross_divide_offer",
+        "inputs": {
+          "num_offer": 0.6848,
+          "den_bid": 1.0385
+        },
+        "edge": false
+      },
+      "id": 36
+    },
+    {
+      "code": "triangle-profit-usd",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Three-leg arbitrage profit",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "triangle-profit-usd"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "Start with USD 1,000,000. Execute this fixed route using executable quotes: buy EUR at 1.0800 USD/EUR, sell EUR for GBP at 0.8620 GBP/EUR, and sell GBP for USD at 1.2550 USD/GBP. Calculate the terminal profit in USD.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1675.9259259257233,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1675.9259259257233,
+        "method": "Builder calculation: triangle_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "triangle_profit",
+        "inputs": {
+          "start": 1000000,
+          "legs": [
+            [
+              "div",
+              1.08
+            ],
+            [
+              "mul",
+              0.862
+            ],
+            [
+              "mul",
+              1.255
+            ]
+          ]
+        },
+        "edge": false
+      },
+      "id": 37
+    },
+    {
+      "code": "triangle-return-eur",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Triangular arbitrage return",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "triangle-return-eur"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "Start with EUR 500,000. Sell EUR for CHF at 0.9540 CHF/EUR, sell CHF for USD at 1.1180 USD/CHF, and buy EUR at 1.0640 USD/EUR. Calculate the route's percentage return on starting euros.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.24172932330826297,
+        "decimals": 4,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.24172932330826297,
+        "method": "Builder calculation: triangle_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "triangle_return",
+        "inputs": {
+          "start": 500000,
+          "legs": [
+            [
+              "mul",
+              0.954
+            ],
+            [
+              "mul",
+              1.118
+            ],
+            [
+              "div",
+              1.064
+            ]
+          ]
+        },
+        "edge": false
+      },
+      "id": 38
+    },
+    {
+      "code": "cross-gap-pips",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Dealer cross-rate gap",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cross-gap-pips"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The executable USD/EUR bid is 1.0740 and the executable CAD/USD bid is 1.3610, implying a synthetic CAD/EUR bid. A dealer's direct CAD/EUR bid is 1.4635. Calculate direct bid minus synthetic bid in pips, where one pip is 0.0001.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 17.859999999998433,
+        "decimals": 1,
+        "unit": "pips"
+      },
+      "verification": {
+        "computed": 17.859999999998433,
+        "method": "Builder calculation: implied_cross_gap"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_cross_gap",
+        "inputs": {
+          "dealer": 1.4635,
+          "leg1": 1.074,
+          "leg2": 1.361,
+          "scale": 10000
+        },
+        "edge": false
+      },
+      "id": 39
+    },
+    {
+      "code": "max-noarb-cross-offer",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Synthetic cross-rate offer",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "max-noarb-cross-offer"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "The USD/GBP offer is 1.2690 and the NOK/USD offer is 10.5820. Calculate the executable synthetic NOK/GBP offer obtained through USD.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 13.428558,
+        "decimals": 5,
+        "unit": "NOK per GBP"
+      },
+      "verification": {
+        "computed": 13.428558,
+        "method": "Builder calculation: max_noarb_cross"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "max_noarb_cross",
+        "inputs": {
+          "leg1_offer": 1.269,
+          "leg2_offer": 10.582
+        },
+        "edge": false
+      },
+      "id": 40
+    },
+    {
+      "code": "cirp-base-rate",
+      "module": "Covered Interest Rate Parity",
+      "title": "Implied base-currency rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cirp-base-rate"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot NOK/EUR rate is 11.4200 and the nine-month forward rate is 11.5400. The nine-month NOK annualized money-market rate is 4.60% on a simple basis. Under covered interest parity, calculate the annualized EUR rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.165684575389971,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.165684575389971,
+        "method": "Builder calculation: cirp_base_rate"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cirp_base_rate",
+        "inputs": {
+          "spot": 11.42,
+          "forward": 11.54,
+          "ip": 0.046,
+          "t": 0.75
+        },
+        "edge": false
+      },
+      "id": 41
+    },
+    {
+      "code": "cirp-45-day",
+      "module": "Covered Interest Rate Parity",
+      "title": "Short-dated CIRP",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cirp-45-day"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot USD/CHF rate is 1.1320. Annualized USD and CHF simple rates are 5.10% and 1.70%. Using a 360-day year, calculate the 45-day USD/CHF no-arbitrage forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.1368007983036048,
+        "decimals": 6,
+        "unit": "USD per CHF"
+      },
+      "verification": {
+        "computed": 1.1368007983036048,
+        "method": "Builder calculation: cirp_forward"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cirp_forward",
+        "inputs": {
+          "spot": 1.132,
+          "ip": 0.051,
+          "ib": 0.017,
+          "t": 0.125
+        },
+        "edge": false
+      },
+      "id": 42
+    },
+    {
+      "code": "cirp-365-basis",
+      "module": "Covered Interest Rate Parity",
+      "title": "CIRP on a 365-day basis",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cirp-365-basis"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot NZD/AUD rate is 1.0740. Annualized NZD and AUD simple rates are 5.70% and 4.35%. Calculate the 120-day forward rate using an Actual/365 year fraction.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.0786995840311167,
+        "decimals": 6,
+        "unit": "NZD per AUD"
+      },
+      "verification": {
+        "computed": 1.0786995840311167,
+        "method": "Builder calculation: cirp_forward"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cirp_forward",
+        "inputs": {
+          "spot": 1.074,
+          "ip": 0.057,
+          "ib": 0.0435,
+          "t": 0.3287671232876712
+        },
+        "edge": true
+      },
+      "id": 43
+    },
+    {
+      "code": "cash-carry-profit",
+      "module": "Covered Interest Rate Parity",
+      "title": "Cash-and-carry arbitrage",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cash-carry-profit"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot USD/EUR rate is 1.0800. Six-month annualized simple rates are 5.00% in USD and 3.00% in EUR. The market six-month forward is 1.1000 USD/EUR. Borrow USD 2,000,000, convert to EUR, invest, and sell the EUR proceeds forward. Calculate the locked profit in USD after repaying the USD loan; use a 0.5-year fraction.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 17592.592592592584,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 17592.592592592584,
+        "method": "Builder calculation: cash_carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cash_carry_profit",
+        "inputs": {
+          "price_borrow": 2000000,
+          "spot": 1.08,
+          "ib": 0.03,
+          "ip": 0.05,
+          "t": 0.5,
+          "market_forward": 1.1
+        },
+        "edge": false
+      },
+      "id": 44
+    },
+    {
+      "code": "reverse-carry-profit",
+      "module": "Covered Interest Rate Parity",
+      "title": "Reverse cash-and-carry arbitrage",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "reverse-carry-profit"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot CAD/GBP rate is 1.7100. Three-month annualized simple rates are 4.40% in CAD and 5.20% in GBP. The market three-month forward is 1.6900 CAD/GBP. Borrow GBP 1,000,000, convert to CAD, invest, and use the forward to repurchase GBP. Calculate the locked profit in GBP after loan repayment; use a 0.25-year fraction.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 9964.49704142008,
+        "decimals": 2,
+        "unit": "GBP"
+      },
+      "verification": {
+        "computed": 9964.49704142008,
+        "method": "Builder calculation: reverse_carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "reverse_carry_profit",
+        "inputs": {
+          "base_borrow": 1000000,
+          "spot": 1.71,
+          "ip": 0.044,
+          "ib": 0.052,
+          "t": 0.25,
+          "market_forward": 1.69
+        },
+        "edge": false
+      },
+      "id": 45
+    },
+    {
+      "code": "interpolate-points-75",
+      "module": "Forward Points and Broken Dates",
+      "title": "Broken-date point interpolation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "interpolate-points-75"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The 60-day and 90-day forward points are 42 and 69. Using linear interpolation of points, calculate the 75-day forward points.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 55.5,
+        "decimals": 2,
+        "unit": "points"
+      },
+      "verification": {
+        "computed": 55.5,
+        "method": "Builder calculation: interpolate_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "interpolate_points",
+        "inputs": {
+          "near": 42,
+          "far": 69,
+          "near_days": 60,
+          "far_days": 90,
+          "days": 75
+        },
+        "edge": false
+      },
+      "id": 46
+    },
+    {
+      "code": "broken-outright",
+      "module": "Forward Points and Broken Dates",
+      "title": "Broken-date outright forward",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "broken-outright"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot USD/GBP rate is 1.2670. Its 30-day and 60-day forward points are 18 and 45 on a 10,000-point scale. Using linear interpolation, calculate the 47-day outright forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.27033,
+        "decimals": 6,
+        "unit": "USD per GBP"
+      },
+      "verification": {
+        "computed": 1.27033,
+        "method": "Builder calculation: broken_outright"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "broken_outright",
+        "inputs": {
+          "spot": 1.267,
+          "near": 18,
+          "far": 45,
+          "near_days": 30,
+          "far_days": 60,
+          "days": 47,
+          "scale": 10000
+        },
+        "edge": false
+      },
+      "id": 47
+    },
+    {
+      "code": "negative-point-interpolation",
+      "module": "Forward Points and Broken Dates",
+      "title": "Interpolate negative points",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "negative-point-interpolation"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The 90-day and 180-day CAD/USD forward points are -35 and -92. Using linear interpolation, calculate the 135-day forward points.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -63.5,
+        "decimals": 2,
+        "unit": "points"
+      },
+      "verification": {
+        "computed": -63.5,
+        "method": "Builder calculation: interpolate_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "interpolate_points",
+        "inputs": {
+          "near": -35,
+          "far": -92,
+          "near_days": 90,
+          "far_days": 180,
+          "days": 135
+        },
+        "edge": true
+      },
+      "id": 48
+    },
+    {
+      "code": "annualized-point-premium",
+      "module": "Forward Points and Broken Dates",
+      "title": "Annualized premium from points",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "annualized-point-premium"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot NOK/EUR rate is 11.3000 and its 72-day forward points are 146 on a 10,000-point scale. Using a 360-day year and simple annualization, calculate the annualized forward premium on EUR.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.6460176991150441,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.6460176991150441,
+        "method": "Builder calculation: annualized_points_premium"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "annualized_points_premium",
+        "inputs": {
+          "spot": 11.3,
+          "points": 146,
+          "scale": 10000,
+          "basis": 360,
+          "days": 72
+        },
+        "edge": false
+      },
+      "id": 49
+    },
+    {
+      "code": "recover-broken-days",
+      "module": "Forward Points and Broken Dates",
+      "title": "Recover a broken-date tenor",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "recover-broken-days"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The 30-day and 90-day forward points are 12 and 54. A broken-date contract has 33 forward points. Assuming linear interpolation, calculate its tenor in days.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 60.0,
+        "decimals": 1,
+        "unit": "days"
+      },
+      "verification": {
+        "computed": 60.0,
+        "method": "Builder calculation: days_from_points"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "days_from_points",
+        "inputs": {
+          "near": 12,
+          "far": 54,
+          "near_days": 30,
+          "far_days": 90,
+          "points": 33
+        },
+        "edge": false
+      },
+      "id": 50
+    },
+    {
+      "code": "mtm-long-allin",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Offset rate from spot and points",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mtm-long-allin"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long EUR forward has EUR 1,200,000 notional and an original rate of 1.0880 USD/EUR. With 60 days remaining, the spot bid is 1.0970 and the 60-day bid forward points are 24 on a 10,000-point scale. Discount at a 4.50% simple USD rate on a 360-day basis. Calculate the position's USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 13578.163771711985,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 13578.163771711985,
+        "method": "Builder calculation: mtm_long_allin"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_long_allin",
+        "inputs": {
+          "notional": 1200000,
+          "original": 1.088,
+          "spot_bid": 1.097,
+          "points_bid": 24,
+          "scale": 10000,
+          "discount_rate": 0.045,
+          "t": 0.16666666666666666
+        },
+        "edge": false
+      },
+      "id": 51
+    },
+    {
+      "code": "mtm-short-allin",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Short forward using the offer side",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mtm-short-allin"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A short CAD forward has CAD 2,000,000 notional and an original rate of 0.7420 USD/CAD. With 45 days remaining, spot offer is 0.7350 and offer forward points are -8 on a 10,000-point scale. Discount at a 5.00% simple USD rate using 360 days. Calculate the position's USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 15503.105590062169,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 15503.105590062169,
+        "method": "Builder calculation: mtm_short_allin"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_short_allin",
+        "inputs": {
+          "notional": 2000000,
+          "original": 0.742,
+          "spot_offer": 0.735,
+          "points_offer": -8,
+          "scale": 10000,
+          "discount_rate": 0.05,
+          "t": 0.125
+        },
+        "edge": true
+      },
+      "id": 52
+    },
+    {
+      "code": "mtm-negative-long",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Negative long-forward value",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mtm-negative-long"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long NZD forward has NZD 900,000 notional and an original rate of 0.6200 USD/NZD. The current 120-day offsetting sale rate is 0.6060. Discount at 4.80% simple USD interest on a 360-day basis. Calculate today's USD value, retaining the sign.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -12401.574803149617,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": -12401.574803149617,
+        "method": "Builder calculation: mtm_long"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_long",
+        "inputs": {
+          "notional": 900000,
+          "offset": 0.606,
+          "original": 0.62,
+          "discount_rate": 0.048,
+          "t": 0.3333333333333333
+        },
+        "edge": true
+      },
+      "id": 53
+    },
+    {
+      "code": "mtm-price-notional",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Position stated in price currency",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mtm-price-notional"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long EUR forward was specified as paying USD 1,100,000 at an original rate of 1.1000 USD/EUR. The current offsetting EUR sale rate is 1.1250, with 180 days remaining. Discount at 4.00% simple USD interest using a 360-day year. Calculate today's USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 24509.80392156854,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 24509.80392156854,
+        "method": "Builder calculation: mtm_price_notional_long"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "mtm_price_notional_long",
+        "inputs": {
+          "price_notional": 1100000,
+          "original": 1.1,
+          "offset": 1.125,
+          "discount_rate": 0.04,
+          "t": 0.5
+        },
+        "edge": true
+      },
+      "id": 54
+    },
+    {
+      "code": "mtm-recover-offset",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Recover the offsetting rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "mtm-recover-offset"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long CHF forward has CHF 750,000 notional and an original rate of 1.1050 USD/CHF. Its current value is USD 10,927.15 with 90 days remaining. The USD simple discount rate is 4.00% on a 360-day basis. Calculate the offsetting forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.1197152286666667,
+        "decimals": 6,
+        "unit": "USD per CHF"
+      },
+      "verification": {
+        "computed": 1.1197152286666667,
+        "method": "Builder calculation: offset_from_mtm"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "offset_from_mtm",
+        "inputs": {
+          "original": 1.105,
+          "value": 10927.15,
+          "discount_rate": 0.04,
+          "t": 0.25,
+          "notional": 750000
+        },
+        "edge": false
+      },
+      "id": 55
+    },
+    {
+      "code": "unhedged-base-return",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Unhedged foreign investment return",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "unhedged-base-return"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "A USD investor buys EUR at a spot rate of 1.1000 USD/EUR, earns 3.50% in euros for one year, and converts back when spot is 1.0600 USD/EUR. Calculate the investor's USD return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": -0.263636363636377,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": -0.263636363636377,
+        "method": "Builder calculation: unhedged_base_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "unhedged_base_return",
+        "inputs": {
+          "ib": 0.035,
+          "ip": 0,
+          "spot": 1.1,
+          "future_spot": 1.06,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 56
+    },
+    {
+      "code": "unhedged-price-return",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Return to a base-currency investor",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "unhedged-price-return"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "A EUR investor converts into USD when USD/EUR is 1.0900, earns 5.00% in USD for one year, and converts back when USD/EUR is 1.1250. Calculate the EUR return.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 1.7333333333333423,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.7333333333333423,
+        "method": "Builder calculation: unhedged_price_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "unhedged_price_return",
+        "inputs": {
+          "ip": 0.05,
+          "spot": 1.09,
+          "future_spot": 1.125,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 57
+    },
+    {
+      "code": "uip-rate-from-forecast",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Interest rate implied by UIP",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "uip-rate-from-forecast"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "The spot SEK/EUR rate is 11.3000 and its exact expected one-year spot under UIP is 11.5200. The EUR interest rate is 2.50%. Calculate the SEK interest rate implied by UIP.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.495575221238934,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.495575221238934,
+        "method": "Builder calculation: rate_from_expected_spot"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "rate_from_expected_spot",
+        "inputs": {
+          "expected_spot": 11.52,
+          "spot": 11.3,
+          "ib": 0.025,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 58
+    },
+    {
+      "code": "forecast-error",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Percentage forecast error",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "forecast-error"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "An exchange-rate model forecast 0.9250 CHF/USD for year-end; the realized rate was 0.9010. Calculate the forecast error as (forecast minus actual) divided by actual.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 2.663706992230857,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.663706992230857,
+        "method": "Builder calculation: forecast_error"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forecast_error",
+        "inputs": {
+          "forecast": 0.925,
+          "actual": 0.901
+        },
+        "edge": false
+      },
+      "id": 59
+    },
+    {
+      "code": "spot-versus-forward-forecast",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Current-spot versus forward forecast",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "spot-versus-forward-forecast"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "At the forecast date, spot USD/EUR is 1.0750 and the one-year forward is 1.0900. The realized one-year spot is 1.1000. Treat current spot and the forward as two competing forecasts. Calculate the current-spot forecast's absolute error minus the forward forecast's absolute error.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.015000000000000124,
+        "decimals": 6,
+        "unit": "USD per EUR"
+      },
+      "verification": {
+        "computed": 0.015000000000000124,
+        "method": "Builder calculation: forecast_abs_error_difference"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forecast_abs_error_difference",
+        "inputs": {
+          "spot_forecast": 1.075,
+          "forward_forecast": 1.09,
+          "actual": 1.1
+        },
+        "edge": false
+      },
+      "id": 60
+    },
+    {
+      "code": "ppp-overvaluation",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Currency overvaluation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "ppp-overvaluation"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "A PPP model estimates fair value at 7.2500 price-currency units per base-currency unit, while spot is 7.6850. Calculate spot's percentage overvaluation relative to PPP fair value.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 6.000000000000005,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 6.000000000000005,
+        "method": "Builder calculation: ppp_overvaluation"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ppp_overvaluation",
+        "inputs": {
+          "actual": 7.685,
+          "fair": 7.25
+        },
+        "edge": false
+      },
+      "id": 61
+    },
+    {
+      "code": "ppp-two-year",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Multi-year relative PPP",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "ppp-two-year"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "The spot MXN/USD rate is 17.2000. Annual inflation over the next three years is expected to be 4.50% in Mexico and 2.20% in the United States. Using exact relative PPP with constant annual rates, calculate the three-year fair-value spot rate.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 18.387582354075956,
+        "decimals": 5,
+        "unit": "MXN per USD"
+      },
+      "verification": {
+        "computed": 18.387582354075956,
+        "method": "Builder calculation: relative_ppp_exact"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "relative_ppp_exact",
+        "inputs": {
+          "spot": 17.2,
+          "infl_foreign": 0.045,
+          "infl_domestic": 0.022,
+          "years": 3
+        },
+        "edge": false
+      },
+      "id": 62
+    },
+    {
+      "code": "ppp-recover-inflation",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Recover expected inflation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "ppp-recover-inflation"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "The current CZK/EUR rate is 24.5000 and its two-year relative-PPP fair value is 25.2300. Euro-area inflation is expected to be 2.00% annually. Assuming constant annual rates and exact relative PPP, calculate expected annual Czech inflation.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.5084379878948635,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.5084379878948635,
+        "method": "Builder calculation: foreign_inflation_from_spot"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "foreign_inflation_from_spot",
+        "inputs": {
+          "future": 25.23,
+          "spot": 24.5,
+          "years": 2,
+          "infl_domestic": 0.02
+        },
+        "edge": false
+      },
+      "id": 63
+    },
+    {
+      "code": "absolute-ppp-domestic-price",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Price level implied by absolute PPP",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "absolute-ppp-domestic-price"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "A standardized basket costs JPY 68,000. The absolute-PPP exchange rate is 162.00 JPY/EUR. Calculate the basket's implied euro-area price.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 419.75308641975306,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 419.75308641975306,
+        "method": "Builder calculation: domestic_price_level"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "domestic_price_level",
+        "inputs": {
+          "price_foreign": 68000,
+          "spot": 162
+        },
+        "edge": false
+      },
+      "id": 64
+    },
+    {
+      "code": "law-one-price-gap",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Law-of-one-price gap",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "law-one-price-gap"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "An identical good costs EUR 250 in the euro area. Spot is 1.0800 USD/EUR, while the same good sells for USD 280 in the United States. Calculate the US price minus the exchange-rate-adjusted euro-area price.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 10.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 10.0,
+        "method": "Builder calculation: law_one_price_gap"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "law_one_price_gap",
+        "inputs": {
+          "foreign_market_price": 280,
+          "spot": 1.08,
+          "domestic_price": 250
+        },
+        "edge": true
+      },
+      "id": 65
+    },
+    {
+      "code": "real-rate-differential",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Real interest-rate differential",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "real-rate-differential"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "Foreign and domestic nominal rates are 6.00% and 3.50%; expected inflation rates are 4.20% and 2.10%. Using approximate Fisher relations, calculate the foreign real rate minus the domestic real rate.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.3999999999999993,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.3999999999999993,
+        "method": "Builder calculation: real_differential"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "real_differential",
+        "inputs": {
+          "nominal_foreign": 0.06,
+          "nominal_domestic": 0.035,
+          "infl_foreign": 0.042,
+          "infl_domestic": 0.021
+        },
+        "edge": false
+      },
+      "id": 66
+    },
+    {
+      "code": "parity-gap-bp",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Covered-parity deviation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "parity-gap-bp"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The spot USD/EUR rate is 1.1000 and the one-year forward is 1.1210. USD and EUR rates are 5.00% and 3.20%. Using the approximate relation, calculate the forward premium minus the interest-rate differential, in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 10.909090909090452,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 10.909090909090452,
+        "method": "Builder calculation: parity_gap"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "parity_gap",
+        "inputs": {
+          "forward": 1.121,
+          "spot": 1.1,
+          "ip": 0.05,
+          "ib": 0.032,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 67
+    },
+    {
+      "code": "inflation-diff-forward",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Inflation differential from forward premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "inflation-diff-forward"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The spot CAD/USD rate is 1.3400 and the 180-day forward is 1.3534. If relative PPP and forward-rate parity are linked, calculate the annualized inflation differential implied by the forward premium using simple annualization.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 1.9999999999999574,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.9999999999999574,
+        "method": "Builder calculation: implied_inflation_diff"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_inflation_diff",
+        "inputs": {
+          "forward": 1.3534,
+          "spot": 1.34,
+          "t": 0.5
+        },
+        "edge": false
+      },
+      "id": 68
+    },
+    {
+      "code": "linked-forward-ppp",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Forward rate from linked parity",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "linked-forward-ppp"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The spot ZAR/USD rate is 18.5000. Expected annual inflation is 5.20% in South Africa and 2.30% in the United States. If relative PPP and forward-rate parity both hold over two years, calculate the two-year forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 19.5637426196503,
+        "decimals": 5,
+        "unit": "ZAR per USD"
+      },
+      "verification": {
+        "computed": 19.5637426196503,
+        "method": "Builder calculation: linked_forward"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "linked_forward",
+        "inputs": {
+          "spot": 18.5,
+          "infl_foreign": 0.052,
+          "infl_domestic": 0.023,
+          "years": 2
+        },
+        "edge": false
+      },
+      "id": 69
+    },
+    {
+      "code": "exact-vs-approx-real",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Exact versus approximate Fisher result",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "exact-vs-approx-real"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "A nominal rate is 12.00% and expected inflation is 8.00%. Calculate the approximate real rate minus the exact real rate, in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 29.629629629630205,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 29.629629629630205,
+        "method": "Builder calculation: exact_real"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "fisher_approx_exact_gap",
+        "inputs": {
+          "nominal": 0.12,
+          "inflation": 0.08
+        },
+        "edge": false
+      },
+      "id": 70
+    },
+    {
+      "code": "carry-six-month",
+      "module": "Carry Trades",
+      "title": "Six-month carry profit",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-six-month"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow CHF 500,000 at 1.50% annualized simple interest, convert at 12.0000 NOK/CHF, invest in NOK at 4.50% annualized simple interest, and convert back after 180 days at 12.1000 NOK/CHF. Using a 0.5-year fraction, calculate the CHF profit.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3274.79338842968,
+        "decimals": 2,
+        "unit": "CHF"
+      },
+      "verification": {
+        "computed": 3274.79338842968,
+        "method": "Builder calculation: carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_profit",
+        "inputs": {
+          "borrow": 500000,
+          "spot": 12,
+          "target_rate": 0.045,
+          "funding_rate": 0.015,
+          "t": 0.5,
+          "future_spot": 12.1
+        },
+        "edge": false
+      },
+      "id": 71
+    },
+    {
+      "code": "carry-negative",
+      "module": "Carry Trades",
+      "title": "Loss despite positive carry",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-negative"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow JPY 50,000,000 at 0.50%, convert at 98.00 JPY/AUD by dividing, invest in AUD at 4.50%, and convert back after one year at 92.00 JPY/AUD. Calculate the JPY profit or loss after repayment, retaining the sign.",
+      "exhibit": null,
+      "rounding": "Round to 0 decimal places.",
+      "answer": {
+        "value": -1198979.5918367356,
+        "decimals": 0,
+        "unit": "JPY"
+      },
+      "verification": {
+        "computed": -1198979.5918367356,
+        "method": "Builder calculation: carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_profit",
+        "inputs": {
+          "borrow": 50000000,
+          "spot": 0.01020408163265306,
+          "target_rate": 0.045,
+          "funding_rate": 0.005,
+          "t": 1,
+          "future_spot": 0.010869565217391304
+        },
+        "edge": true
+      },
+      "id": 72
+    },
+    {
+      "code": "carry-max-depreciation",
+      "module": "Carry Trades",
+      "title": "Maximum target-currency depreciation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-max-depreciation"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "A one-year trade funds at 2.00% and invests at 7.00%. The initial quote is 10.0000 target-currency units per funding-currency unit. Calculate the maximum percentage increase in this quote consistent with breaking even.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.90196078431373,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.90196078431373,
+        "method": "Builder calculation: carry_max_depreciation"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_max_depreciation",
+        "inputs": {
+          "spot": 10,
+          "target_rate": 0.07,
+          "funding_rate": 0.02,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 73
+    },
+    {
+      "code": "carry-target-rate",
+      "module": "Carry Trades",
+      "title": "Required target interest rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-target-rate"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow USD 300,000, convert at 16.5000 target-currency units per USD, and expect to convert back after one year at 17.0000. The USD loan repayment will be USD 313,500. Calculate the target-currency interest rate required for exact break-even.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 7.666666666666666,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 7.666666666666666,
+        "method": "Builder calculation: carry_target_rate"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_target_rate",
+        "inputs": {
+          "ending_funding": 313500,
+          "future_spot": 17,
+          "borrow": 300000,
+          "spot": 16.5,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 74
+    },
+    {
+      "code": "carry-forward-hedged",
+      "module": "Carry Trades",
+      "title": "Forward-hedged carry result",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "carry-forward-hedged"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow EUR 1,000,000 at 3.00%, convert at 11.0000 SEK/EUR, and invest in SEK at 5.00%. A one-year forward lets the investor sell SEK at 11.213592 SEK/EUR. Calculate the hedged EUR profit after loan repayment.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02140259777661413,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 0.02140259777661413,
+        "method": "Builder calculation: carry_profit"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "carry_profit",
+        "inputs": {
+          "borrow": 1000000,
+          "spot": 11,
+          "target_rate": 0.05,
+          "funding_rate": 0.03,
+          "t": 1,
+          "future_spot": 11.213592
+        },
+        "edge": true
+      },
+      "id": 75
+    },
+    {
+      "code": "m2-reserves",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Broad money to reserves",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "m2-reserves"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Broad money M2 is LC 1,260 billion and central-bank foreign-exchange reserves are LC 315 billion at the current exchange rate. Calculate the M2-to-reserves ratio.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4.0,
+        "decimals": 2,
+        "unit": "times"
+      },
+      "verification": {
+        "computed": 4.0,
+        "method": "Builder calculation: m2_reserves"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "m2_reserves",
+        "inputs": {
+          "m2": 1260,
+          "reserves": 315
+        },
+        "edge": false
+      },
+      "id": 76
+    },
+    {
+      "code": "terms-trade",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Terms-of-trade index",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "terms-trade"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A country's export-price index is 112.0 and its import-price index is 105.0. Calculate its terms-of-trade index with 100 as the base.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 106.66666666666667,
+        "decimals": 2,
+        "unit": "index points"
+      },
+      "verification": {
+        "computed": 106.66666666666667,
+        "method": "Builder calculation: terms_trade"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "terms_trade",
+        "inputs": {
+          "export_index": 112,
+          "import_index": 105
+        },
+        "edge": false
+      },
+      "id": 77
+    },
+    {
+      "code": "money-model",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Pure monetary-model depreciation",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "money-model"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Domestic money supply grows 12.00% while foreign money supply grows 4.00%. Holding real output and money-demand conditions constant as in the pure monetary model, calculate the domestic currency's predicted depreciation against the foreign currency.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 8,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 8,
+        "method": "Builder calculation: monetary_depreciation"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "monetary_depreciation",
+        "inputs": {
+          "money_growth": 12,
+          "foreign_money_growth": 4
+        },
+        "edge": false
+      },
+      "id": 78
+    },
+    {
+      "code": "external-debt-gdp",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "External debt ratio",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "external-debt-gdp"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A country's short-term external debt is USD 135 billion and nominal GDP is USD 900 billion. Calculate short-term external debt as a percentage of GDP.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 15.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 15.0,
+        "method": "Builder calculation: debt_gdp"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "debt_gdp",
+        "inputs": {
+          "debt": 135,
+          "gdp": 900
+        },
+        "edge": false
+      },
+      "id": 79
+    },
+    {
+      "code": "current-account-gdp",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Current-account ratio",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "current-account-gdp"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A country records a current-account balance of -LC 84 billion and nominal GDP of LC 2,400 billion. Calculate the current-account balance as a percentage of GDP, retaining the sign.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -3.5000000000000004,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": -3.5000000000000004,
+        "method": "Builder calculation: current_account_gdp"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "current_account_gdp",
+        "inputs": {
+          "current_account": -84,
+          "gdp": 2400
+        },
+        "edge": false
+      },
+      "id": 80
+    },
+    {
+      "code": "spot-reconstruct-offer",
+      "module": "Spot Quote Mechanics",
+      "title": "Reconstruct an original two-way spread",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "spot-reconstruct-offer"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "The reciprocal GBP/NZD quote is 0.486900-0.487614. Invert both executable sides to obtain the original NZD/GBP quote, then calculate its bid-offer spread in pips using a 10,000-point scale. Report only the spread.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.073382008897198,
+        "decimals": 2,
+        "unit": "pips"
+      },
+      "verification": {
+        "computed": 30.073382008897198,
+        "method": "Builder calculation: reciprocal_spread_pips"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "reciprocal_spread_pips",
+        "inputs": {
+          "recip_bid": 0.4869,
+          "recip_offer": 0.487614,
+          "scale": 10000
+        },
+        "edge": true
+      },
+      "id": 81
+    },
+    {
+      "code": "spot-dealer-markup",
+      "module": "Spot Quote Mechanics",
+      "title": "Markup from a reciprocal client quote",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "spot-dealer-markup"
+      ],
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "The interbank USD/EUR offer is 1.0764. A dealer quotes a client a bid of 0.928160 on the reciprocal EUR/USD pair. The client uses USD to buy EUR 3,750,000, so the reciprocal bid determines the client's USD/EUR offer. Calculate the dealer's incremental USD receipts relative to the interbank offer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3751.6807446988378,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 3751.6807446988378,
+        "method": "Builder calculation: markup_from_recip_bid"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "markup_from_recip_bid",
+        "inputs": {
+          "recip_bid": 0.92816,
+          "interbank_offer": 1.0764,
+          "base": 3750000
+        },
+        "edge": true
+      },
+      "id": 82
+    },
+    {
+      "code": "triangle-reverse-route",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Reverse triangular route",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "triangle-reverse-route"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "Start with JPY 120,000,000. Buy USD at 149.30 JPY/USD, buy CHF at 1.1090 USD/CHF, and sell CHF for JPY at 165.70 JPY/CHF. Calculate the terminal profit in JPY.",
+      "exhibit": null,
+      "rounding": "Round to 0 decimal places.",
+      "answer": {
+        "value": 91536.27659465373,
+        "decimals": 0,
+        "unit": "JPY"
+      },
+      "verification": {
+        "computed": 91536.27659465373,
+        "method": "Builder calculation: triangle_profit"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "triangle_profit",
+        "inputs": {
+          "start": 120000000,
+          "legs": [
+            [
+              "div",
+              149.3
+            ],
+            [
+              "div",
+              1.109
+            ],
+            [
+              "mul",
+              165.7
+            ]
+          ]
+        },
+        "edge": false
+      },
+      "id": 83
+    },
+    {
+      "code": "triangle-four-step-return",
+      "module": "Cross Rates and Triangular Arbitrage",
+      "title": "Cross-market arbitrage return",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "triangle-four-step-return"
+      ],
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "Start with GBP 2,000,000. Sell GBP for EUR at 1.1660 EUR/GBP, sell EUR for CHF at 0.9485 CHF/EUR, sell CHF for USD at 1.1210 USD/CHF, and buy GBP at 1.2380 USD/GBP. Calculate the percentage return on starting GBP.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 0.14305904684975976,
+        "decimals": 4,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.14305904684975976,
+        "method": "Builder calculation: triangle_return"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "triangle_return",
+        "inputs": {
+          "start": 2000000,
+          "legs": [
+            [
+              "mul",
+              1.166
+            ],
+            [
+              "mul",
+              0.9485
+            ],
+            [
+              "mul",
+              1.121
+            ],
+            [
+              "div",
+              1.238
+            ]
+          ]
+        },
+        "edge": false
+      },
+      "id": 84
+    },
+    {
+      "code": "cirp-reverse-spot",
+      "module": "Covered Interest Rate Parity",
+      "title": "Recover spot from the forward",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "cirp-reverse-spot"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "A 210-day SEK/EUR forward is 11.3650. Annualized simple SEK and EUR rates are 4.10% and 2.80%, using a 360-day basis. Under covered interest parity, calculate the current spot SEK/EUR rate.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 11.280828517945798,
+        "decimals": 6,
+        "unit": "SEK per EUR"
+      },
+      "verification": {
+        "computed": 11.280828517945798,
+        "method": "Builder calculation: cirp_forward"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "stored_spot_reverse_cirp",
+        "inputs": {
+          "spot": 11.280828517945798,
+          "ip": 0.041,
+          "ib": 0.028,
+          "t": 0.5833333333333334,
+          "forward": 11.365
+        },
+        "edge": true
+      },
+      "id": 85
+    },
+    {
+      "code": "cirp-arb-profit-large",
+      "module": "Covered Interest Rate Parity",
+      "title": "Covered arbitrage with a nonstandard tenor",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "cirp-arb-profit-large"
+      ],
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "The spot PLN/USD rate is 4.0200. The 150-day annualized simple PLN and USD rates are 6.20% and 4.40% on a 360-day basis. A bank quotes a 150-day forward of 4.0750 PLN/USD. Borrow PLN 8,000,000, buy and invest USD, then sell the USD proceeds forward. Calculate the locked PLN profit after repaying the PLN loan.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 51459.3698175801,
+        "decimals": 2,
+        "unit": "PLN"
+      },
+      "verification": {
+        "computed": 51459.3698175801,
+        "method": "Builder calculation: cash_carry_profit"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "cash_carry_profit",
+        "inputs": {
+          "price_borrow": 8000000,
+          "spot": 4.02,
+          "ib": 0.044,
+          "ip": 0.062,
+          "t": 0.4166666666666667,
+          "market_forward": 4.075
+        },
+        "edge": false
+      },
+      "id": 86
+    },
+    {
+      "code": "two-stage-broken-outright",
+      "module": "Forward Points and Broken Dates",
+      "title": "Broken-date outright with JPY scaling",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "two-stage-broken-outright"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "The spot JPY/EUR rate is 161.25. The 120-day and 180-day forward points are -48 and -81 on a 100-point-per-unit JPY scale. Using linear interpolation, calculate the 157-day outright forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 160.5665,
+        "decimals": 4,
+        "unit": "JPY per EUR"
+      },
+      "verification": {
+        "computed": 160.5665,
+        "method": "Builder calculation: broken_outright"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "broken_outright",
+        "inputs": {
+          "spot": 161.25,
+          "near": -48,
+          "far": -81,
+          "near_days": 120,
+          "far_days": 180,
+          "days": 157,
+          "scale": 100
+        },
+        "edge": true
+      },
+      "id": 87
+    },
+    {
+      "code": "reverse-interpolation-dense",
+      "module": "Forward Points and Broken Dates",
+      "title": "Reverse broken-date interpolation",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-interpolation-dense"
+      ],
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "A 64-day USD/CHF forward is 1.127260 and spot is 1.126000. The 30-day forward points are 4 on a 10,000-point scale. Assuming linear interpolation between 30 and 90 days, calculate the 90-day forward points.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 19.17647058823598,
+        "decimals": 2,
+        "unit": "points"
+      },
+      "verification": {
+        "computed": 19.17647058823598,
+        "method": "Builder calculation: far_points_from_broken"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "far_points_from_broken",
+        "inputs": {
+          "outright": 1.12726,
+          "spot": 1.126,
+          "scale": 10000,
+          "near": 4,
+          "near_days": 30,
+          "far_days": 90,
+          "days": 64
+        },
+        "edge": false
+      },
+      "id": 88
+    },
+    {
+      "code": "mtm-broken-date-long",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Broken-date mark-to-market",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "mtm-broken-date-long"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A long GBP forward has GBP 2,500,000 notional and an original rate of 1.2550 USD/GBP. There are 73 days to settlement. Spot bid is 1.2700; 60-day and 90-day bid forward points are 20 and 41 on a 10,000-point scale. Linearly interpolate the points and discount the resulting USD cash flow at 5.20% simple interest on a 360-day basis. Calculate today's USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 44307.798876293535,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 44307.798876293535,
+        "method": "Builder calculation: mtm_long_allin"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "mtm_long_allin",
+        "inputs": {
+          "notional": 2500000,
+          "original": 1.255,
+          "spot_bid": 1.27,
+          "points_bid": 29.1,
+          "scale": 10000,
+          "discount_rate": 0.052,
+          "t": 0.20277777777777778
+        },
+        "edge": false
+      },
+      "id": 89
+    },
+    {
+      "code": "mtm-broken-date-short",
+      "module": "Forward Contract Mark-to-Market",
+      "title": "Broken-date short-forward valuation",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "mtm-broken-date-short"
+      ],
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A short EUR forward has EUR 1,800,000 notional and an original rate of 1.0750 USD/EUR. There are 110 days remaining. Spot offer is 1.0610; 90-day and 180-day offer points are 36 and 95 on a 10,000-point scale. Interpolate the points linearly and discount the USD cash flow at 4.70% simple interest on a 360-day basis. Calculate today's signed USD value.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 16128.378563408887,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 16128.378563408887,
+        "method": "Builder calculation: mtm_short_allin"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "mtm_short_allin",
+        "inputs": {
+          "notional": 1800000,
+          "original": 1.075,
+          "spot_offer": 1.061,
+          "points_offer": 49.111111111111114,
+          "scale": 10000,
+          "discount_rate": 0.047,
+          "t": 0.3055555555555556
+        },
+        "edge": false
+      },
+      "id": 90
+    },
+    {
+      "code": "uip-multiyear-exact",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Linked two-year UIP forecast",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "uip-multiyear-exact"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "The current NZD/AUD rate is 1.0700. For each of the next two years, NZD and AUD interest rates are expected to remain 5.60% and 4.10%. Assuming exact UIP holds each year, calculate the expected spot rate in two years.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 1.1010578943434464,
+        "decimals": 6,
+        "unit": "NZD per AUD"
+      },
+      "verification": {
+        "computed": 1.1010578943434464,
+        "method": "Builder calculation: uip_expected_spot_exact"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "uip_expected_spot_exact",
+        "inputs": {
+          "spot": 1.07,
+          "ip": 0.11513600000000013,
+          "ib": 0.0836809999999999,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 91
+    },
+    {
+      "code": "uip-return-gap",
+      "module": "Uncovered Interest Parity and Forecasts",
+      "title": "Return after an exchange-rate surprise",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "uip-return-gap"
+      ],
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "A GBP investor can earn 4.20% in GBP or convert at 1.2600 USD/GBP, earn 5.10% in USD, and convert back one year later at 1.3000 USD/GBP. Calculate the USD strategy's GBP return minus the domestic GBP return, in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": -233.38461538461496,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": -233.38461538461496,
+        "method": "Builder calculation: unhedged_price_return"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "unhedged_price_return_gap",
+        "inputs": {
+          "ip": 0.051,
+          "spot": 1.26,
+          "future_spot": 1.3,
+          "t": 1,
+          "domestic_return": 0.042
+        },
+        "edge": false
+      },
+      "id": 92
+    },
+    {
+      "code": "ppp-reverse-base-year",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "Reverse a PPP path",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "ppp-reverse-base-year"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "The current HUF/EUR rate is 392.00. Over two years, Hungarian inflation is expected at 5.00% annually and euro-area inflation at 2.00% annually. A separate valuation model says the current currency is 6.00% overvalued relative to its current PPP fair value. First recover current PPP fair value, then project it for two years using exact relative PPP. Report the two-year PPP fair-value rate.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 391.8848338447477,
+        "decimals": 4,
+        "unit": "HUF per EUR"
+      },
+      "verification": {
+        "computed": 391.8848338447477,
+        "method": "Builder calculation: relative_ppp_exact"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "relative_ppp_exact",
+        "inputs": {
+          "spot": 369.811320754717,
+          "infl_foreign": 0.05,
+          "infl_domestic": 0.02,
+          "years": 2
+        },
+        "edge": false
+      },
+      "id": 93
+    },
+    {
+      "code": "ppp-comparison-gap",
+      "module": "Purchasing Power Parity and Fair Value",
+      "title": "PPP forecast comparison",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "ppp-comparison-gap"
+      ],
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "The current BRL/USD rate is 5.0000. Brazil and US annual inflation are expected at 5.00% and 2.00% for two years. A market strategist forecasts 5.4200. Calculate the strategist forecast minus the exact relative-PPP forecast, in BRL per USD.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 0.12155709342560517,
+        "decimals": 6,
+        "unit": "BRL per USD"
+      },
+      "verification": {
+        "computed": 0.12155709342560517,
+        "method": "Builder calculation: relative_ppp_exact"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "ppp_forecast_gap",
+        "inputs": {
+          "spot": 5,
+          "infl_foreign": 0.05,
+          "infl_domestic": 0.02,
+          "years": 2,
+          "strategist": 5.42
+        },
+        "edge": false
+      },
+      "id": 94
+    },
+    {
+      "code": "linked-parity-three-year",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Three-year linked parity chain",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "linked-parity-three-year"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The spot INR/USD rate is 83.0000. Expected annual inflation is 5.00% in India and 2.00% in the United States for three years. Domestic US nominal rates are expected at 3.50%, and real-rate parity holds. Using approximate Fisher relations to infer the Indian nominal rate, then annual compounding in covered parity over three years, calculate the three-year forward rate.",
+      "exhibit": null,
+      "rounding": "Round to 5 decimal places.",
+      "answer": {
+        "value": 90.42861230590336,
+        "decimals": 5,
+        "unit": "INR per USD"
+      },
+      "verification": {
+        "computed": 90.42861230590336,
+        "method": "Builder calculation: cirp_forward_compound"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "cirp_forward_compound",
+        "inputs": {
+          "spot": 83,
+          "ip": 0.065,
+          "ib": 0.035,
+          "years": 3
+        },
+        "edge": false
+      },
+      "id": 95
+    },
+    {
+      "code": "reverse-linked-inflation",
+      "module": "Fisher Relations and Linked Parity Conditions",
+      "title": "Recover inflation from a parity-consistent forward",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reverse-linked-inflation"
+      ],
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "The spot TRY/EUR rate is 34.0000 and the two-year forward is 41.0000. Euro-area inflation is expected at 2.00% annually. If exact relative PPP holds over the full two years, calculate the constant annual Turkish inflation rate.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 12.008928215566804,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 12.008928215566804,
+        "method": "Builder calculation: foreign_inflation_from_spot"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "foreign_inflation_from_spot",
+        "inputs": {
+          "future": 41,
+          "spot": 34,
+          "years": 2,
+          "infl_domestic": 0.02
+        },
+        "edge": false
+      },
+      "id": 96
+    },
+    {
+      "code": "carry-two-period",
+      "module": "Carry Trades",
+      "title": "Two-period carry trade",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "carry-two-period"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "Borrow USD 750,000 for two years at 4.00% annually, convert at 20.0000 target-currency units per USD, and invest at 8.00% annually. Convert the accumulated target currency back after two years at 21.5000 per USD. Calculate the USD profit after both investments and the loan compound annually.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2567.4418604649836,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 2567.4418604649836,
+        "method": "Builder calculation: carry_profit"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "carry_profit",
+        "inputs": {
+          "borrow": 750000,
+          "spot": 20,
+          "target_rate": 0.08320000000000005,
+          "funding_rate": 0.04080000000000006,
+          "t": 2,
+          "future_spot": 21.5
+        },
+        "edge": false
+      },
+      "id": 97
+    },
+    {
+      "code": "carry-reverse-breakeven",
+      "module": "Carry Trades",
+      "title": "Recover the future spot from target profit",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "carry-reverse-breakeven"
+      ],
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "A trader borrows EUR 2,000,000 at 2.00%, converts at 25.0000 target-currency units per EUR, and invests for one year at 7.00%. The desired net profit after repaying the EUR loan is EUR 60,000. Calculate the required ending spot rate in target-currency units per EUR.",
+      "exhibit": null,
+      "rounding": "Round to 6 decimal places.",
+      "answer": {
+        "value": 25.476190476190474,
+        "decimals": 6,
+        "unit": "target per EUR"
+      },
+      "verification": {
+        "computed": 25.476190476190474,
+        "method": "Builder calculation: carry_required_spot"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "carry_required_spot",
+        "inputs": {
+          "borrow": 2000000,
+          "spot": 25,
+          "target_rate": 0.07,
+          "funding_rate": 0.02,
+          "desired_profit": 60000,
+          "t": 1
+        },
+        "edge": false
+      },
+      "id": 98
+    },
+    {
+      "code": "reserve-decline",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Reserve-loss warning metric",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "reserve-decline"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Official reserves fall from USD 180 billion to USD 126 billion while monthly imports rise from USD 18 billion to USD 21 billion. Calculate the decline in months of import cover, defined as beginning cover minus ending cover.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 4.0,
+        "decimals": 3,
+        "unit": "months"
+      },
+      "verification": {
+        "computed": 4.0,
+        "method": "Builder calculation: reserve_months"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "reserve_cover_decline",
+        "inputs": {
+          "reserves": 180,
+          "annual_imports": 216,
+          "ending_reserves": 126,
+          "ending_monthly_imports": 21
+        },
+        "edge": false
+      },
+      "id": 99
+    },
+    {
+      "code": "m2-reserve-deterioration",
+      "module": "External Flows, Policy, and Crisis Metrics",
+      "title": "Deterioration in the M2-to-reserves ratio",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "m2-reserve-deterioration"
+      ],
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Broad money M2 rises from LC 900 billion to LC 1,080 billion while foreign-exchange reserves, measured in local currency, fall from LC 300 billion to LC 216 billion. Calculate the increase in the M2-to-reserves ratio, defined as ending ratio minus beginning ratio.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2.0,
+        "decimals": 2,
+        "unit": "times"
+      },
+      "verification": {
+        "computed": 2.0,
+        "method": "Builder calculation: m2_reserve_ratio_increase"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "m2_reserve_ratio_increase",
+        "inputs": {
+          "beginning_m2": 900,
+          "ending_m2": 1080,
+          "beginning_reserves": 300,
+          "ending_reserves": 216
+        },
+        "edge": true
+      },
+      "id": 100
+    }
+  ]
+}

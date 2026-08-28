@@ -1,0 +1,431 @@
+{
+  "title": "Economics LM1 - Currency Exchange Rates Concept Companion",
+  "subtitle": "Original conceptual practice | Currency Exchange Rates: Understanding Equilibrium Value",
+  "disclaimer": "Not official CFA Institute material. Questions are original and source-locked.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 ECON.pdf",
+    "module": "Learning Module 1: Currency Exchange Rates: Understanding Equilibrium Value, printed pp. 3-80, PDF pp. 9-86"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "title": "Quote convention",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A quote of USD/EUR = 1.0900 means:",
+      "options": [
+        "one euro costs 1.0900 US dollars.",
+        "one US dollar costs 1.0900 euros.",
+        "the euro is the price currency."
+      ],
+      "answer_index": 0,
+      "rationale": "The price currency is in the numerator and the base currency is in the denominator."
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "title": "Bid and offer",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "A client buying the base currency from a dealer transacts at the:",
+      "options": [
+        "bid.",
+        "offer.",
+        "midpoint by convention."
+      ],
+      "answer_index": 1,
+      "rationale": "The dealer sells the base currency at the offer."
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "title": "Forward premium",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "For a price/base quote, a positive forward-point quotation means the base currency trades:",
+      "options": [
+        "at a forward discount.",
+        "at spot with no carry.",
+        "at a forward premium."
+      ],
+      "answer_index": 2,
+      "rationale": "Positive points put the outright forward above spot."
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "title": "CIRP",
+      "source_ref": "LM1 printed pp. 13-16 and 22-25, PDF pp. 19-22 and 28-31",
+      "stem": "Covered interest rate parity is enforced most directly by:",
+      "options": [
+        "arbitrage using spot, borrowing/lending, and a forward hedge.",
+        "a long-run goods-market adjustment only.",
+        "central-bank intervention in every currency pair."
+      ],
+      "answer_index": 0,
+      "rationale": "CIRP is a no-arbitrage relation based on tradable financial positions."
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "title": "Absolute PPP",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "Absolute purchasing power parity compares:",
+      "options": [
+        "only nominal interest rates.",
+        "the prices of an identical basket across countries.",
+        "the balance on the capital account."
+      ],
+      "answer_index": 1,
+      "rationale": "Absolute PPP is a price-level comparison for the same basket."
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "title": "Balance of payments",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Ignoring statistical discrepancies, a current-account deficit must be offset by:",
+      "options": [
+        "another current-account deficit.",
+        "an identical fall in nominal GDP.",
+        "a capital-account surplus."
+      ],
+      "answer_index": 2,
+      "rationale": "The current and capital accounts sum to zero under the module's accounting identity."
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "title": "Carry trade",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "A conventional carry trade finances a position in a currency with:",
+      "options": [
+        "a lower interest rate and invests in one with a higher rate.",
+        "a higher interest rate and invests in one with a lower rate.",
+        "identical rates and no exchange-rate exposure."
+      ],
+      "answer_index": 0,
+      "rationale": "Positive carry comes from borrowing low and investing high, while retaining currency risk."
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "title": "UIP",
+      "source_ref": "LM1 printed pp. 21-28, PDF pp. 27-34",
+      "stem": "Unlike CIRP, uncovered interest parity leaves the investor exposed to:",
+      "options": [
+        "a contractually fixed forward rate.",
+        "the future spot exchange rate.",
+        "no exchange-rate movement."
+      ],
+      "answer_index": 1,
+      "rationale": "UIP concerns an unhedged foreign investment."
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "title": "Pass-through",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Incomplete exchange-rate pass-through means a 1% depreciation generally produces:",
+      "options": [
+        "exactly a 1% rise by identity.",
+        "a fall in import prices of more than 1%.",
+        "less than a 1% rise in import prices."
+      ],
+      "answer_index": 2,
+      "rationale": "The source notes that pricing behavior and margins can make pass-through incomplete."
+    },
+    {
+      "id": 10,
+      "difficulty": "CFA-style exam level",
+      "title": "Reciprocal spreads",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "When a two-way exchange-rate quote is inverted, the reciprocal bid equals:",
+      "options": [
+        "one divided by the original offer.",
+        "one divided by the original bid.",
+        "the reciprocal of the midpoint only."
+      ],
+      "answer_index": 0,
+      "rationale": "Inversion reverses the sides: reciprocal bid is 1/original offer."
+    },
+    {
+      "id": 11,
+      "difficulty": "CFA-style exam level",
+      "title": "Triangular arbitrage",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "A direct cross rate outside the executable synthetic bid-offer range permits:",
+      "options": [
+        "only an unhedged UIP position.",
+        "a closed sequence of currency trades with a locked profit before other costs.",
+        "a PPP adjustment that may take years."
+      ],
+      "answer_index": 1,
+      "rationale": "Executable inconsistencies among three exchange rates create triangular arbitrage."
+    },
+    {
+      "id": 12,
+      "difficulty": "CFA-style exam level",
+      "title": "Broken-date forwards",
+      "source_ref": "LM1 printed pp. 13-16, PDF pp. 19-22",
+      "stem": "When interpolating a broken-date forward from quoted forward points, the module's convention is to:",
+      "options": [
+        "annualize each point quotation before interpolation.",
+        "interpolate reciprocal outright rates only.",
+        "linearly interpolate the points between adjacent standard maturities."
+      ],
+      "answer_index": 2,
+      "rationale": "Forward points are term amounts and are interpolated directly."
+    },
+    {
+      "id": 13,
+      "difficulty": "CFA-style exam level",
+      "title": "Forward valuation",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "To value a long base-currency forward before maturity, the offsetting transaction is normally:",
+      "options": [
+        "a sale of the base currency at the current forward bid.",
+        "a purchase of the base currency at the current forward offer.",
+        "a spot sale with no maturity matching."
+      ],
+      "answer_index": 0,
+      "rationale": "A long forward is closed by selling the same base amount for the same settlement date."
+    },
+    {
+      "id": 14,
+      "difficulty": "CFA-style exam level",
+      "title": "Bid-offer spread drivers",
+      "source_ref": "LM1 printed pp. 4-8, PDF pp. 10-14",
+      "stem": "Which combination is most likely to widen a client's FX bid-offer spread?",
+      "options": [
+        "A major liquid pair during the London-New York overlap and a routine institutional size",
+        "A less liquid currency pair, a larger trade, and elevated market volatility",
+        "Lower market volatility and a strong repeat-client relationship"
+      ],
+      "answer_index": 1,
+      "rationale": "Lower liquidity, harder-to-offset size, and higher volatility all tend to widen the quoted spread."
+    },
+    {
+      "id": 15,
+      "difficulty": "CFA-style exam level",
+      "title": "Relative PPP",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "If foreign inflation exceeds domestic inflation, relative PPP predicts that a foreign/domestic quote will generally:",
+      "options": [
+        "decrease as the foreign currency gains value.",
+        "remain unchanged regardless of inflation.",
+        "increase as the foreign currency loses value."
+      ],
+      "answer_index": 2,
+      "rationale": "Higher foreign inflation implies depreciation of the foreign price currency in this quote orientation."
+    },
+    {
+      "id": 16,
+      "difficulty": "CFA-style exam level",
+      "title": "Fisher relation",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "Under the approximate Fisher relation, a nominal rate is decomposed into:",
+      "options": [
+        "a real rate plus expected inflation.",
+        "a forward premium plus a current-account balance.",
+        "a spot rate minus realized inflation."
+      ],
+      "answer_index": 0,
+      "rationale": "The approximate Fisher equation is nominal rate = real rate + expected inflation."
+    },
+    {
+      "id": 17,
+      "difficulty": "CFA-style exam level",
+      "title": "Parity links",
+      "source_ref": "LM1 printed pp. 32-37, PDF pp. 38-43",
+      "stem": "If CIRP, UIP, and expected exchange-rate changes are mutually consistent, the forward rate is best interpreted as:",
+      "options": [
+        "a guaranteed future spot rate in the cash market.",
+        "an unbiased expected future spot rate under the parity assumptions, not a guaranteed realization.",
+        "independent of both countries' interest rates."
+      ],
+      "answer_index": 1,
+      "rationale": "The parity chain equates expected depreciation and forward premium under its assumptions."
+    },
+    {
+      "id": 18,
+      "difficulty": "CFA-style exam level",
+      "title": "Carry-trade risk",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "A high-yield target currency can still produce a carry-trade loss when it:",
+      "options": [
+        "appreciates modestly against the funding currency.",
+        "is sold forward at a CIRP-consistent rate.",
+        "depreciates enough against the funding currency."
+      ],
+      "answer_index": 2,
+      "rationale": "Adverse spot movement can exceed the interest-rate advantage."
+    },
+    {
+      "id": 19,
+      "difficulty": "CFA-style exam level",
+      "title": "Capital flows",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A country with persistent current-account deficits is most dependent on:",
+      "options": [
+        "continued net capital inflows or reserve financing.",
+        "a permanently rising terms of trade by accounting identity.",
+        "zero foreign ownership of domestic assets."
+      ],
+      "answer_index": 0,
+      "rationale": "The external deficit must be financed through the capital account or reserves."
+    },
+    {
+      "id": 20,
+      "difficulty": "CFA-style exam level",
+      "title": "Monetary model",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "In the pure monetary model, faster domestic money growth, other things equal, most directly implies:",
+      "options": [
+        "a permanent real appreciation with unchanged prices.",
+        "domestic price growth and currency depreciation under PPP.",
+        "no exchange-rate effect."
+      ],
+      "answer_index": 1,
+      "rationale": "The pure monetary model links relative money supplies to prices and the exchange rate."
+    },
+    {
+      "id": 21,
+      "difficulty": "CFA-style exam level",
+      "title": "Fiscal-monetary mix",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "An expansionary fiscal policy combined with tight monetary policy is most likely to create:",
+      "options": [
+        "certain depreciation regardless of capital mobility.",
+        "no effect on the currency or interest rates.",
+        "currency appreciation pressure through higher rates and capital inflows."
+      ],
+      "answer_index": 2,
+      "rationale": "The source links the policy mix to higher interest rates and capital inflows, subject to context."
+    },
+    {
+      "id": 22,
+      "difficulty": "CFA-style exam level",
+      "title": "Intervention",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Sterilized foreign-exchange intervention differs from unsterilized intervention because it:",
+      "options": [
+        "offsets the domestic monetary-base effect with a domestic asset transaction.",
+        "must permanently change the money supply.",
+        "eliminates the need for foreign reserves."
+      ],
+      "answer_index": 0,
+      "rationale": "Sterilization neutralizes the intervention's monetary-base impact."
+    },
+    {
+      "id": 23,
+      "difficulty": "CFA-style exam level",
+      "title": "Capital controls",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Capital controls are most accurately described as:",
+      "options": [
+        "a guarantee of long-run currency fair value.",
+        "measures that restrict cross-border financial flows but can create distortions and evasion incentives.",
+        "the same mechanism as triangular arbitrage."
+      ],
+      "answer_index": 1,
+      "rationale": "The module discusses both their flow-management purpose and their costs."
+    },
+    {
+      "id": 24,
+      "difficulty": "CFA-style exam level",
+      "title": "Crisis warning",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "Which development is the clearest deterioration in external liquidity?",
+      "options": [
+        "rising reserves and a narrowing current-account deficit.",
+        "lower M2 relative to reserves with stable debt.",
+        "falling reserve import cover while short-term external debt rises."
+      ],
+      "answer_index": 2,
+      "rationale": "Less reserve cover and more near-term foreign-currency debt weaken crisis resilience."
+    },
+    {
+      "id": 25,
+      "difficulty": "Very difficult",
+      "title": "Quote-side arbitrage",
+      "source_ref": "LM1 printed pp. 8-12, PDF pp. 14-18",
+      "stem": "A triangular-arbitrage test must use:",
+      "options": [
+        "executable bids and offers for each direction of trade.",
+        "midpoints for all legs because spreads cancel.",
+        "only closing prices from the prior day."
+      ],
+      "answer_index": 0,
+      "rationale": "A supposed profit based on non-executable midpoints is not locked."
+    },
+    {
+      "id": 26,
+      "difficulty": "Very difficult",
+      "title": "Forward MTM currency",
+      "source_ref": "LM1 printed pp. 16-20, PDF pp. 22-26",
+      "stem": "A forward stated as a price-currency notional should be valued by first:",
+      "options": [
+        "treating the price notional as though it were the base notional.",
+        "recovering the corresponding base-currency amount at the original contractual rate.",
+        "discounting the price notional without an offsetting contract."
+      ],
+      "answer_index": 1,
+      "rationale": "The offsetting forward must match the contract's base-currency amount."
+    },
+    {
+      "id": 27,
+      "difficulty": "Very difficult",
+      "title": "PPP horizon",
+      "source_ref": "LM1 printed pp. 29-32, PDF pp. 35-38",
+      "stem": "PPP-based valuation is generally more defensible as:",
+      "options": [
+        "a guaranteed one-day trading rule.",
+        "a replacement for executable bid-offer quotes.",
+        "a long-run anchor than a precise short-run timing model."
+      ],
+      "answer_index": 2,
+      "rationale": "Goods-market adjustment and measurement frictions weaken short-horizon PPP forecasting."
+    },
+    {
+      "id": 28,
+      "difficulty": "Very difficult",
+      "title": "Carry and CIRP",
+      "source_ref": "LM1 printed pp. 37-40, PDF pp. 43-46",
+      "stem": "If a carry trade is fully hedged at a forward rate exactly satisfying CIRP, its excess return before costs is expected to be:",
+      "options": [
+        "zero after financing is included.",
+        "the full nominal interest differential.",
+        "unbounded because the spot rate is irrelevant."
+      ],
+      "answer_index": 0,
+      "rationale": "CIRP makes the covered returns equal; transaction costs would generally reduce the outcome."
+    },
+    {
+      "id": 29,
+      "difficulty": "Very difficult",
+      "title": "Crisis regime",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "A fixed or tightly managed exchange rate is most vulnerable when:",
+      "options": [
+        "reserves are rising and monetary growth is restrained.",
+        "reserves are falling, domestic credit is expanding, and the currency is overvalued.",
+        "the current account improves while external debt falls."
+      ],
+      "answer_index": 1,
+      "rationale": "The combination signals pressure on the peg and reduced capacity to defend it."
+    },
+    {
+      "id": 30,
+      "difficulty": "Very difficult",
+      "title": "Policy constraint",
+      "source_ref": "LM1 printed pp. 40-63, PDF pp. 46-69",
+      "stem": "With high capital mobility and a fixed exchange rate, independent monetary policy is constrained because:",
+      "options": [
+        "PPP prevents all capital flows.",
+        "forward markets cease to exist.",
+        "interest-rate divergence triggers capital flows that pressure the peg."
+      ],
+      "answer_index": 2,
+      "rationale": "The policy trilemma limits simultaneous exchange-rate fixing, capital mobility, and monetary autonomy."
+    }
+  ]
+}

@@ -1,0 +1,2481 @@
+{
+  "title": "Fixed Income LM5 - Credit Default Swaps Numerical Workbook",
+  "subtitle": "Original numerical practice | Credit Default Swaps",
+  "disclaimer": "Not official CFA Institute material. Questions are original and numerically validated.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 5: Credit Default Swaps, printed pp. 275-308, PDF pp. 283-316"
+  },
+  "submodules": [
+    "Contract Cash Flows and Settlement",
+    "Index CDS Exposures",
+    "Hazard Rates, Survival, and Expected Loss",
+    "CDS Spreads, Upfront Premiums, and Prices",
+    "Mark-to-Market and Monetizing Positions",
+    "Credit-Curve, Basis, and Relative-Value Trades"
+  ],
+  "coverage": [
+    {
+      "id": "annual-standard-coupon",
+      "topic": "Annual CDS coupon",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": false
+    },
+    {
+      "id": "loss-given-default",
+      "topic": "Loss given default",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": false
+    },
+    {
+      "id": "cash-settlement-payout",
+      "topic": "Cash-settlement payout",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": false
+    },
+    {
+      "id": "index-equal-weight",
+      "topic": "Equal index weight",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-name-notional",
+      "topic": "Notional per index name",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-remaining-one-default",
+      "topic": "Remaining index notional",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "one-period-fair-spread",
+      "topic": "One-period CDS spread",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "one-period-survival",
+      "topic": "One-period survival probability",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "one-period-expected-loss",
+      "topic": "Expected credit loss",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "upfront-premium-basic",
+      "topic": "Approximate upfront premium",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "cds-price-basic",
+      "topic": "CDS price from upfront premium",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "spread-from-upfront-basic",
+      "topic": "Spread from an upfront premium",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "buyer-profit-widening",
+      "topic": "Protection buyer gain",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "seller-profit-narrowing",
+      "topic": "Protection seller gain",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "cds-price-change",
+      "topic": "Approximate CDS price change",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "bond-spread-over-reference",
+      "topic": "Bond credit spread",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "cds-bond-basis",
+      "topic": "CDS-bond basis",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "credit-curve-slope",
+      "topic": "Credit-curve slope",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "ctd-recovery-rate",
+      "topic": "Cheapest-to-deliver recovery rate",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": true
+    },
+    {
+      "id": "cash-settlement-total",
+      "topic": "Combined cash-settlement proceeds",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": true
+    },
+    {
+      "id": "cash-physical-advantage",
+      "topic": "Cash versus physical settlement advantage",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": true
+    },
+    {
+      "id": "auction-payout",
+      "topic": "Auction-based settlement",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": false
+    },
+    {
+      "id": "combined-bond-cds-recovery",
+      "topic": "Partially hedged recovery",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": false
+    },
+    {
+      "id": "index-net-name-exposure",
+      "topic": "Net constituent exposure",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-percent-hedged",
+      "topic": "Percentage of constituent hedged",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-default-payout",
+      "topic": "Index payout for one default",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-three-defaults",
+      "topic": "Notional after multiple defaults",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-coupon-after-defaults",
+      "topic": "Coupon on reduced index notional",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "multi-year-survival",
+      "topic": "Cumulative survival probability",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "multi-year-default",
+      "topic": "Cumulative probability of default",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "third-year-unconditional-default",
+      "topic": "Unconditional Year 3 default probability",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "discounted-expected-loss",
+      "topic": "Present value of expected loss",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "three-year-cva",
+      "topic": "Three-year credit valuation adjustment",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "dollar-upfront",
+      "topic": "Dollar upfront payment",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": true
+    },
+    {
+      "id": "negative-upfront-price",
+      "topic": "Price above par",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": true
+    },
+    {
+      "id": "recover-duration",
+      "topic": "Duration implied by upfront premium",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "recover-fixed-coupon",
+      "topic": "Recover the standardized coupon",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "pd-from-market-spread",
+      "topic": "Default probability from spread",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "buyer-loss-narrowing",
+      "topic": "Protection buyer loss",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": true
+    },
+    {
+      "id": "notional-from-profit",
+      "topic": "Recover CDS notional",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "duration-from-profit",
+      "topic": "Recover CDS duration",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "ending-spread-from-pnl",
+      "topic": "Recover ending spread",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "long-short-credit-pnl",
+      "topic": "Long/short CDS profit",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "basis-convergence-return",
+      "topic": "Basis-trade convergence return",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "basis-convergence-dollar",
+      "topic": "Dollar basis-trade profit",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "relative-spread-widening",
+      "topic": "Long/short spread differential",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "curve-steepening",
+      "topic": "Credit-curve steepening",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "curve-trade-pnl",
+      "topic": "Duration-weighted curve-trade profit",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "settlement-seniority-selection",
+      "topic": "Settlement with seniority constraints",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": true
+    },
+    {
+      "id": "partial-hedge-residual-loss",
+      "topic": "Residual loss with mismatched recovery",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "edge": true
+    },
+    {
+      "id": "index-multiple-recoveries",
+      "topic": "Payout for multiple index defaults",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "index-multi-name-hedge",
+      "topic": "Residual loss after single-name hedges",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "edge": false
+    },
+    {
+      "id": "five-year-cumulative-hazard",
+      "topic": "Cumulative default with changing hazards",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "protection-minus-premium-leg",
+      "topic": "Discrete protection and premium legs",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "edge": false
+    },
+    {
+      "id": "pd-from-cds-price",
+      "topic": "Default probability implied by CDS price",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "recovery-from-price-pd",
+      "topic": "Recovery rate implied by price and default risk",
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "edge": false
+    },
+    {
+      "id": "two-leg-relative-value-pnl",
+      "topic": "Unequal-notional relative-value trade",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "bond-cds-residual",
+      "topic": "Residual credit-spread hedge result",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "edge": false
+    },
+    {
+      "id": "duration-balanced-curve",
+      "topic": "Duration-balanced curve hedge",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    },
+    {
+      "id": "index-components-convergence",
+      "topic": "Index-versus-components convergence",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "edge": false
+    }
+  ],
+  "questions": [
+    {
+      "code": "annual-standard-coupon",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Annual CDS coupon",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "annual-standard-coupon"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A five-year investment-grade CDS has USD 8,000,000 notional and a standardized annual coupon of 1.00%. Calculate the annual coupon payment while the contract remains outstanding.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 80000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 80000.0,
+        "method": "Builder calculation: annual_coupon"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "annual_coupon",
+        "inputs": {
+          "notional": 8000000,
+          "coupon": 0.01
+        },
+        "edge": false
+      },
+      "id": 1
+    },
+    {
+      "code": "loss-given-default",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Loss given default",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "loss-given-default"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A CDS auction establishes a recovery rate of 37.00%. Calculate loss given default as a percentage of notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 63.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 63.0,
+        "method": "Builder calculation: lgd_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "lgd_pct",
+        "inputs": {
+          "recovery": 0.37
+        },
+        "edge": false
+      },
+      "id": 2
+    },
+    {
+      "code": "cash-settlement-payout",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Cash-settlement payout",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cash-settlement-payout"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A CDS has EUR 12,000,000 notional. The auction recovery rate is 42.00%. Calculate the cash-settlement payment from protection seller to protection buyer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 6960000.000000001,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 6960000.000000001,
+        "method": "Builder calculation: payout"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "payout",
+        "inputs": {
+          "notional": 12000000,
+          "recovery": 0.42
+        },
+        "edge": false
+      },
+      "id": 3
+    },
+    {
+      "code": "index-equal-weight",
+      "module": "Index CDS Exposures",
+      "title": "Equal index weight",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "index-equal-weight"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A CDS index contains 125 equally weighted reference entities. Calculate each entity's percentage weight.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.8,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.8,
+        "method": "Builder calculation: index_weight"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "index_weight",
+        "inputs": {
+          "names": 125
+        },
+        "edge": false
+      },
+      "id": 4
+    },
+    {
+      "code": "index-name-notional",
+      "module": "Index CDS Exposures",
+      "title": "Notional per index name",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "index-name-notional"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "An investor sells USD 500,000,000 protection using an equally weighted 125-name CDS index. Calculate the notional credit exposure to one constituent.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 4000000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 4000000.0,
+        "method": "Builder calculation: index_name_notional"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "index_name_notional",
+        "inputs": {
+          "index_notional": 500000000,
+          "names": 125
+        },
+        "edge": false
+      },
+      "id": 5
+    },
+    {
+      "code": "index-remaining-one-default",
+      "module": "Index CDS Exposures",
+      "title": "Remaining index notional",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "index-remaining-one-default"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A USD 240,000,000 equally weighted 100-name index experiences one constituent default. Calculate the index notional remaining after that name is removed.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 237600000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 237600000.0,
+        "method": "Builder calculation: remaining_index_notional"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "remaining_index_notional",
+        "inputs": {
+          "index_notional": 240000000,
+          "names": 100,
+          "defaults": 1
+        },
+        "edge": false
+      },
+      "id": 6
+    },
+    {
+      "code": "one-period-fair-spread",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "One-period CDS spread",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "one-period-fair-spread"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A one-year CDS has a 2.50% probability of default and an expected recovery rate of 40%. Ignoring time value, calculate the approximate fair CDS spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 150.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 150.0,
+        "method": "Builder calculation: spread_from_pd"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "spread_from_pd",
+        "inputs": {
+          "pd": 0.025,
+          "recovery": 0.4
+        },
+        "edge": false
+      },
+      "id": 7
+    },
+    {
+      "code": "one-period-survival",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "One-period survival probability",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "one-period-survival"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A borrower's one-year hazard rate is 3.20%. Calculate the conditional probability of survival for the year.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 96.8,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 96.8,
+        "method": "Builder calculation: survival_one"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "survival_one",
+        "inputs": {
+          "hazard": 0.032
+        },
+        "edge": false
+      },
+      "id": 8
+    },
+    {
+      "code": "one-period-expected-loss",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Expected credit loss",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "one-period-expected-loss"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "Expected exposure is USD 7,500,000, one-year probability of default is 1.80%, and recovery rate is 45%. Calculate expected loss before discounting.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 74250.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 74250.0,
+        "method": "Builder calculation: expected_loss"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "expected_loss",
+        "inputs": {
+          "exposure": 7500000,
+          "pd": 0.018,
+          "recovery": 0.45
+        },
+        "edge": false
+      },
+      "id": 9
+    },
+    {
+      "code": "upfront-premium-basic",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Approximate upfront premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "upfront-premium-basic"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A CDS spread is 180 bp, its standardized coupon is 100 bp, and effective duration is 4.0 years. Calculate the approximate upfront premium as a percentage of notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.2,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.2,
+        "method": "Builder calculation: upfront_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "upfront_pct",
+        "inputs": {
+          "spread_bp": 180,
+          "coupon_bp": 100,
+          "duration": 4
+        },
+        "edge": false
+      },
+      "id": 10
+    },
+    {
+      "code": "cds-price-basic",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "CDS price from upfront premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cds-price-basic"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A high-yield CDS has a 650 bp spread, a 500 bp standardized coupon, and duration of 5.0 years. Calculate its approximate price per 100 par.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 92.5,
+        "decimals": 2,
+        "unit": "per 100 par"
+      },
+      "verification": {
+        "computed": 92.5,
+        "method": "Builder calculation: cds_price"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cds_price",
+        "inputs": {
+          "spread_bp": 650,
+          "coupon_bp": 500,
+          "duration": 5
+        },
+        "edge": false
+      },
+      "id": 11
+    },
+    {
+      "code": "spread-from-upfront-basic",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Spread from an upfront premium",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "spread-from-upfront-basic"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "An investment-grade CDS has a 100 bp coupon, duration of 4.5 years, and a 2.25% upfront premium paid by the protection buyer. Calculate the approximate CDS spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 150.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 150.0,
+        "method": "Builder calculation: spread_from_upfront"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "spread_from_upfront",
+        "inputs": {
+          "coupon_bp": 100,
+          "duration": 4.5,
+          "upfront_pct": 2.25
+        },
+        "edge": false
+      },
+      "id": 12
+    },
+    {
+      "code": "buyer-profit-widening",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Protection buyer gain",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "buyer-profit-widening"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "An investor buys USD 10,000,000 CDS protection. The spread widens from 240 bp to 310 bp and current duration is 4.0 years. Calculate the buyer's approximate gain.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 280000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 280000.0,
+        "method": "Builder calculation: buyer_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "buyer_pnl",
+        "inputs": {
+          "starting_spread_bp": 240,
+          "ending_spread_bp": 310,
+          "duration": 4,
+          "notional": 10000000
+        },
+        "edge": false
+      },
+      "id": 13
+    },
+    {
+      "code": "seller-profit-narrowing",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Protection seller gain",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "seller-profit-narrowing"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "An investor sells EUR 6,000,000 CDS protection. The spread narrows from 190 bp to 140 bp and current duration is 3.5 years. Calculate the seller's approximate gain.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 105000.00000000001,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 105000.00000000001,
+        "method": "Builder calculation: seller_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "seller_pnl",
+        "inputs": {
+          "starting_spread_bp": 190,
+          "ending_spread_bp": 140,
+          "duration": 3.5,
+          "notional": 6000000
+        },
+        "edge": false
+      },
+      "id": 14
+    },
+    {
+      "code": "cds-price-change",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Approximate CDS price change",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cds-price-change"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A CDS spread widens by 85 bp and its current duration is 4.6 years. Calculate the approximate percentage price change for the protection buyer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.9099999999999993,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.9099999999999993,
+        "method": "Builder calculation: price_change_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "price_change_pct",
+        "inputs": {
+          "starting_spread_bp": 200,
+          "ending_spread_bp": 285,
+          "duration": 4.6
+        },
+        "edge": false
+      },
+      "id": 15
+    },
+    {
+      "code": "bond-spread-over-reference",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Bond credit spread",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "bond-spread-over-reference"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A corporate bond yields 6.40% and the market reference rate is 2.90%. Calculate the bond's credit spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 350.00000000000006,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 350.00000000000006,
+        "method": "Builder calculation: bond_credit_spread"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "bond_credit_spread",
+        "inputs": {
+          "bond_yield": 0.064,
+          "reference_rate": 0.029
+        },
+        "edge": false
+      },
+      "id": 16
+    },
+    {
+      "code": "cds-bond-basis",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "CDS-bond basis",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "cds-bond-basis"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A corporate bond yields 7.00%, the market reference rate is 2.50%, and comparable CDS protection trades at 425 bp. Define basis as CDS spread minus bond credit spread. Calculate the basis.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": -25.000000000000057,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": -25.000000000000057,
+        "method": "Builder calculation: basis_bp"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "basis_bp",
+        "inputs": {
+          "bond_yield": 0.07,
+          "reference_rate": 0.025,
+          "cds_spread_bp": 425
+        },
+        "edge": false
+      },
+      "id": 17
+    },
+    {
+      "code": "credit-curve-slope",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Credit-curve slope",
+      "difficulty": "Easy",
+      "coverage_ids": [
+        "credit-curve-slope"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A company's two-year CDS spread is 160 bp and its seven-year CDS spread is 285 bp. Calculate the long-maturity spread minus the short-maturity spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 125,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 125,
+        "method": "Builder calculation: curve_slope"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "curve_slope",
+        "inputs": {
+          "short_spread_bp": 160,
+          "long_spread_bp": 285
+        },
+        "edge": false
+      },
+      "id": 18
+    },
+    {
+      "code": "ctd-recovery-rate",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Cheapest-to-deliver recovery rate",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "ctd-recovery-rate"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Following a credit event, eligible senior unsecured obligations trade at 46%, 39%, and 43% of par. Calculate the recovery rate used for CDS settlement.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 39.0,
+        "decimals": 2,
+        "unit": "% of par"
+      },
+      "verification": {
+        "computed": 39.0,
+        "method": "Builder calculation: ctd_recovery"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ctd_recovery",
+        "inputs": {
+          "eligible_prices": [
+            0.46,
+            0.39,
+            0.43
+          ]
+        },
+        "edge": true
+      },
+      "id": 19
+    },
+    {
+      "code": "cash-settlement-total",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Combined cash-settlement proceeds",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cash-settlement-total"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An investor owns USD 10,000,000 face of an eligible bond trading at 48% of par and also owns USD 10,000,000 of CDS protection. The auction recovery rate, set by a cheaper eligible obligation, is 40%. If the investor cash settles the CDS and sells the bond, calculate total proceeds.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 10800000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 10800000.0,
+        "method": "Builder calculation: cash_total"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cash_total",
+        "inputs": {
+          "notional": 10000000,
+          "ctd_recovery": 0.4,
+          "bond_face": 10000000,
+          "bond_price": 0.48
+        },
+        "edge": true
+      },
+      "id": 20
+    },
+    {
+      "code": "cash-physical-advantage",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Cash versus physical settlement advantage",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "cash-physical-advantage"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An investor owns GBP 6,000,000 face of an eligible bond trading at 52% of par and holds GBP 6,000,000 CDS protection. The auction recovery rate is 44%. Calculate cash-settlement proceeds minus physical-settlement proceeds.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 480000.0,
+        "decimals": 2,
+        "unit": "GBP"
+      },
+      "verification": {
+        "computed": 480000.0,
+        "method": "Builder calculation: cash_advantage"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cash_advantage",
+        "inputs": {
+          "notional": 6000000,
+          "ctd_recovery": 0.44,
+          "bond_face": 6000000,
+          "bond_price": 0.52
+        },
+        "edge": true
+      },
+      "id": 21
+    },
+    {
+      "code": "auction-payout",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Auction-based settlement",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "auction-payout"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A credit event occurs on a CDS with CAD 15,000,000 notional. The auction price of the cheapest-to-deliver obligation is 31.50 per 100 par. Calculate the CDS cash payout.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 10275000.0,
+        "decimals": 2,
+        "unit": "CAD"
+      },
+      "verification": {
+        "computed": 10275000.0,
+        "method": "Builder calculation: payout"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "payout",
+        "inputs": {
+          "notional": 15000000,
+          "recovery": 0.315
+        },
+        "edge": false
+      },
+      "id": 22
+    },
+    {
+      "code": "combined-bond-cds-recovery",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Partially hedged recovery",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "combined-bond-cds-recovery"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An investor owns USD 20,000,000 face of a defaulted bond now worth 35% of par and has USD 12,000,000 CDS protection. The CDS auction recovery rate is 30%. Calculate combined proceeds from selling the bond and cash settling the CDS.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 15400000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 15400000.0,
+        "method": "Builder calculation: combined_recovery"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "combined_recovery",
+        "inputs": {
+          "bond_face": 20000000,
+          "bond_price": 0.35,
+          "cds_notional": 12000000,
+          "auction_recovery": 0.3
+        },
+        "edge": false
+      },
+      "id": 23
+    },
+    {
+      "code": "index-net-name-exposure",
+      "module": "Index CDS Exposures",
+      "title": "Net constituent exposure",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "index-net-name-exposure"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "An investor sells USD 625,000,000 protection through a 125-name equally weighted index and buys USD 3,500,000 single-name protection on one constituent. Calculate net notional credit exposure to that constituent.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1500000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1500000.0,
+        "method": "Builder calculation: net_name_exposure"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "net_name_exposure",
+        "inputs": {
+          "index_notional": 625000000,
+          "names": 125,
+          "single_name_hedge": 3500000
+        },
+        "edge": false
+      },
+      "id": 24
+    },
+    {
+      "code": "index-percent-hedged",
+      "module": "Index CDS Exposures",
+      "title": "Percentage of constituent hedged",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "index-percent-hedged"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "An investor sells EUR 300,000,000 protection through a 75-name equally weighted index and buys EUR 2,600,000 single-name protection on one constituent. Calculate the percentage of that constituent exposure hedged.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 65.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 65.0,
+        "method": "Builder calculation: hedged_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "hedged_pct",
+        "inputs": {
+          "index_notional": 300000000,
+          "names": 75,
+          "single_name_hedge": 2600000
+        },
+        "edge": false
+      },
+      "id": 25
+    },
+    {
+      "code": "index-default-payout",
+      "module": "Index CDS Exposures",
+      "title": "Index payout for one default",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "index-default-payout"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A 100-name equally weighted high-yield CDS index has USD 400,000,000 notional. One constituent defaults and its auction recovery rate is 25%. Calculate the protection payment attributable to that constituent.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3000000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 3000000.0,
+        "method": "Builder calculation: index_default_payout"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "index_default_payout",
+        "inputs": {
+          "index_notional": 400000000,
+          "names": 100,
+          "recovery": 0.25
+        },
+        "edge": false
+      },
+      "id": 26
+    },
+    {
+      "code": "index-three-defaults",
+      "module": "Index CDS Exposures",
+      "title": "Notional after multiple defaults",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "index-three-defaults"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A 125-name equally weighted index begins with EUR 750,000,000 notional. Three constituents subsequently default and are removed. Calculate the remaining index notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 732000000.0,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 732000000.0,
+        "method": "Builder calculation: remaining_index_notional"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "remaining_index_notional",
+        "inputs": {
+          "index_notional": 750000000,
+          "names": 125,
+          "defaults": 3
+        },
+        "edge": false
+      },
+      "id": 27
+    },
+    {
+      "code": "index-coupon-after-defaults",
+      "module": "Index CDS Exposures",
+      "title": "Coupon on reduced index notional",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "index-coupon-after-defaults"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A 100-name CDS index starts with USD 1,000,000,000 notional and a standardized 5.00% annual coupon. Four constituents default and are removed. Calculate the annual coupon on the remaining index notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 48000000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 48000000.0,
+        "method": "Builder calculation: remaining_coupon"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "remaining_coupon",
+        "inputs": {
+          "index_notional": 1000000000,
+          "names": 100,
+          "defaults": 4,
+          "coupon": 0.05
+        },
+        "edge": false
+      },
+      "id": 28
+    },
+    {
+      "code": "multi-year-survival",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Cumulative survival probability",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "multi-year-survival"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "Annual conditional hazard rates for Years 1-3 are 1.00%, 1.60%, and 2.20%. Calculate the probability of surviving through Year 3.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 95.272848,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 95.272848,
+        "method": "Builder calculation: survival_multi"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "survival_multi",
+        "inputs": {
+          "hazards": [
+            0.01,
+            0.016,
+            0.022
+          ]
+        },
+        "edge": false
+      },
+      "id": 29
+    },
+    {
+      "code": "multi-year-default",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Cumulative probability of default",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "multi-year-default"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A borrower has a constant annual hazard rate of 2.40% for five years. Calculate the probability of default at some point during the five years.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 11.437658908262405,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 11.437658908262405,
+        "method": "Builder calculation: default_multi"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "default_multi",
+        "inputs": {
+          "hazards": [
+            0.024,
+            0.024,
+            0.024,
+            0.024,
+            0.024
+          ]
+        },
+        "edge": false
+      },
+      "id": 30
+    },
+    {
+      "code": "third-year-unconditional-default",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Unconditional Year 3 default probability",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "third-year-unconditional-default"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "Conditional hazard rates are 1.20% in Year 1, 1.80% in Year 2, and 2.50% in Year 3. Calculate the unconditional probability that default occurs specifically during Year 3.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 2.42554,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.42554,
+        "method": "Builder calculation: unconditional_year_default"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "unconditional_year_default",
+        "inputs": {
+          "prior_hazards": [
+            0.012,
+            0.018
+          ],
+          "hazard": 0.025
+        },
+        "edge": false
+      },
+      "id": 31
+    },
+    {
+      "code": "discounted-expected-loss",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Present value of expected loss",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "discounted-expected-loss"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A one-period exposure of EUR 10,000,000 has a 3.00% probability of default, a 35% recovery rate, and settlement in two years. Discount at a 2.00% annual risk-free rate. Calculate the present value of expected loss.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 187427.91234140715,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 187427.91234140715,
+        "method": "Builder calculation: discounted_el"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "discounted_el",
+        "inputs": {
+          "exposure": 10000000,
+          "pd": 0.03,
+          "recovery": 0.35,
+          "risk_free": 0.02,
+          "time": 2
+        },
+        "edge": false
+      },
+      "id": 32
+    },
+    {
+      "code": "three-year-cva",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Three-year credit valuation adjustment",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "three-year-cva"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A constant USD 6,000,000 exposure has annual conditional hazard rates of 1.00%, 1.50%, and 2.00%, a 40% recovery rate, and a 3.00% annual risk-free discount rate. Assume default occurs only at each year-end. Calculate the sum of discounted expected losses over three years.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 149595.46162948295,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 149595.46162948295,
+        "method": "Builder calculation: cva_sum"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cva_sum",
+        "inputs": {
+          "exposure": 6000000,
+          "hazards": [
+            0.01,
+            0.015,
+            0.02
+          ],
+          "recovery": 0.4,
+          "risk_free": 0.03
+        },
+        "edge": false
+      },
+      "id": 33
+    },
+    {
+      "code": "dollar-upfront",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Dollar upfront payment",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "dollar-upfront"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A CDS has USD 14,000,000 notional, a 425 bp spread, a 500 bp standardized coupon, and 3.6-year duration. Calculate the signed upfront payment from the protection buyer's perspective; a negative answer means the seller pays the buyer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -378000.00000000006,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": -378000.00000000006,
+        "method": "Builder calculation: dollar_upfront"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "dollar_upfront",
+        "inputs": {
+          "notional": 14000000,
+          "spread_bp": 425,
+          "coupon_bp": 500,
+          "duration": 3.6
+        },
+        "edge": true
+      },
+      "id": 34
+    },
+    {
+      "code": "negative-upfront-price",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Price above par",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "negative-upfront-price"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A CDS has a 70 bp spread, a 100 bp standardized coupon, and duration of 4.2 years. Calculate the approximate CDS price per 100 par.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 101.26,
+        "decimals": 3,
+        "unit": "per 100 par"
+      },
+      "verification": {
+        "computed": 101.26,
+        "method": "Builder calculation: cds_price"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "cds_price",
+        "inputs": {
+          "spread_bp": 70,
+          "coupon_bp": 100,
+          "duration": 4.2
+        },
+        "edge": true
+      },
+      "id": 35
+    },
+    {
+      "code": "recover-duration",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Duration implied by upfront premium",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "recover-duration"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A CDS spread is 720 bp, its standardized coupon is 500 bp, and the protection buyer pays an 11.00% upfront premium. Calculate the effective duration used in the approximation.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 5.0,
+        "decimals": 2,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 5.0,
+        "method": "Builder calculation: duration_from_upfront"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "duration_from_upfront",
+        "inputs": {
+          "spread_bp": 720,
+          "coupon_bp": 500,
+          "upfront_pct": 11
+        },
+        "edge": false
+      },
+      "id": 36
+    },
+    {
+      "code": "recover-fixed-coupon",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Recover the standardized coupon",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "recover-fixed-coupon"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A CDS has a 360 bp spread, an approximate price of 89.60 per 100 par, and effective duration of 4.0 years. Calculate the fixed annual coupon in basis points.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 99.99999999999989,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 99.99999999999989,
+        "method": "Builder calculation: coupon_from_price"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "coupon_from_price",
+        "inputs": {
+          "spread_bp": 360,
+          "price": 89.6,
+          "duration": 4
+        },
+        "edge": false
+      },
+      "id": 37
+    },
+    {
+      "code": "pd-from-market-spread",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Default probability from spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "pd-from-market-spread"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A one-period CDS spread is 210 bp and expected recovery is 30%. Using spread ≈ probability of default × loss given default, calculate the implied probability of default.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.0000000000000004,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.0000000000000004,
+        "method": "Builder calculation: pd_from_spread"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "pd_from_spread",
+        "inputs": {
+          "spread_bp": 210,
+          "recovery": 0.3
+        },
+        "edge": false
+      },
+      "id": 38
+    },
+    {
+      "code": "buyer-loss-narrowing",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Protection buyer loss",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "buyer-loss-narrowing"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A protection buyer holds GBP 9,000,000 notional. The spread narrows from 420 bp to 300 bp and duration is 3.8 years. Calculate the buyer's approximate profit or loss, retaining the sign.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -410400.0,
+        "decimals": 2,
+        "unit": "GBP"
+      },
+      "verification": {
+        "computed": -410400.0,
+        "method": "Builder calculation: buyer_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "buyer_pnl",
+        "inputs": {
+          "starting_spread_bp": 420,
+          "ending_spread_bp": 300,
+          "duration": 3.8,
+          "notional": 9000000
+        },
+        "edge": true
+      },
+      "id": 39
+    },
+    {
+      "code": "notional-from-profit",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Recover CDS notional",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "notional-from-profit"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A protection buyer earns USD 315,000 when the spread widens from 150 bp to 220 bp. Current CDS duration is 4.5 years. Calculate the CDS notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 10000000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 10000000.0,
+        "method": "Builder calculation: notional_from_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "notional_from_pnl",
+        "inputs": {
+          "pnl": 315000,
+          "starting_spread_bp": 150,
+          "ending_spread_bp": 220,
+          "duration": 4.5
+        },
+        "edge": false
+      },
+      "id": 40
+    },
+    {
+      "code": "duration-from-profit",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Recover CDS duration",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "duration-from-profit"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A protection seller earns EUR 168,000 on EUR 8,000,000 notional when the spread narrows from 220 bp to 160 bp. Calculate the CDS duration used in the approximation.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3.5,
+        "decimals": 2,
+        "unit": "years"
+      },
+      "verification": {
+        "computed": 3.5,
+        "method": "Builder calculation: duration_from_abs_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "duration_from_abs_pnl",
+        "inputs": {
+          "pnl": 168000,
+          "starting_spread_bp": 220,
+          "ending_spread_bp": 160,
+          "notional": 8000000
+        },
+        "edge": false
+      },
+      "id": 41
+    },
+    {
+      "code": "ending-spread-from-pnl",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Recover ending spread",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "ending-spread-from-pnl"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A protection buyer holds CAD 12,000,000 notional with duration of 3.2 years. Starting spread is 275 bp and the position gains CAD 230,400. Calculate the ending spread.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 335.0,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 335.0,
+        "method": "Builder calculation: ending_spread_from_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ending_spread_from_pnl",
+        "inputs": {
+          "pnl": 230400,
+          "starting_spread_bp": 275,
+          "duration": 3.2,
+          "notional": 12000000
+        },
+        "edge": false
+      },
+      "id": 42
+    },
+    {
+      "code": "long-short-credit-pnl",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Long/short CDS profit",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "long-short-credit-pnl"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "An investor buys USD 5,000,000 protection on Company A, whose spread rises from 180 bp to 250 bp with duration 4.0, and sells USD 5,000,000 protection on Company B, whose spread falls from 220 bp to 190 bp with duration 3.5. Calculate the combined approximate profit.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 192500.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 192500.0,
+        "method": "Builder calculation: long_short_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "long_short_pnl",
+        "inputs": {
+          "buy_start": 180,
+          "buy_end": 250,
+          "buy_duration": 4,
+          "buy_notional": 5000000,
+          "sell_start": 220,
+          "sell_end": 190,
+          "sell_duration": 3.5,
+          "sell_notional": 5000000
+        },
+        "edge": false
+      },
+      "id": 43
+    },
+    {
+      "code": "basis-convergence-return",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Basis-trade convergence return",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "basis-convergence-return"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A bond yields 6.20%, the market reference rate is 2.40%, and comparable CDS protection costs 350 bp. If the bond and CDS credit spreads converge, calculate the gross spread return captured by buying the bond and buying protection.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.3,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.3,
+        "method": "Builder calculation: basis_profit_pct"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "basis_profit_pct",
+        "inputs": {
+          "bond_yield": 0.062,
+          "reference_rate": 0.024,
+          "cds_spread_bp": 350
+        },
+        "edge": false
+      },
+      "id": 44
+    },
+    {
+      "code": "basis-convergence-dollar",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Dollar basis-trade profit",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "basis-convergence-dollar"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A bond yields 7.80%, the market reference rate is 3.10%, and comparable CDS protection costs 430 bp. On USD 15,000,000 notional, calculate the gross dollar profit if the 40 bp disparity converges fully, ignoring transaction and financing changes.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 60000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 60000.0,
+        "method": "Builder calculation: basis_profit_dollar"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "basis_profit_dollar",
+        "inputs": {
+          "bond_yield": 0.078,
+          "reference_rate": 0.031,
+          "cds_spread_bp": 430,
+          "notional": 15000000
+        },
+        "edge": false
+      },
+      "id": 45
+    },
+    {
+      "code": "relative-spread-widening",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Long/short spread differential",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "relative-spread-widening"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "Immediately after a sector shock, Company A's spread is 340 bp and Company B's is 230 bp. At unwind, A is 315 bp and B is 165 bp. Calculate the change in A spread minus B spread from initiation to unwind.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 40,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 40,
+        "method": "Builder calculation: relative_spread_change"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "relative_spread_change",
+        "inputs": {
+          "a_start": 340,
+          "b_start": 230,
+          "a_end": 315,
+          "b_end": 165
+        },
+        "edge": false
+      },
+      "id": 46
+    },
+    {
+      "code": "curve-steepening",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Credit-curve steepening",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "curve-steepening"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A company's two-year and ten-year CDS spreads begin at 140 bp and 290 bp. Later they are 155 bp and 360 bp. Calculate the increase in the long-minus-short credit-curve slope.",
+      "exhibit": null,
+      "rounding": "Round to 1 decimal place.",
+      "answer": {
+        "value": 55,
+        "decimals": 1,
+        "unit": "bp"
+      },
+      "verification": {
+        "computed": 55,
+        "method": "Builder calculation: curve_slope_change"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "curve_slope_change",
+        "inputs": {
+          "short_start": 140,
+          "long_start": 290,
+          "short_end": 155,
+          "long_end": 360
+        },
+        "edge": false
+      },
+      "id": 47
+    },
+    {
+      "code": "curve-trade-pnl",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Duration-weighted curve-trade profit",
+      "difficulty": "CFA-style exam level",
+      "coverage_ids": [
+        "curve-trade-pnl"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "An investor buys USD 8,000,000 long-maturity protection with duration 6.0 and sells USD 8,000,000 short-maturity protection with duration 2.0. The long spread widens from 300 bp to 380 bp, while the short spread widens from 150 bp to 170 bp. Calculate the combined approximate profit.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 352000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 352000.0,
+        "method": "Builder calculation: long_short_pnl"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "long_short_pnl",
+        "inputs": {
+          "buy_start": 300,
+          "buy_end": 380,
+          "buy_duration": 6,
+          "buy_notional": 8000000,
+          "sell_start": 150,
+          "sell_end": 170,
+          "sell_duration": 2,
+          "sell_notional": 8000000
+        },
+        "edge": false
+      },
+      "id": 48
+    },
+    {
+      "code": "settlement-seniority-selection",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Settlement with seniority constraints",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "settlement-seniority-selection"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A CDS reference obligation is senior unsecured. After default, available bonds are: senior secured at 58% of par, senior unsecured at 41%, another senior unsecured at 36%, and subordinated unsecured at 22%. An investor owns USD 9,000,000 face of the 41%-priced senior unsecured bond and matching CDS protection. Using only deliverable obligations of equal or higher seniority and the cheapest-to-deliver rule, calculate cash-settlement proceeds minus physical-settlement proceeds.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 450000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 450000.0,
+        "method": "Builder calculation: cash_advantage"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "cash_advantage",
+        "inputs": {
+          "notional": 9000000,
+          "ctd_recovery": 0.36,
+          "bond_face": 9000000,
+          "bond_price": 0.41
+        },
+        "edge": true
+      },
+      "id": 49
+    },
+    {
+      "code": "partial-hedge-residual-loss",
+      "module": "Contract Cash Flows and Settlement",
+      "title": "Residual loss with mismatched recovery",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "partial-hedge-residual-loss"
+      ],
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An investor owns EUR 25,000,000 face of a bond that recovers 46% of par after default and holds EUR 18,000,000 CDS protection. The CDS auction recovery rate is 38%. Calculate the investor's net credit loss after applying the CDS payout to the bond loss.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2340000.0,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 2340000.0,
+        "method": "Builder calculation: net_credit_loss"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "net_credit_loss",
+        "inputs": {
+          "bond_face": 25000000,
+          "bond_recovery": 0.46,
+          "cds_notional": 18000000,
+          "auction_recovery": 0.38
+        },
+        "edge": true
+      },
+      "id": 50
+    },
+    {
+      "code": "index-multiple-recoveries",
+      "module": "Index CDS Exposures",
+      "title": "Payout for multiple index defaults",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "index-multiple-recoveries"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "A 125-name equally weighted CDS index has EUR 625,000,000 notional. Three constituents default with auction recovery rates of 20%, 35%, and 50%. Calculate the aggregate protection payment across the three names.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 9750000.0,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 9750000.0,
+        "method": "Builder calculation: multi_index_payout"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "multi_index_payout",
+        "inputs": {
+          "index_notional": 625000000,
+          "names": 125,
+          "recoveries": [
+            0.2,
+            0.35,
+            0.5
+          ]
+        },
+        "edge": false
+      },
+      "id": 51
+    },
+    {
+      "code": "index-multi-name-hedge",
+      "module": "Index CDS Exposures",
+      "title": "Residual loss after single-name hedges",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "index-multi-name-hedge"
+      ],
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "An investor sells USD 480,000,000 protection through a 100-name equally weighted index. Two names default with recovery rates of 25% and 40%. Before default, the investor bought single-name protection of USD 3,000,000 and USD 2,000,000 on those names, respectively. Calculate the net payout the investor must make after receiving the single-name hedge payments.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 3030000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 3030000.0,
+        "method": "Builder calculation: net_index_loss"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "net_index_loss",
+        "inputs": {
+          "index_notional": 480000000,
+          "names": 100,
+          "recoveries": [
+            0.25,
+            0.4
+          ],
+          "hedges": [
+            3000000,
+            2000000
+          ]
+        },
+        "edge": false
+      },
+      "id": 52
+    },
+    {
+      "code": "five-year-cumulative-hazard",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Cumulative default with changing hazards",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "five-year-cumulative-hazard"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A five-year CDS has annual conditional hazard rates of 0.80%, 1.20%, 1.90%, 2.80%, and 4.00%. Calculate the probability of default at some point through Year 5 using full-precision survival probabilities.",
+      "exhibit": null,
+      "rounding": "Round to 4 decimal places.",
+      "answer": {
+        "value": 10.28292168908801,
+        "decimals": 4,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 10.28292168908801,
+        "method": "Builder calculation: default_multi"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "default_multi",
+        "inputs": {
+          "hazards": [
+            0.008,
+            0.012,
+            0.019,
+            0.028,
+            0.04
+          ]
+        },
+        "edge": false
+      },
+      "id": 53
+    },
+    {
+      "code": "protection-minus-premium-leg",
+      "module": "Hazard Rates, Survival, and Expected Loss",
+      "title": "Discrete protection and premium legs",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "protection-minus-premium-leg"
+      ],
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A three-year CDS has USD 5,000,000 notional, a 1.00% annual coupon, annual conditional hazard rates of 1.50%, 2.00%, and 3.00%, a 40% recovery rate, and a 2.50% annual risk-free rate. Assume default can occur only at year-end; the protection leg pays then, and each annual coupon is paid only if the entity survives that year-end. Calculate PV(protection leg) minus PV(premium leg).",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 43366.213490808324,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 43366.213490808324,
+        "method": "Builder calculation: risky_upfront"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "risky_upfront",
+        "inputs": {
+          "notional": 5000000,
+          "coupon": 0.01,
+          "hazards": [
+            0.015,
+            0.02,
+            0.03
+          ],
+          "recovery": 0.4,
+          "risk_free": 0.025
+        },
+        "edge": false
+      },
+      "id": 54
+    },
+    {
+      "code": "pd-from-cds-price",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Default probability implied by CDS price",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "pd-from-cds-price"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A one-period CDS is quoted at 96.40 per 100 par, has a 100 bp standardized coupon and 4.0-year duration, and expected recovery is 40%. First infer the spread from the price and then use spread ≈ probability of default × loss given default. Calculate the implied probability of default.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 3.1666666666666643,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 3.1666666666666643,
+        "method": "Builder calculation: pd_from_price"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "pd_from_price",
+        "inputs": {
+          "price": 96.4,
+          "coupon_bp": 100,
+          "duration": 4,
+          "recovery": 0.4
+        },
+        "edge": false
+      },
+      "id": 55
+    },
+    {
+      "code": "recovery-from-price-pd",
+      "module": "CDS Spreads, Upfront Premiums, and Prices",
+      "title": "Recovery rate implied by price and default risk",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "recovery-from-price-pd"
+      ],
+      "source_ref": "LM5 printed pp. 288-290, PDF pp. 296-298",
+      "stem": "A one-period CDS is quoted at 92.50 per 100 par, has a 500 bp standardized coupon and 5.0-year duration, and probability of default is 12.50%. Infer the spread from the CDS price and then calculate the implied recovery rate using spread ≈ probability of default × loss given default.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 48.0,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 48.0,
+        "method": "Builder calculation: recovery_from_price"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "recovery_from_price",
+        "inputs": {
+          "price": 92.5,
+          "coupon_bp": 500,
+          "duration": 5,
+          "pd": 0.125
+        },
+        "edge": false
+      },
+      "id": 56
+    },
+    {
+      "code": "two-leg-relative-value-pnl",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Unequal-notional relative-value trade",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "two-leg-relative-value-pnl"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "An investor buys EUR 7,500,000 protection on Issuer X at 260 bp with duration 4.2 and sells EUR 10,000,000 protection on Issuer Y at 180 bp with duration 3.1. At unwind, X is at 330 bp and Y is at 145 bp. Calculate the combined approximate profit.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 329000.0,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 329000.0,
+        "method": "Builder calculation: long_short_pnl"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "long_short_pnl",
+        "inputs": {
+          "buy_start": 260,
+          "buy_end": 330,
+          "buy_duration": 4.2,
+          "buy_notional": 7500000,
+          "sell_start": 180,
+          "sell_end": 145,
+          "sell_duration": 3.1,
+          "sell_notional": 10000000
+        },
+        "edge": false
+      },
+      "id": 57
+    },
+    {
+      "code": "bond-cds-residual",
+      "module": "Mark-to-Market and Monetizing Positions",
+      "title": "Residual credit-spread hedge result",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "bond-cds-residual"
+      ],
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "An investor owns USD 20,000,000 of a bond with credit-spread duration 4.8 and buys matching-notional CDS protection with duration 4.2. The issuer's credit spread widens from 200 bp to 325 bp. Using the duration approximations for both positions and ignoring interest-rate changes, calculate the combined bond-plus-CDS profit or loss, retaining the sign.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": -150000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": -150000.0,
+        "method": "Builder calculation: hedged_residual_pnl"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "hedged_residual_pnl",
+        "inputs": {
+          "starting_spread_bp": 200,
+          "ending_spread_bp": 325,
+          "cds_duration": 4.2,
+          "bond_duration": 4.8,
+          "notional": 20000000
+        },
+        "edge": false
+      },
+      "id": 58
+    },
+    {
+      "code": "duration-balanced-curve",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Duration-balanced curve hedge",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "duration-balanced-curve"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "An investor buys EUR 12,000,000 of long-maturity CDS protection with duration 7.5 and wants to sell short-maturity protection with duration 2.5 so that a parallel one-basis-point spread shift has zero first-order effect. Calculate the required short-maturity CDS notional.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 36000000.0,
+        "decimals": 2,
+        "unit": "EUR"
+      },
+      "verification": {
+        "computed": 36000000.0,
+        "method": "Builder calculation: duration_balanced_notional"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "duration_balanced_notional",
+        "inputs": {
+          "long_notional": 12000000,
+          "long_duration": 7.5,
+          "short_duration": 2.5
+        },
+        "edge": false
+      },
+      "id": 59
+    },
+    {
+      "code": "index-components-convergence",
+      "module": "Credit-Curve, Basis, and Relative-Value Trades",
+      "title": "Index-versus-components convergence",
+      "difficulty": "Very difficult",
+      "coverage_ids": [
+        "index-components-convergence"
+      ],
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "The aggregate cost of single-name protection on an index portfolio is 145 bp while equivalent index protection costs 132 bp. A convergence trade has USD 50,000,000 notional and total round-trip transaction costs of 4 bp. Assuming full convergence, calculate net profit after transaction costs.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 45000.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 45000.0,
+        "method": "Builder calculation: index_component_convergence"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "index_component_convergence",
+        "inputs": {
+          "component_cost_bp": 145,
+          "index_cost_bp": 132,
+          "costs_bp": 4,
+          "notional": 50000000
+        },
+        "edge": false
+      },
+      "id": 60
+    }
+  ]
+}

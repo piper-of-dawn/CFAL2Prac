@@ -1,0 +1,571 @@
+{
+  "title": "Fixed Income LM5 - Credit Default Swaps Concept Companion",
+  "subtitle": "Original conceptual practice | Credit Default Swaps",
+  "disclaimer": "Not official CFA Institute material. Questions are original and source-locked.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 5: Credit Default Swaps, printed pp. 275-308, PDF pp. 283-316"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "title": "CDS counterparties",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Which party is short the single-name reference entity's credit?",
+      "options": [
+        "The protection buyer",
+        "The protection seller",
+        "The reference entity"
+      ],
+      "answer_index": 0,
+      "rationale": "The protection buyer benefits when the reference entity's credit quality deteriorates."
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "title": "Reference entity",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "In a single-name CDS, the borrower whose credit quality underlies the contract is the:",
+      "options": [
+        "protection seller.",
+        "reference entity.",
+        "determinations committee."
+      ],
+      "answer_index": 1,
+      "rationale": "The reference entity is the third-party borrower whose credit risk is transferred."
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "title": "Standard coupons",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Which coupon convention is most typical?",
+      "options": [
+        "5% for investment grade and 1% for high yield",
+        "A unique coupon equal to every current market spread",
+        "1% for investment grade and 5% for high yield"
+      ],
+      "answer_index": 2,
+      "rationale": "Standardized CDS coupons are commonly 1% for investment grade and 5% for high yield."
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "title": "Credit events",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Which event is commonly recognized as a CDS credit event?",
+      "options": [
+        "Failure to pay after the contractual grace period",
+        "A routine ratings outlook change",
+        "A voluntary early bond redemption"
+      ],
+      "answer_index": 0,
+      "rationale": "Bankruptcy, failure to pay, and qualifying restructuring are the principal covered events."
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "title": "Cash settlement",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A cash-settled CDS payment is based primarily on:",
+      "options": [
+        "the protection buyer's original bond purchase price.",
+        "notional multiplied by loss given default established through the auction recovery rate.",
+        "the reference entity's equity market capitalization."
+      ],
+      "answer_index": 1,
+      "rationale": "Cash settlement pays notional times one minus the auction recovery rate."
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "title": "Index construction",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "Standard CDX and iTraxx CDS indexes are generally:",
+      "options": [
+        "market-capitalization weighted.",
+        "weighted by each issuer's recovery rate.",
+        "equally weighted."
+      ],
+      "answer_index": 2,
+      "rationale": "The module states that CDS indexes are equally weighted."
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "title": "Hazard rate",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "A hazard rate is the probability of default:",
+      "options": [
+        "conditional on no earlier default.",
+        "without regard to survival in prior periods.",
+        "after recovery has already occurred."
+      ],
+      "answer_index": 0,
+      "rationale": "Hazard rates are conditional default probabilities."
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "title": "Credit curve",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "An upward-sloping credit curve generally indicates:",
+      "options": [
+        "certain default in the first year.",
+        "greater implied default likelihood in later years.",
+        "identical present values at every maturity."
+      ],
+      "answer_index": 1,
+      "rationale": "Higher longer-term spreads generally reflect greater later-period credit risk."
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "title": "Basis definition",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A negative basis exists when:",
+      "options": [
+        "the CDS spread exceeds the bond credit spread.",
+        "the bond yield equals the market reference rate.",
+        "the bond credit spread exceeds the CDS spread."
+      ],
+      "answer_index": 2,
+      "rationale": "The module calls the basis negative when credit compensation is higher in the bond market."
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "title": "Types of CDS",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Which CDS type covers losses on a portfolio only within prespecified attachment and detachment levels?",
+      "options": [
+        "Tranche CDS",
+        "Single-name CDS",
+        "A plain CDS index without tranching"
+      ],
+      "answer_index": 0,
+      "rationale": "A tranche CDS covers only a specified layer of portfolio losses; detailed tranche valuation is beyond the module's scope."
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "title": "Standard maturity dates",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Standard CDS maturity dates generally fall on the 20th day of:",
+      "options": [
+        "January, April, July, or October.",
+        "March, June, September, or December.",
+        "every calendar month without convention."
+      ],
+      "answer_index": 1,
+      "rationale": "Standard maturities use quarterly twentieth-day dates, with March and September especially liquid."
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "title": "Index quotation convention",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "Which quotation pairing is most typical for CDS indexes?",
+      "options": [
+        "Investment-grade indexes in prices; high-yield indexes only in recovery rates",
+        "Both types quoted only as bond yields",
+        "Investment-grade indexes in spreads; high-yield indexes in prices"
+      ],
+      "answer_index": 2,
+      "rationale": "The module distinguishes spread quotation for investment-grade indexes from price quotation for high-yield indexes."
+    },
+    {
+      "id": 13,
+      "difficulty": "CFA-style exam level",
+      "title": "Reference obligation coverage",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A CDS with a senior unsecured reference obligation generally covers deliverable debt that is:",
+      "options": [
+        "equal or higher in seniority.",
+        "strictly subordinated only.",
+        "limited to the exact maturity of the reference bond."
+      ],
+      "answer_index": 0,
+      "rationale": "Coverage normally extends to obligations with equal or higher priority."
+    },
+    {
+      "id": 14,
+      "difficulty": "CFA-style exam level",
+      "title": "Cheapest to deliver",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "After a credit event, the cheapest-to-deliver obligation is:",
+      "options": [
+        "the lowest-priced debt regardless of seniority.",
+        "the lowest-priced eligible obligation of the required seniority.",
+        "always the exact reference obligation."
+      ],
+      "answer_index": 1,
+      "rationale": "Eligibility and seniority are checked before selecting the lowest-priced deliverable debt."
+    },
+    {
+      "id": 15,
+      "difficulty": "CFA-style exam level",
+      "title": "Index terminology",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "Which statement reflects the module's terminology warning?",
+      "options": [
+        "Buying a CDX and buying single-name protection are both short credit exposure.",
+        "Selling a CDX has no credit exposure.",
+        "Buying a CDX is long credit exposure, unlike buying protection in single-name CDS."
+      ],
+      "answer_index": 2,
+      "rationale": "The module highlights the opposite buy/sell terminology used for index positions."
+    },
+    {
+      "id": 16,
+      "difficulty": "CFA-style exam level",
+      "title": "ISDA master agreement",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Before transacting standardized CDS with a counterparty, parties generally:",
+      "options": [
+        "sign an ISDA master agreement.",
+        "purchase the reference obligation.",
+        "wait for a credit event."
+      ],
+      "answer_index": 0,
+      "rationale": "The ISDA master agreement specifies governing terms before transactions occur."
+    },
+    {
+      "id": 17,
+      "difficulty": "CFA-style exam level",
+      "title": "Determinations Committee",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "The ISDA Determinations Committee is responsible for determining:",
+      "options": [
+        "the reference entity's equity valuation.",
+        "whether a credit or succession event occurred.",
+        "each dealer's desired CDS inventory."
+      ],
+      "answer_index": 1,
+      "rationale": "The committee rules on credit and succession events under ISDA protocols."
+    },
+    {
+      "id": 18,
+      "difficulty": "CFA-style exam level",
+      "title": "Restructuring",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A qualifying restructuring credit event is generally:",
+      "options": [
+        "any voluntary refinancing.",
+        "universally excluded outside the United States.",
+        "involuntary or coercive and jurisdiction-dependent."
+      ],
+      "answer_index": 2,
+      "rationale": "The module distinguishes qualifying coercive or involuntary restructurings and jurisdictional treatment."
+    },
+    {
+      "id": 19,
+      "difficulty": "CFA-style exam level",
+      "title": "Settlement choice",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An investor holding a bond worth more than the auction cheapest-to-deliver price generally prefers:",
+      "options": [
+        "cash settlement, retaining and selling the more valuable bond.",
+        "physical settlement of that same more valuable bond.",
+        "to forgo the CDS payment."
+      ],
+      "answer_index": 0,
+      "rationale": "Cash settlement preserves the extra value of the investor's higher-priced bond."
+    },
+    {
+      "id": 20,
+      "difficulty": "CFA-style exam level",
+      "title": "Index roll",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "Moving from an older CDS index series into the latest series is called:",
+      "options": [
+        "a succession event.",
+        "a roll.",
+        "physical settlement."
+      ],
+      "answer_index": 1,
+      "rationale": "The newest series is on-the-run, and moving into it is a roll."
+    },
+    {
+      "id": 21,
+      "difficulty": "CFA-style exam level",
+      "title": "Defaulted index name",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "When an index constituent defaults, it is generally:",
+      "options": [
+        "left permanently in the index at full notional.",
+        "replaced without any settlement.",
+        "removed and settled as a single-name CDS according to its index weight."
+      ],
+      "answer_index": 2,
+      "rationale": "The defaulted name is settled and the index continues with reduced notional."
+    },
+    {
+      "id": 22,
+      "difficulty": "CFA-style exam level",
+      "title": "Protection and premium legs",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "At initiation, a positive PV(protection leg) minus PV(premium leg) means:",
+      "options": [
+        "the protection buyer pays an upfront amount to the seller.",
+        "the seller pays an upfront amount to the buyer.",
+        "the CDS must be cancelled."
+      ],
+      "answer_index": 0,
+      "rationale": "The party receiving the more valuable leg compensates the other through the upfront payment."
+    },
+    {
+      "id": 23,
+      "difficulty": "CFA-style exam level",
+      "title": "Constant hazard curve",
+      "source_ref": "LM5 printed pp. 285-288, PDF pp. 293-296",
+      "stem": "Even with a constant hazard rate, the credit curve need not be perfectly flat because of:",
+      "options": [
+        "equal index weights.",
+        "discounting.",
+        "physical settlement."
+      ],
+      "answer_index": 1,
+      "rationale": "Different present values across maturities can prevent a perfectly flat curve."
+    },
+    {
+      "id": 24,
+      "difficulty": "CFA-style exam level",
+      "title": "Monetizing a gain",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "A protection buyer monetizes an accumulated CDS gain most directly by:",
+      "options": [
+        "buying additional protection with a different maturity.",
+        "waiting for the reference entity to issue equity.",
+        "entering an offsetting contract as protection seller with matching remaining terms."
+      ],
+      "answer_index": 2,
+      "rationale": "An offsetting CDS realizes the market value of the original position."
+    },
+    {
+      "id": 25,
+      "difficulty": "CFA-style exam level",
+      "title": "Credit exposure management",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "A bondholder wanting temporary credit-risk reduction without selling an illiquid bond can:",
+      "options": [
+        "buy CDS protection.",
+        "sell CDS protection.",
+        "buy the issuer's equity."
+      ],
+      "answer_index": 0,
+      "rationale": "Buying protection transfers credit exposure while the bond remains owned."
+    },
+    {
+      "id": 26,
+      "difficulty": "CFA-style exam level",
+      "title": "Long-short credit trade",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "If Issuer A's credit quality is expected to improve relative to Issuer B's, an appropriate trade is to:",
+      "options": [
+        "buy protection on A and sell protection on B.",
+        "sell protection on A and buy protection on B.",
+        "sell protection on both issuers."
+      ],
+      "answer_index": 1,
+      "rationale": "Selling protection is long A's credit; buying protection is short B's credit."
+    },
+    {
+      "id": 27,
+      "difficulty": "CFA-style exam level",
+      "title": "Curve-flattening hedge",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "Concern about near-term default but not long-term default is most consistent with:",
+      "options": [
+        "selling short-maturity protection and buying long-maturity protection.",
+        "selling protection at both maturities.",
+        "buying short-maturity protection and selling long-maturity protection."
+      ],
+      "answer_index": 2,
+      "rationale": "A bearish flattening view expects short spreads to rise relative to long spreads."
+    },
+    {
+      "id": 28,
+      "difficulty": "CFA-style exam level",
+      "title": "Credit-event vote",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "An ISDA regional Determinations Committee declares a credit event with:",
+      "options": [
+        "a 12-of-15 supermajority.",
+        "a simple vote of any 8 members.",
+        "unanimous consent of all protection sellers."
+      ],
+      "answer_index": 0,
+      "rationale": "The committee has 15 members and requires 12 votes to declare a credit event."
+    },
+    {
+      "id": 29,
+      "difficulty": "CFA-style exam level",
+      "title": "Succession event",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "If a corporate reorganization makes responsibility for debt unclear, a declared succession event can:",
+      "options": [
+        "automatically cancel all CDS without payment.",
+        "modify or split the CDS among successor obligors.",
+        "convert every CDS into equity."
+      ],
+      "answer_index": 1,
+      "rationale": "The Determinations Committee interprets the successor obligation and may allocate the contract among entities."
+    },
+    {
+      "id": 30,
+      "difficulty": "CFA-style exam level",
+      "title": "Physical settlement",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Under physical settlement, the protection buyer generally:",
+      "options": [
+        "retains all debt and receives only LGD in cash.",
+        "delivers equity and receives the auction recovery amount.",
+        "delivers eligible debt and receives the CDS notional."
+      ],
+      "answer_index": 2,
+      "rationale": "Physical settlement exchanges deliverable debt for the notional amount."
+    },
+    {
+      "id": 31,
+      "difficulty": "CFA-style exam level",
+      "title": "Credit correlation",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Holding other inputs equal, greater default correlation within a protected portfolio generally makes protection:",
+      "options": [
+        "more costly.",
+        "less costly because diversification rises.",
+        "unaffected because index names are equally weighted."
+      ],
+      "answer_index": 0,
+      "rationale": "Higher connectedness of defaults reduces diversification and raises protection cost."
+    },
+    {
+      "id": 32,
+      "difficulty": "CFA-style exam level",
+      "title": "Central clearing",
+      "source_ref": "LM5 printed pp. 277-284, PDF pp. 285-292",
+      "stem": "Central clearing supports CDS markets primarily by:",
+      "options": [
+        "eliminating every reference-entity default.",
+        "collecting/distributing payments, imposing margin, and marking positions to market.",
+        "replacing the ISDA definitions with exchange listing rules."
+      ],
+      "answer_index": 1,
+      "rationale": "Clearinghouses manage collateral and payment mechanics while facilitating offsetting transactions."
+    },
+    {
+      "id": 33,
+      "difficulty": "Very difficult",
+      "title": "Counterparty risk",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "Buying CDS protection does not eliminate all credit risk because the buyer also faces:",
+      "options": [
+        "no exposure once premiums begin.",
+        "only the reference entity's equity volatility.",
+        "the risk that the protection seller cannot perform."
+      ],
+      "answer_index": 2,
+      "rationale": "The protection promise itself creates counterparty credit exposure."
+    },
+    {
+      "id": 34,
+      "difficulty": "Very difficult",
+      "title": "Actual versus auction recovery",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "A protection buyer who also owns the debt must accept that:",
+      "options": [
+        "auction recovery can differ from ultimate realized recovery on the debt.",
+        "auction recovery is guaranteed to equal final liquidation proceeds.",
+        "cash settlement ignores the cheapest-to-deliver obligation."
+      ],
+      "answer_index": 0,
+      "rationale": "The auction supplies a timely settlement recovery estimate, not the final realized recovery."
+    },
+    {
+      "id": 35,
+      "difficulty": "Very difficult",
+      "title": "Naked sovereign CDS",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "According to the module, naked CDS positions are:",
+      "options": [
+        "universally prohibited in every market.",
+        "generally permitted, but naked sovereign CDS are banned in Europe.",
+        "permitted only when the protection buyer owns the bond."
+      ],
+      "answer_index": 1,
+      "rationale": "The source notes the specific European restriction on naked sovereign CDS."
+    },
+    {
+      "id": 36,
+      "difficulty": "Very difficult",
+      "title": "Parallel curve shift",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "For an expected parallel widening in spreads, longer-maturity CDS protection generally has:",
+      "options": [
+        "lower value sensitivity regardless of duration.",
+        "zero sensitivity because only curve shape matters.",
+        "greater value sensitivity than shorter-maturity protection."
+      ],
+      "answer_index": 2,
+      "rationale": "Longer-duration CDS generally respond more to a common spread shift."
+    },
+    {
+      "id": 37,
+      "difficulty": "Very difficult",
+      "title": "Leveraged-buyout trade",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "Anticipating a debt-financed leveraged buyout, a cross-market trade consistent with the module is:",
+      "options": [
+        "buy the target's equity and buy CDS protection on the increasingly leveraged issuer.",
+        "short the target's equity and sell protection on the issuer.",
+        "buy the target's equity and sell protection on the issuer."
+      ],
+      "answer_index": 0,
+      "rationale": "The equity can rise on the bid while added leverage can widen CDS spreads."
+    },
+    {
+      "id": 38,
+      "difficulty": "Very difficult",
+      "title": "Index-component arbitrage",
+      "source_ref": "LM5 printed pp. 292-300, PDF pp. 300-308",
+      "stem": "An index-versus-components trade depends critically on:",
+      "options": [
+        "the impossibility of spread differences.",
+        "convergence after accounting for potentially significant transaction costs.",
+        "physical delivery of every index constituent."
+      ],
+      "answer_index": 1,
+      "rationale": "The source cautions that costs can eliminate the apparent convergence profit."
+    },
+    {
+      "id": 39,
+      "difficulty": "Very difficult",
+      "title": "Premium termination",
+      "source_ref": "LM5 printed pp. 275-282, PDF pp. 283-290",
+      "stem": "After a covered credit event occurs and the CDS is settled, the protection buyer's periodic premiums:",
+      "options": [
+        "continue unchanged through maturity.",
+        "are converted into bond coupons.",
+        "terminate rather than continuing to contractual maturity."
+      ],
+      "answer_index": 2,
+      "rationale": "The payment series ends when the credit event triggers settlement."
+    },
+    {
+      "id": 40,
+      "difficulty": "Very difficult",
+      "title": "Convergence at expiry",
+      "source_ref": "LM5 printed pp. 290-292, PDF pp. 298-300",
+      "stem": "If no credit event occurs and a CDS approaches expiration, its spread should generally:",
+      "options": [
+        "converge toward zero as the remaining default window disappears.",
+        "converge toward the standardized coupon regardless of risk.",
+        "rise without bound because recovery becomes irrelevant."
+      ],
+      "answer_index": 0,
+      "rationale": "With no default and almost no protection period remaining, the CDS spread approaches zero."
+    }
+  ]
+}

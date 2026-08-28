@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="generate-cfa-numerical-workbook">
+  <meta name="workbook-spec-sha256" content="7f82205b05dea54d8fef4c375b7c290d0e71edba0ac85f9dcf64449814de34d1">
+  <title>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</title>
+  <style>
+    :root { color-scheme: light; font-family: "Times New Roman", Times, Georgia, serif; color: #111; background: #eee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 12mm 13mm 9mm; background: #fff; display: flex; flex-direction: column; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+    .page-header { border-bottom: 0.3mm solid #888; padding-bottom: 2.2mm; margin-bottom: 3.2mm; }
+    .header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8mm; }
+    h1 { font-size: 15pt; line-height: 1.15; margin: 0; }
+    .subtitle, .page-progress { color: #555; font-size: 8.5pt; line-height: 1.25; }
+    .subtitle { margin-top: 1mm; }
+    .page-progress { white-space: nowrap; }
+    .questions { flex: 1; display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+    .question { flex: 1 1 0; min-height: 0; border: 0.3mm solid #aaa; border-radius: 2.5mm; padding: 3mm 3.5mm; display: flex; flex-direction: column; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
+    .question.full { flex: 1 1 auto; }
+    h2 { font-size: 12.5pt; line-height: 1.15; margin: 0 0 1.3mm; }
+    .difficulty, .answer-line, .working-label { font-size: 8.8pt; font-weight: 700; color: #4d4d4d; }
+    .stem { font-size: 9.6pt; line-height: 1.28; margin: 2mm 0 1.5mm; white-space: pre-line; }
+    .rounding { margin: 1.2mm 0 0.7mm; color: #4d4d4d; font-size: 8.8pt; font-style: italic; }
+    .answer-line { color: #111; display: flex; align-items: flex-end; gap: 3mm; }
+    .answer-rule { flex: 1; border-bottom: 0.25mm solid #333; height: 3.5mm; }
+    .working-label { margin-top: 2.2mm; }
+    .working-space { flex: 1; min-height: 16mm; margin-top: 1.2mm; display: flex; flex-direction: column; }
+    .writing-rule { flex: 1 1 0; min-height: 2mm; border-bottom: 0.2mm solid #c9c9c9; }
+    table { width: 100%; border-collapse: collapse; }
+    .exhibit { margin: 1.2mm 0; font-size: 8.2pt; }
+    th, td { border: 0.2mm solid #aaa; text-align: left; padding: 1mm 1.4mm; vertical-align: top; }
+    th { background: #e8e8e8; font-weight: 700; }
+    .page-footer { display: flex; justify-content: space-between; gap: 6mm; padding-top: 2mm; color: #666; font-size: 7.2pt; }
+    .answer-sheet h1 { font-size: 18pt; margin-bottom: 1.2mm; }
+    .answer-intro { color: #555; font-size: 9pt; margin: 0 0 4mm; }
+    .answer-table { font-size: 8pt; }
+    .answer-table th, .answer-table td { padding: 1.2mm 1.5mm; }
+    .answer-table .q-col { width: 8%; }
+    .answer-table .difficulty-col { width: 23%; }
+    .answer-table .answer-col { width: 22%; }
+    .answer-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; width: 210mm; height: 297mm; min-height: 297mm; box-shadow: none; }
+    }
+    @media screen {
+      .sheet { box-shadow: 0 1mm 4mm rgba(0,0,0,.16); }
+    }
+  </style>
+</head>
+<body>
+<section class="sheet question-sheet" aria-label="Question page 1 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 1/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="1" data-difficulty="Easy">
+  <h2>Question 1 - Annual CDS coupon</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A five-year investment-grade CDS has USD 8,000,000 notional and a standardized annual coupon of 1.00%. Calculate the annual coupon payment while the contract remains outstanding.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="2" data-difficulty="Easy">
+  <h2>Question 2 - Loss given default</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A CDS auction establishes a recovery rate of 37.00%. Calculate loss given default as a percentage of notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>1</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 2 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 2/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="3" data-difficulty="Easy">
+  <h2>Question 3 - Cash-settlement payout</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A CDS has EUR 12,000,000 notional. The auction recovery rate is 42.00%. Calculate the cash-settlement payment from protection seller to protection buyer.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="4" data-difficulty="Easy">
+  <h2>Question 4 - Equal index weight</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A CDS index contains 125 equally weighted reference entities. Calculate each entity&#x27;s percentage weight.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>2</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 3 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 3/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="5" data-difficulty="Easy">
+  <h2>Question 5 - Notional per index name</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An investor sells USD 500,000,000 protection using an equally weighted 125-name CDS index. Calculate the notional credit exposure to one constituent.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="6" data-difficulty="Easy">
+  <h2>Question 6 - Remaining index notional</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A USD 240,000,000 equally weighted 100-name index experiences one constituent default. Calculate the index notional remaining after that name is removed.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>3</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 4 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 4/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="7" data-difficulty="Easy">
+  <h2>Question 7 - One-period CDS spread</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A one-year CDS has a 2.50% probability of default and an expected recovery rate of 40%. Ignoring time value, calculate the approximate fair CDS spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="8" data-difficulty="Easy">
+  <h2>Question 8 - One-period survival probability</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A borrower&#x27;s one-year hazard rate is 3.20%. Calculate the conditional probability of survival for the year.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>4</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 5 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 5/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="9" data-difficulty="Easy">
+  <h2>Question 9 - Expected credit loss</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">Expected exposure is USD 7,500,000, one-year probability of default is 1.80%, and recovery rate is 45%. Calculate expected loss before discounting.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="10" data-difficulty="Easy">
+  <h2>Question 10 - Approximate upfront premium</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A CDS spread is 180 bp, its standardized coupon is 100 bp, and effective duration is 4.0 years. Calculate the approximate upfront premium as a percentage of notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>5</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 6 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 6/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="11" data-difficulty="Easy">
+  <h2>Question 11 - CDS price from upfront premium</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A high-yield CDS has a 650 bp spread, a 500 bp standardized coupon, and duration of 5.0 years. Calculate its approximate price per 100 par.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="12" data-difficulty="Easy">
+  <h2>Question 12 - Spread from an upfront premium</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An investment-grade CDS has a 100 bp coupon, duration of 4.5 years, and a 2.25% upfront premium paid by the protection buyer. Calculate the approximate CDS spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>6</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 7 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 7/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="13" data-difficulty="Easy">
+  <h2>Question 13 - Protection buyer gain</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An investor buys USD 10,000,000 CDS protection. The spread widens from 240 bp to 310 bp and current duration is 4.0 years. Calculate the buyer&#x27;s approximate gain.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="14" data-difficulty="Easy">
+  <h2>Question 14 - Protection seller gain</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An investor sells EUR 6,000,000 CDS protection. The spread narrows from 190 bp to 140 bp and current duration is 3.5 years. Calculate the seller&#x27;s approximate gain.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>7</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 8 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 8/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="15" data-difficulty="Easy">
+  <h2>Question 15 - Approximate CDS price change</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A CDS spread widens by 85 bp and its current duration is 4.6 years. Calculate the approximate percentage price change for the protection buyer.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="16" data-difficulty="Easy">
+  <h2>Question 16 - Bond credit spread</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A corporate bond yields 6.40% and the market reference rate is 2.90%. Calculate the bond&#x27;s credit spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>8</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 9 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 9/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="17" data-difficulty="Easy">
+  <h2>Question 17 - CDS-bond basis</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A corporate bond yields 7.00%, the market reference rate is 2.50%, and comparable CDS protection trades at 425 bp. Define basis as CDS spread minus bond credit spread. Calculate the basis.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="18" data-difficulty="Easy">
+  <h2>Question 18 - Credit-curve slope</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A company&#x27;s two-year CDS spread is 160 bp and its seven-year CDS spread is 285 bp. Calculate the long-maturity spread minus the short-maturity spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>9</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 10 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 10/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="19" data-difficulty="CFA-style exam level">
+  <h2>Question 19 - Cheapest-to-deliver recovery rate</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Following a credit event, eligible senior unsecured obligations trade at 46%, 39%, and 43% of par. Calculate the recovery rate used for CDS settlement.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="20" data-difficulty="CFA-style exam level">
+  <h2>Question 20 - Combined cash-settlement proceeds</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor owns USD 10,000,000 face of an eligible bond trading at 48% of par and also owns USD 10,000,000 of CDS protection. The auction recovery rate, set by a cheaper eligible obligation, is 40%. If the investor cash settles the CDS and sells the bond, calculate total proceeds.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>10</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 11 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 11/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="21" data-difficulty="CFA-style exam level">
+  <h2>Question 21 - Cash versus physical settlement advantage</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor owns GBP 6,000,000 face of an eligible bond trading at 52% of par and holds GBP 6,000,000 CDS protection. The auction recovery rate is 44%. Calculate cash-settlement proceeds minus physical-settlement proceeds.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="22" data-difficulty="CFA-style exam level">
+  <h2>Question 22 - Auction-based settlement</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A credit event occurs on a CDS with CAD 15,000,000 notional. The auction price of the cheapest-to-deliver obligation is 31.50 per 100 par. Calculate the CDS cash payout.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>11</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 12 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 12/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="23" data-difficulty="CFA-style exam level">
+  <h2>Question 23 - Partially hedged recovery</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor owns USD 20,000,000 face of a defaulted bond now worth 35% of par and has USD 12,000,000 CDS protection. The CDS auction recovery rate is 30%. Calculate combined proceeds from selling the bond and cash settling the CDS.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="24" data-difficulty="CFA-style exam level">
+  <h2>Question 24 - Net constituent exposure</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor sells USD 625,000,000 protection through a 125-name equally weighted index and buys USD 3,500,000 single-name protection on one constituent. Calculate net notional credit exposure to that constituent.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>12</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 13 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 13/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="25" data-difficulty="CFA-style exam level">
+  <h2>Question 25 - Percentage of constituent hedged</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor sells EUR 300,000,000 protection through a 75-name equally weighted index and buys EUR 2,600,000 single-name protection on one constituent. Calculate the percentage of that constituent exposure hedged.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="26" data-difficulty="CFA-style exam level">
+  <h2>Question 26 - Index payout for one default</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A 100-name equally weighted high-yield CDS index has USD 400,000,000 notional. One constituent defaults and its auction recovery rate is 25%. Calculate the protection payment attributable to that constituent.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>13</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 14 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 14/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="27" data-difficulty="CFA-style exam level">
+  <h2>Question 27 - Notional after multiple defaults</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A 125-name equally weighted index begins with EUR 750,000,000 notional. Three constituents subsequently default and are removed. Calculate the remaining index notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="28" data-difficulty="CFA-style exam level">
+  <h2>Question 28 - Coupon on reduced index notional</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A 100-name CDS index starts with USD 1,000,000,000 notional and a standardized 5.00% annual coupon. Four constituents default and are removed. Calculate the annual coupon on the remaining index notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>14</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 15 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 15/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="29" data-difficulty="CFA-style exam level">
+  <h2>Question 29 - Cumulative survival probability</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Annual conditional hazard rates for Years 1-3 are 1.00%, 1.60%, and 2.20%. Calculate the probability of surviving through Year 3.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="30" data-difficulty="CFA-style exam level">
+  <h2>Question 30 - Cumulative probability of default</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A borrower has a constant annual hazard rate of 2.40% for five years. Calculate the probability of default at some point during the five years.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>15</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 16 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 16/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="31" data-difficulty="CFA-style exam level">
+  <h2>Question 31 - Unconditional Year 3 default probability</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Conditional hazard rates are 1.20% in Year 1, 1.80% in Year 2, and 2.50% in Year 3. Calculate the unconditional probability that default occurs specifically during Year 3.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="32" data-difficulty="CFA-style exam level">
+  <h2>Question 32 - Present value of expected loss</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A one-period exposure of EUR 10,000,000 has a 3.00% probability of default, a 35% recovery rate, and settlement in two years. Discount at a 2.00% annual risk-free rate. Calculate the present value of expected loss.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>16</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 17 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 17/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="33" data-difficulty="CFA-style exam level">
+  <h2>Question 33 - Three-year credit valuation adjustment</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A constant USD 6,000,000 exposure has annual conditional hazard rates of 1.00%, 1.50%, and 2.00%, a 40% recovery rate, and a 3.00% annual risk-free discount rate. Assume default occurs only at each year-end. Calculate the sum of discounted expected losses over three years.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="34" data-difficulty="CFA-style exam level">
+  <h2>Question 34 - Dollar upfront payment</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A CDS has USD 14,000,000 notional, a 425 bp spread, a 500 bp standardized coupon, and 3.6-year duration. Calculate the signed upfront payment from the protection buyer&#x27;s perspective; a negative answer means the seller pays the buyer.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>17</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 18 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 18/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="35" data-difficulty="CFA-style exam level">
+  <h2>Question 35 - Price above par</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A CDS has a 70 bp spread, a 100 bp standardized coupon, and duration of 4.2 years. Calculate the approximate CDS price per 100 par.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="36" data-difficulty="CFA-style exam level">
+  <h2>Question 36 - Duration implied by upfront premium</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A CDS spread is 720 bp, its standardized coupon is 500 bp, and the protection buyer pays an 11.00% upfront premium. Calculate the effective duration used in the approximation.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>18</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 19 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 19/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="37" data-difficulty="CFA-style exam level">
+  <h2>Question 37 - Recover the standardized coupon</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A CDS has a 360 bp spread, an approximate price of 89.60 per 100 par, and effective duration of 4.0 years. Calculate the fixed annual coupon in basis points.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="38" data-difficulty="CFA-style exam level">
+  <h2>Question 38 - Default probability from spread</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A one-period CDS spread is 210 bp and expected recovery is 30%. Using spread ≈ probability of default × loss given default, calculate the implied probability of default.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>19</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 20 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 20/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="39" data-difficulty="CFA-style exam level">
+  <h2>Question 39 - Protection buyer loss</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A protection buyer holds GBP 9,000,000 notional. The spread narrows from 420 bp to 300 bp and duration is 3.8 years. Calculate the buyer&#x27;s approximate profit or loss, retaining the sign.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="40" data-difficulty="CFA-style exam level">
+  <h2>Question 40 - Recover CDS notional</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A protection buyer earns USD 315,000 when the spread widens from 150 bp to 220 bp. Current CDS duration is 4.5 years. Calculate the CDS notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>20</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 21 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 21/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="41" data-difficulty="CFA-style exam level">
+  <h2>Question 41 - Recover CDS duration</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A protection seller earns EUR 168,000 on EUR 8,000,000 notional when the spread narrows from 220 bp to 160 bp. Calculate the CDS duration used in the approximation.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="42" data-difficulty="CFA-style exam level">
+  <h2>Question 42 - Recover ending spread</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A protection buyer holds CAD 12,000,000 notional with duration of 3.2 years. Starting spread is 275 bp and the position gains CAD 230,400. Calculate the ending spread.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>21</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 22 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 22/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="43" data-difficulty="CFA-style exam level">
+  <h2>Question 43 - Long/short CDS profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor buys USD 5,000,000 protection on Company A, whose spread rises from 180 bp to 250 bp with duration 4.0, and sells USD 5,000,000 protection on Company B, whose spread falls from 220 bp to 190 bp with duration 3.5. Calculate the combined approximate profit.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="44" data-difficulty="CFA-style exam level">
+  <h2>Question 44 - Basis-trade convergence return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A bond yields 6.20%, the market reference rate is 2.40%, and comparable CDS protection costs 350 bp. If the bond and CDS credit spreads converge, calculate the gross spread return captured by buying the bond and buying protection.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>22</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 23 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 23/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="45" data-difficulty="CFA-style exam level">
+  <h2>Question 45 - Dollar basis-trade profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A bond yields 7.80%, the market reference rate is 3.10%, and comparable CDS protection costs 430 bp. On USD 15,000,000 notional, calculate the gross dollar profit if the 40 bp disparity converges fully, ignoring transaction and financing changes.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="46" data-difficulty="CFA-style exam level">
+  <h2>Question 46 - Long/short spread differential</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Immediately after a sector shock, Company A&#x27;s spread is 340 bp and Company B&#x27;s is 230 bp. At unwind, A is 315 bp and B is 165 bp. Calculate the change in A spread minus B spread from initiation to unwind.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>23</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 24 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 24/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="47" data-difficulty="CFA-style exam level">
+  <h2>Question 47 - Credit-curve steepening</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A company&#x27;s two-year and ten-year CDS spreads begin at 140 bp and 290 bp. Later they are 155 bp and 360 bp. Calculate the increase in the long-minus-short credit-curve slope.</p>
+  <p class="rounding">Round to 1 decimal place.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="48" data-difficulty="CFA-style exam level">
+  <h2>Question 48 - Duration-weighted curve-trade profit</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An investor buys USD 8,000,000 long-maturity protection with duration 6.0 and sells USD 8,000,000 short-maturity protection with duration 2.0. The long spread widens from 300 bp to 380 bp, while the short spread widens from 150 bp to 170 bp. Calculate the combined approximate profit.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>24</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 25 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 25/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="49" data-difficulty="Very difficult">
+  <h2>Question 49 - Settlement with seniority constraints</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A CDS reference obligation is senior unsecured. After default, available bonds are: senior secured at 58% of par, senior unsecured at 41%, another senior unsecured at 36%, and subordinated unsecured at 22%. An investor owns USD 9,000,000 face of the 41%-priced senior unsecured bond and matching CDS protection. Using only deliverable obligations of equal or higher seniority and the cheapest-to-deliver rule, calculate cash-settlement proceeds minus physical-settlement proceeds.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>25</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 26 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 26/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="50" data-difficulty="Very difficult">
+  <h2>Question 50 - Residual loss with mismatched recovery</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor owns EUR 25,000,000 face of a bond that recovers 46% of par after default and holds EUR 18,000,000 CDS protection. The CDS auction recovery rate is 38%. Calculate the investor&#x27;s net credit loss after applying the CDS payout to the bond loss.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>26</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 27 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 27/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="51" data-difficulty="Very difficult">
+  <h2>Question 51 - Payout for multiple index defaults</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A 125-name equally weighted CDS index has EUR 625,000,000 notional. Three constituents default with auction recovery rates of 20%, 35%, and 50%. Calculate the aggregate protection payment across the three names.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>27</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 28 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 28/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="52" data-difficulty="Very difficult">
+  <h2>Question 52 - Residual loss after single-name hedges</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor sells USD 480,000,000 protection through a 100-name equally weighted index. Two names default with recovery rates of 25% and 40%. Before default, the investor bought single-name protection of USD 3,000,000 and USD 2,000,000 on those names, respectively. Calculate the net payout the investor must make after receiving the single-name hedge payments.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>28</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 29 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 29/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="53" data-difficulty="Very difficult">
+  <h2>Question 53 - Cumulative default with changing hazards</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A five-year CDS has annual conditional hazard rates of 0.80%, 1.20%, 1.90%, 2.80%, and 4.00%. Calculate the probability of default at some point through Year 5 using full-precision survival probabilities.</p>
+  <p class="rounding">Round to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>29</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 30 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 30/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="54" data-difficulty="Very difficult">
+  <h2>Question 54 - Discrete protection and premium legs</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A three-year CDS has USD 5,000,000 notional, a 1.00% annual coupon, annual conditional hazard rates of 1.50%, 2.00%, and 3.00%, a 40% recovery rate, and a 2.50% annual risk-free rate. Assume default can occur only at year-end; the protection leg pays then, and each annual coupon is paid only if the entity survives that year-end. Calculate PV(protection leg) minus PV(premium leg).</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>30</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 31 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 31/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="55" data-difficulty="Very difficult">
+  <h2>Question 55 - Default probability implied by CDS price</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A one-period CDS is quoted at 96.40 per 100 par, has a 100 bp standardized coupon and 4.0-year duration, and expected recovery is 40%. First infer the spread from the price and then use spread ≈ probability of default × loss given default. Calculate the implied probability of default.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>31</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 32 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 32/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="56" data-difficulty="Very difficult">
+  <h2>Question 56 - Recovery rate implied by price and default risk</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A one-period CDS is quoted at 92.50 per 100 par, has a 500 bp standardized coupon and 5.0-year duration, and probability of default is 12.50%. Infer the spread from the CDS price and then calculate the implied recovery rate using spread ≈ probability of default × loss given default.</p>
+  <p class="rounding">Round to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>32</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 33 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 33/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="57" data-difficulty="Very difficult">
+  <h2>Question 57 - Unequal-notional relative-value trade</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor buys EUR 7,500,000 protection on Issuer X at 260 bp with duration 4.2 and sells EUR 10,000,000 protection on Issuer Y at 180 bp with duration 3.1. At unwind, X is at 330 bp and Y is at 145 bp. Calculate the combined approximate profit.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>33</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 34 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 34/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="58" data-difficulty="Very difficult">
+  <h2>Question 58 - Residual credit-spread hedge result</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor owns USD 20,000,000 of a bond with credit-spread duration 4.8 and buys matching-notional CDS protection with duration 4.2. The issuer&#x27;s credit spread widens from 200 bp to 325 bp. Using the duration approximations for both positions and ignoring interest-rate changes, calculate the combined bond-plus-CDS profit or loss, retaining the sign.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>34</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 35 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 35/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="59" data-difficulty="Very difficult">
+  <h2>Question 59 - Duration-balanced curve hedge</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An investor buys EUR 12,000,000 of long-maturity CDS protection with duration 7.5 and wants to sell short-maturity protection with duration 2.5 so that a parallel one-basis-point spread shift has zero first-order effect. Calculate the required short-maturity CDS notional.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>35</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 36 of 36">
+  <header class="page-header">
+    <div class="header-row"><h1>Fixed Income LM5 - Credit Default Swaps Numerical Workbook</h1><span class="page-progress">Question pages: 36/36</span></div>
+    <div class="subtitle">Original numerical practice | Credit Default Swaps</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="60" data-difficulty="Very difficult">
+  <h2>Question 60 - Index-versus-components convergence</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">The aggregate cost of single-name protection on an index portfolio is 145 bp while equivalent index protection costs 132 bp. A convergence trade has USD 50,000,000 notional and total round-trip transaction costs of 4 bp. Assuming full convergence, calculate net profit after transaction costs.</p>
+  <p class="rounding">Round to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>36</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 1 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="1"><td>1</td><td>Easy</td><td>Annual CDS coupon</td><td>80,000.00 USD</td></tr><tr data-answer-id="2"><td>2</td><td>Easy</td><td>Loss given default</td><td>63.00 %</td></tr><tr data-answer-id="3"><td>3</td><td>Easy</td><td>Cash-settlement payout</td><td>6,960,000.00 EUR</td></tr><tr data-answer-id="4"><td>4</td><td>Easy</td><td>Equal index weight</td><td>0.800 %</td></tr><tr data-answer-id="5"><td>5</td><td>Easy</td><td>Notional per index name</td><td>4,000,000.00 USD</td></tr><tr data-answer-id="6"><td>6</td><td>Easy</td><td>Remaining index notional</td><td>237,600,000.00 USD</td></tr><tr data-answer-id="7"><td>7</td><td>Easy</td><td>One-period CDS spread</td><td>150.0 bp</td></tr><tr data-answer-id="8"><td>8</td><td>Easy</td><td>One-period survival probability</td><td>96.80 %</td></tr><tr data-answer-id="9"><td>9</td><td>Easy</td><td>Expected credit loss</td><td>74,250.00 USD</td></tr><tr data-answer-id="10"><td>10</td><td>Easy</td><td>Approximate upfront premium</td><td>3.20 %</td></tr><tr data-answer-id="11"><td>11</td><td>Easy</td><td>CDS price from upfront premium</td><td>92.50 per 100 par</td></tr><tr data-answer-id="12"><td>12</td><td>Easy</td><td>Spread from an upfront premium</td><td>150.0 bp</td></tr><tr data-answer-id="13"><td>13</td><td>Easy</td><td>Protection buyer gain</td><td>280,000.00 USD</td></tr><tr data-answer-id="14"><td>14</td><td>Easy</td><td>Protection seller gain</td><td>105,000.00 EUR</td></tr><tr data-answer-id="15"><td>15</td><td>Easy</td><td>Approximate CDS price change</td><td>3.91 %</td></tr><tr data-answer-id="16"><td>16</td><td>Easy</td><td>Bond credit spread</td><td>350.0 bp</td></tr><tr data-answer-id="17"><td>17</td><td>Easy</td><td>CDS-bond basis</td><td>-25.0 bp</td></tr><tr data-answer-id="18"><td>18</td><td>Easy</td><td>Credit-curve slope</td><td>125.0 bp</td></tr><tr data-answer-id="19"><td>19</td><td>CFA-style exam level</td><td>Cheapest-to-deliver recovery rate</td><td>39.00 % of par</td></tr><tr data-answer-id="20"><td>20</td><td>CFA-style exam level</td><td>Combined cash-settlement proceeds</td><td>10,800,000.00 USD</td></tr><tr data-answer-id="21"><td>21</td><td>CFA-style exam level</td><td>Cash versus physical settlement advantage</td><td>480,000.00 GBP</td></tr><tr data-answer-id="22"><td>22</td><td>CFA-style exam level</td><td>Auction-based settlement</td><td>10,275,000.00 CAD</td></tr><tr data-answer-id="23"><td>23</td><td>CFA-style exam level</td><td>Partially hedged recovery</td><td>15,400,000.00 USD</td></tr><tr data-answer-id="24"><td>24</td><td>CFA-style exam level</td><td>Net constituent exposure</td><td>1,500,000.00 USD</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 1/3</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 2 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="25"><td>25</td><td>CFA-style exam level</td><td>Percentage of constituent hedged</td><td>65.00 %</td></tr><tr data-answer-id="26"><td>26</td><td>CFA-style exam level</td><td>Index payout for one default</td><td>3,000,000.00 USD</td></tr><tr data-answer-id="27"><td>27</td><td>CFA-style exam level</td><td>Notional after multiple defaults</td><td>732,000,000.00 EUR</td></tr><tr data-answer-id="28"><td>28</td><td>CFA-style exam level</td><td>Coupon on reduced index notional</td><td>48,000,000.00 USD</td></tr><tr data-answer-id="29"><td>29</td><td>CFA-style exam level</td><td>Cumulative survival probability</td><td>95.273 %</td></tr><tr data-answer-id="30"><td>30</td><td>CFA-style exam level</td><td>Cumulative probability of default</td><td>11.438 %</td></tr><tr data-answer-id="31"><td>31</td><td>CFA-style exam level</td><td>Unconditional Year 3 default probability</td><td>2.426 %</td></tr><tr data-answer-id="32"><td>32</td><td>CFA-style exam level</td><td>Present value of expected loss</td><td>187,427.91 EUR</td></tr><tr data-answer-id="33"><td>33</td><td>CFA-style exam level</td><td>Three-year credit valuation adjustment</td><td>149,595.46 USD</td></tr><tr data-answer-id="34"><td>34</td><td>CFA-style exam level</td><td>Dollar upfront payment</td><td>-378,000.00 USD</td></tr><tr data-answer-id="35"><td>35</td><td>CFA-style exam level</td><td>Price above par</td><td>101.260 per 100 par</td></tr><tr data-answer-id="36"><td>36</td><td>CFA-style exam level</td><td>Duration implied by upfront premium</td><td>5.00 years</td></tr><tr data-answer-id="37"><td>37</td><td>CFA-style exam level</td><td>Recover the standardized coupon</td><td>100.0 bp</td></tr><tr data-answer-id="38"><td>38</td><td>CFA-style exam level</td><td>Default probability from spread</td><td>3.000 %</td></tr><tr data-answer-id="39"><td>39</td><td>CFA-style exam level</td><td>Protection buyer loss</td><td>-410,400.00 GBP</td></tr><tr data-answer-id="40"><td>40</td><td>CFA-style exam level</td><td>Recover CDS notional</td><td>10,000,000.00 USD</td></tr><tr data-answer-id="41"><td>41</td><td>CFA-style exam level</td><td>Recover CDS duration</td><td>3.50 years</td></tr><tr data-answer-id="42"><td>42</td><td>CFA-style exam level</td><td>Recover ending spread</td><td>335.0 bp</td></tr><tr data-answer-id="43"><td>43</td><td>CFA-style exam level</td><td>Long/short CDS profit</td><td>192,500.00 USD</td></tr><tr data-answer-id="44"><td>44</td><td>CFA-style exam level</td><td>Basis-trade convergence return</td><td>0.30 %</td></tr><tr data-answer-id="45"><td>45</td><td>CFA-style exam level</td><td>Dollar basis-trade profit</td><td>60,000.00 USD</td></tr><tr data-answer-id="46"><td>46</td><td>CFA-style exam level</td><td>Long/short spread differential</td><td>40.0 bp</td></tr><tr data-answer-id="47"><td>47</td><td>CFA-style exam level</td><td>Credit-curve steepening</td><td>55.0 bp</td></tr><tr data-answer-id="48"><td>48</td><td>CFA-style exam level</td><td>Duration-weighted curve-trade profit</td><td>352,000.00 USD</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 2/3</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 3 of 3">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="49"><td>49</td><td>Very difficult</td><td>Settlement with seniority constraints</td><td>450,000.00 USD</td></tr><tr data-answer-id="50"><td>50</td><td>Very difficult</td><td>Residual loss with mismatched recovery</td><td>2,340,000.00 EUR</td></tr><tr data-answer-id="51"><td>51</td><td>Very difficult</td><td>Payout for multiple index defaults</td><td>9,750,000.00 EUR</td></tr><tr data-answer-id="52"><td>52</td><td>Very difficult</td><td>Residual loss after single-name hedges</td><td>3,030,000.00 USD</td></tr><tr data-answer-id="53"><td>53</td><td>Very difficult</td><td>Cumulative default with changing hazards</td><td>10.2829 %</td></tr><tr data-answer-id="54"><td>54</td><td>Very difficult</td><td>Discrete protection and premium legs</td><td>43,366.21 USD</td></tr><tr data-answer-id="55"><td>55</td><td>Very difficult</td><td>Default probability implied by CDS price</td><td>3.167 %</td></tr><tr data-answer-id="56"><td>56</td><td>Very difficult</td><td>Recovery rate implied by price and default risk</td><td>48.000 %</td></tr><tr data-answer-id="57"><td>57</td><td>Very difficult</td><td>Unequal-notional relative-value trade</td><td>329,000.00 EUR</td></tr><tr data-answer-id="58"><td>58</td><td>Very difficult</td><td>Residual credit-spread hedge result</td><td>-150,000.00 USD</td></tr><tr data-answer-id="59"><td>59</td><td>Very difficult</td><td>Duration-balanced curve hedge</td><td>36,000,000.00 EUR</td></tr><tr data-answer-id="60"><td>60</td><td>Very difficult</td><td>Index-versus-components convergence</td><td>45,000.00 USD</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 3/3</span></footer>
+</section>
+<script id="workbook-manifest" type="application/json">{"coverage": [{"edge": false, "id": "annual-standard-coupon", "topic": "Annual CDS coupon"}, {"edge": false, "id": "loss-given-default", "topic": "Loss given default"}, {"edge": false, "id": "cash-settlement-payout", "topic": "Cash-settlement payout"}, {"edge": false, "id": "index-equal-weight", "topic": "Equal index weight"}, {"edge": false, "id": "index-name-notional", "topic": "Notional per index name"}, {"edge": false, "id": "index-remaining-one-default", "topic": "Remaining index notional"}, {"edge": false, "id": "one-period-fair-spread", "topic": "One-period CDS spread"}, {"edge": false, "id": "one-period-survival", "topic": "One-period survival probability"}, {"edge": false, "id": "one-period-expected-loss", "topic": "Expected credit loss"}, {"edge": false, "id": "upfront-premium-basic", "topic": "Approximate upfront premium"}, {"edge": false, "id": "cds-price-basic", "topic": "CDS price from upfront premium"}, {"edge": false, "id": "spread-from-upfront-basic", "topic": "Spread from an upfront premium"}, {"edge": false, "id": "buyer-profit-widening", "topic": "Protection buyer gain"}, {"edge": false, "id": "seller-profit-narrowing", "topic": "Protection seller gain"}, {"edge": false, "id": "cds-price-change", "topic": "Approximate CDS price change"}, {"edge": false, "id": "bond-spread-over-reference", "topic": "Bond credit spread"}, {"edge": false, "id": "cds-bond-basis", "topic": "CDS-bond basis"}, {"edge": false, "id": "credit-curve-slope", "topic": "Credit-curve slope"}, {"edge": true, "id": "ctd-recovery-rate", "topic": "Cheapest-to-deliver recovery rate"}, {"edge": true, "id": "cash-settlement-total", "topic": "Combined cash-settlement proceeds"}, {"edge": true, "id": "cash-physical-advantage", "topic": "Cash versus physical settlement advantage"}, {"edge": false, "id": "auction-payout", "topic": "Auction-based settlement"}, {"edge": false, "id": "combined-bond-cds-recovery", "topic": "Partially hedged recovery"}, {"edge": false, "id": "index-net-name-exposure", "topic": "Net constituent exposure"}, {"edge": false, "id": "index-percent-hedged", "topic": "Percentage of constituent hedged"}, {"edge": false, "id": "index-default-payout", "topic": "Index payout for one default"}, {"edge": false, "id": "index-three-defaults", "topic": "Notional after multiple defaults"}, {"edge": false, "id": "index-coupon-after-defaults", "topic": "Coupon on reduced index notional"}, {"edge": false, "id": "multi-year-survival", "topic": "Cumulative survival probability"}, {"edge": false, "id": "multi-year-default", "topic": "Cumulative probability of default"}, {"edge": false, "id": "third-year-unconditional-default", "topic": "Unconditional Year 3 default probability"}, {"edge": false, "id": "discounted-expected-loss", "topic": "Present value of expected loss"}, {"edge": false, "id": "three-year-cva", "topic": "Three-year credit valuation adjustment"}, {"edge": true, "id": "dollar-upfront", "topic": "Dollar upfront payment"}, {"edge": true, "id": "negative-upfront-price", "topic": "Price above par"}, {"edge": false, "id": "recover-duration", "topic": "Duration implied by upfront premium"}, {"edge": false, "id": "recover-fixed-coupon", "topic": "Recover the standardized coupon"}, {"edge": false, "id": "pd-from-market-spread", "topic": "Default probability from spread"}, {"edge": true, "id": "buyer-loss-narrowing", "topic": "Protection buyer loss"}, {"edge": false, "id": "notional-from-profit", "topic": "Recover CDS notional"}, {"edge": false, "id": "duration-from-profit", "topic": "Recover CDS duration"}, {"edge": false, "id": "ending-spread-from-pnl", "topic": "Recover ending spread"}, {"edge": false, "id": "long-short-credit-pnl", "topic": "Long/short CDS profit"}, {"edge": false, "id": "basis-convergence-return", "topic": "Basis-trade convergence return"}, {"edge": false, "id": "basis-convergence-dollar", "topic": "Dollar basis-trade profit"}, {"edge": false, "id": "relative-spread-widening", "topic": "Long/short spread differential"}, {"edge": false, "id": "curve-steepening", "topic": "Credit-curve steepening"}, {"edge": false, "id": "curve-trade-pnl", "topic": "Duration-weighted curve-trade profit"}, {"edge": true, "id": "settlement-seniority-selection", "topic": "Settlement with seniority constraints"}, {"edge": true, "id": "partial-hedge-residual-loss", "topic": "Residual loss with mismatched recovery"}, {"edge": false, "id": "index-multiple-recoveries", "topic": "Payout for multiple index defaults"}, {"edge": false, "id": "index-multi-name-hedge", "topic": "Residual loss after single-name hedges"}, {"edge": false, "id": "five-year-cumulative-hazard", "topic": "Cumulative default with changing hazards"}, {"edge": false, "id": "protection-minus-premium-leg", "topic": "Discrete protection and premium legs"}, {"edge": false, "id": "pd-from-cds-price", "topic": "Default probability implied by CDS price"}, {"edge": false, "id": "recovery-from-price-pd", "topic": "Recovery rate implied by price and default risk"}, {"edge": false, "id": "two-leg-relative-value-pnl", "topic": "Unequal-notional relative-value trade"}, {"edge": false, "id": "bond-cds-residual", "topic": "Residual credit-spread hedge result"}, {"edge": false, "id": "duration-balanced-curve", "topic": "Duration-balanced curve hedge"}, {"edge": false, "id": "index-components-convergence", "topic": "Index-versus-components convergence"}], "coverage_count": 60, "difficulty_counts": {"CFA-style exam level": 30, "Easy": 18, "Very difficult": 12}, "edge_count": 8, "question_count": 60, "questions": [{"answer": "80,000.00 USD", "coverage_ids": ["annual-standard-coupon"], "difficulty": "Easy", "id": 1}, {"answer": "63.00 %", "coverage_ids": ["loss-given-default"], "difficulty": "Easy", "id": 2}, {"answer": "6,960,000.00 EUR", "coverage_ids": ["cash-settlement-payout"], "difficulty": "Easy", "id": 3}, {"answer": "0.800 %", "coverage_ids": ["index-equal-weight"], "difficulty": "Easy", "id": 4}, {"answer": "4,000,000.00 USD", "coverage_ids": ["index-name-notional"], "difficulty": "Easy", "id": 5}, {"answer": "237,600,000.00 USD", "coverage_ids": ["index-remaining-one-default"], "difficulty": "Easy", "id": 6}, {"answer": "150.0 bp", "coverage_ids": ["one-period-fair-spread"], "difficulty": "Easy", "id": 7}, {"answer": "96.80 %", "coverage_ids": ["one-period-survival"], "difficulty": "Easy", "id": 8}, {"answer": "74,250.00 USD", "coverage_ids": ["one-period-expected-loss"], "difficulty": "Easy", "id": 9}, {"answer": "3.20 %", "coverage_ids": ["upfront-premium-basic"], "difficulty": "Easy", "id": 10}, {"answer": "92.50 per 100 par", "coverage_ids": ["cds-price-basic"], "difficulty": "Easy", "id": 11}, {"answer": "150.0 bp", "coverage_ids": ["spread-from-upfront-basic"], "difficulty": "Easy", "id": 12}, {"answer": "280,000.00 USD", "coverage_ids": ["buyer-profit-widening"], "difficulty": "Easy", "id": 13}, {"answer": "105,000.00 EUR", "coverage_ids": ["seller-profit-narrowing"], "difficulty": "Easy", "id": 14}, {"answer": "3.91 %", "coverage_ids": ["cds-price-change"], "difficulty": "Easy", "id": 15}, {"answer": "350.0 bp", "coverage_ids": ["bond-spread-over-reference"], "difficulty": "Easy", "id": 16}, {"answer": "-25.0 bp", "coverage_ids": ["cds-bond-basis"], "difficulty": "Easy", "id": 17}, {"answer": "125.0 bp", "coverage_ids": ["credit-curve-slope"], "difficulty": "Easy", "id": 18}, {"answer": "39.00 % of par", "coverage_ids": ["ctd-recovery-rate"], "difficulty": "CFA-style exam level", "id": 19}, {"answer": "10,800,000.00 USD", "coverage_ids": ["cash-settlement-total"], "difficulty": "CFA-style exam level", "id": 20}, {"answer": "480,000.00 GBP", "coverage_ids": ["cash-physical-advantage"], "difficulty": "CFA-style exam level", "id": 21}, {"answer": "10,275,000.00 CAD", "coverage_ids": ["auction-payout"], "difficulty": "CFA-style exam level", "id": 22}, {"answer": "15,400,000.00 USD", "coverage_ids": ["combined-bond-cds-recovery"], "difficulty": "CFA-style exam level", "id": 23}, {"answer": "1,500,000.00 USD", "coverage_ids": ["index-net-name-exposure"], "difficulty": "CFA-style exam level", "id": 24}, {"answer": "65.00 %", "coverage_ids": ["index-percent-hedged"], "difficulty": "CFA-style exam level", "id": 25}, {"answer": "3,000,000.00 USD", "coverage_ids": ["index-default-payout"], "difficulty": "CFA-style exam level", "id": 26}, {"answer": "732,000,000.00 EUR", "coverage_ids": ["index-three-defaults"], "difficulty": "CFA-style exam level", "id": 27}, {"answer": "48,000,000.00 USD", "coverage_ids": ["index-coupon-after-defaults"], "difficulty": "CFA-style exam level", "id": 28}, {"answer": "95.273 %", "coverage_ids": ["multi-year-survival"], "difficulty": "CFA-style exam level", "id": 29}, {"answer": "11.438 %", "coverage_ids": ["multi-year-default"], "difficulty": "CFA-style exam level", "id": 30}, {"answer": "2.426 %", "coverage_ids": ["third-year-unconditional-default"], "difficulty": "CFA-style exam level", "id": 31}, {"answer": "187,427.91 EUR", "coverage_ids": ["discounted-expected-loss"], "difficulty": "CFA-style exam level", "id": 32}, {"answer": "149,595.46 USD", "coverage_ids": ["three-year-cva"], "difficulty": "CFA-style exam level", "id": 33}, {"answer": "-378,000.00 USD", "coverage_ids": ["dollar-upfront"], "difficulty": "CFA-style exam level", "id": 34}, {"answer": "101.260 per 100 par", "coverage_ids": ["negative-upfront-price"], "difficulty": "CFA-style exam level", "id": 35}, {"answer": "5.00 years", "coverage_ids": ["recover-duration"], "difficulty": "CFA-style exam level", "id": 36}, {"answer": "100.0 bp", "coverage_ids": ["recover-fixed-coupon"], "difficulty": "CFA-style exam level", "id": 37}, {"answer": "3.000 %", "coverage_ids": ["pd-from-market-spread"], "difficulty": "CFA-style exam level", "id": 38}, {"answer": "-410,400.00 GBP", "coverage_ids": ["buyer-loss-narrowing"], "difficulty": "CFA-style exam level", "id": 39}, {"answer": "10,000,000.00 USD", "coverage_ids": ["notional-from-profit"], "difficulty": "CFA-style exam level", "id": 40}, {"answer": "3.50 years", "coverage_ids": ["duration-from-profit"], "difficulty": "CFA-style exam level", "id": 41}, {"answer": "335.0 bp", "coverage_ids": ["ending-spread-from-pnl"], "difficulty": "CFA-style exam level", "id": 42}, {"answer": "192,500.00 USD", "coverage_ids": ["long-short-credit-pnl"], "difficulty": "CFA-style exam level", "id": 43}, {"answer": "0.30 %", "coverage_ids": ["basis-convergence-return"], "difficulty": "CFA-style exam level", "id": 44}, {"answer": "60,000.00 USD", "coverage_ids": ["basis-convergence-dollar"], "difficulty": "CFA-style exam level", "id": 45}, {"answer": "40.0 bp", "coverage_ids": ["relative-spread-widening"], "difficulty": "CFA-style exam level", "id": 46}, {"answer": "55.0 bp", "coverage_ids": ["curve-steepening"], "difficulty": "CFA-style exam level", "id": 47}, {"answer": "352,000.00 USD", "coverage_ids": ["curve-trade-pnl"], "difficulty": "CFA-style exam level", "id": 48}, {"answer": "450,000.00 USD", "coverage_ids": ["settlement-seniority-selection"], "difficulty": "Very difficult", "id": 49}, {"answer": "2,340,000.00 EUR", "coverage_ids": ["partial-hedge-residual-loss"], "difficulty": "Very difficult", "id": 50}, {"answer": "9,750,000.00 EUR", "coverage_ids": ["index-multiple-recoveries"], "difficulty": "Very difficult", "id": 51}, {"answer": "3,030,000.00 USD", "coverage_ids": ["index-multi-name-hedge"], "difficulty": "Very difficult", "id": 52}, {"answer": "10.2829 %", "coverage_ids": ["five-year-cumulative-hazard"], "difficulty": "Very difficult", "id": 53}, {"answer": "43,366.21 USD", "coverage_ids": ["protection-minus-premium-leg"], "difficulty": "Very difficult", "id": 54}, {"answer": "3.167 %", "coverage_ids": ["pd-from-cds-price"], "difficulty": "Very difficult", "id": 55}, {"answer": "48.000 %", "coverage_ids": ["recovery-from-price-pd"], "difficulty": "Very difficult", "id": 56}, {"answer": "329,000.00 EUR", "coverage_ids": ["two-leg-relative-value-pnl"], "difficulty": "Very difficult", "id": 57}, {"answer": "-150,000.00 USD", "coverage_ids": ["bond-cds-residual"], "difficulty": "Very difficult", "id": 58}, {"answer": "36,000,000.00 EUR", "coverage_ids": ["duration-balanced-curve"], "difficulty": "Very difficult", "id": 59}, {"answer": "45,000.00 USD", "coverage_ids": ["index-components-convergence"], "difficulty": "Very difficult", "id": 60}], "spec_sha256": "7f82205b05dea54d8fef4c375b7c290d0e71edba0ac85f9dcf64449814de34d1"}</script>
+</body>
+</html>

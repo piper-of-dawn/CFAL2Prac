@@ -1,0 +1,311 @@
+{
+  "title": "Fixed Income LM1 - Concept Companion",
+  "subtitle": "Original conceptual practice | The Term Structure and Interest Rate Dynamics",
+  "disclaimer": "Not official CFA Institute material. Questions are original and source-locked.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 1: The Term Structure and Interest Rate Dynamics, printed pp. 3-67, PDF pp. 11-75"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "code": "c01",
+      "difficulty": "Easy",
+      "title": "Spot and forward curves",
+      "source_ref": "LM1 printed pp. 4-10, PDF pp. 12-18",
+      "stem": "When the annually compounded spot curve is flat, which relationship is most accurate?",
+      "options": [
+        "Forward rates equal spot rates.",
+        "Forward rates are above spot rates.",
+        "Forward rates are below spot rates."
+      ],
+      "answer_index": 0,
+      "rationale": "A flat spot curve implies equal spot and forward rates."
+    },
+    {
+      "id": 2,
+      "code": "c02",
+      "difficulty": "Easy",
+      "title": "Bootstrapping order",
+      "source_ref": "LM1 printed pp. 11-13, PDF pp. 19-21",
+      "stem": "Which description of bootstrapping is correct?",
+      "options": [
+        "Solve the longest spot rate first and work backward.",
+        "Solve spot rates from earliest to later maturities using prior results.",
+        "Average all par rates before solving any spot rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Bootstrapping uses each earlier spot-rate result as an input to the next maturity."
+    },
+    {
+      "id": 3,
+      "code": "c03",
+      "difficulty": "Easy",
+      "title": "Swap fixed rate",
+      "source_ref": "LM1 printed pp. 23-26, PDF pp. 31-34",
+      "stem": "In a plain-vanilla interest rate swap, the quoted swap rate applies to which leg?",
+      "options": [
+        "Floating-rate leg",
+        "Difference between both legs",
+        "Fixed-rate leg"
+      ],
+      "answer_index": 2,
+      "rationale": "The swap rate is the fixed rate that makes the swap value zero at initiation."
+    },
+    {
+      "id": 4,
+      "code": "c04",
+      "difficulty": "Easy",
+      "title": "TED spread interpretation",
+      "source_ref": "LM1 printed pp. 29-30, PDF pp. 37-38",
+      "stem": "A sharp increase in the TED spread most directly signals an increase in perceived:",
+      "options": [
+        "banking-sector credit and liquidity risk.",
+        "long-term inflation only.",
+        "government default risk only."
+      ],
+      "answer_index": 0,
+      "rationale": "TED compares a risky short-term reference rate with a same-maturity Treasury bill rate."
+    },
+    {
+      "id": 5,
+      "code": "c05",
+      "difficulty": "Easy",
+      "title": "Yield-curve level factor",
+      "source_ref": "LM1 printed pp. 35-38, PDF pp. 43-46",
+      "stem": "Which factor describes a broadly parallel movement of yields?",
+      "options": [
+        "Steepness",
+        "Level",
+        "Curvature"
+      ],
+      "answer_index": 1,
+      "rationale": "The level factor represents an upward or downward shift across maturities."
+    },
+    {
+      "id": 6,
+      "code": "c06",
+      "difficulty": "Easy",
+      "title": "Bond risk premium",
+      "source_ref": "LM1 printed pp. 42-43, PDF pp. 50-51",
+      "stem": "The bond risk premium is best described as:",
+      "options": [
+        "the historical coupon income on any corporate bond.",
+        "the current swap spread on a long-term government bond.",
+        "a forward-looking expected excess return over a short-term risk-free return."
+      ],
+      "answer_index": 2,
+      "rationale": "The module defines it as an expected excess return on a default-free longer-term bond."
+    },
+    {
+      "id": 7,
+      "code": "c07",
+      "difficulty": "CFA-style exam level",
+      "title": "Expected versus realized return",
+      "source_ref": "LM1 printed pp. 14-16, PDF pp. 22-24",
+      "stem": "A coupon bond is held to maturity and pays in full, but coupons are reinvested below its original YTM. Its realized return will most likely be:",
+      "options": [
+        "below the original YTM.",
+        "equal to the original YTM.",
+        "above the original YTM."
+      ],
+      "answer_index": 0,
+      "rationale": "Realizing the original YTM requires reinvestment of coupons at that YTM."
+    },
+    {
+      "id": 8,
+      "code": "c08",
+      "difficulty": "CFA-style exam level",
+      "title": "Active forward-curve view",
+      "source_ref": "LM1 printed pp. 17-20, PDF pp. 25-28",
+      "stem": "A manager expects future spot rates to be lower than rates implied by today's forward curve. Which position is most consistent with that view?",
+      "options": [
+        "Sell all longer-maturity bonds because their expected prices are too high.",
+        "Purchase bonds whose cash flows the market is discounting at overly high implied rates.",
+        "Remain indifferent because forward rates cannot affect expected returns."
+      ],
+      "answer_index": 1,
+      "rationale": "Lower realized spot rates than implied forwards increase bond values relative to market-neutral expectations."
+    },
+    {
+      "id": 9,
+      "code": "c09",
+      "difficulty": "CFA-style exam level",
+      "title": "Roll-down strategy",
+      "source_ref": "LM1 printed pp. 20-22, PDF pp. 28-30",
+      "stem": "Which condition is essential to the standard roll-down strategy described in the module?",
+      "options": [
+        "A downward-sloping curve with rising future yields",
+        "A flat curve with no maturity change",
+        "An upward-sloping curve that remains unchanged over the horizon"
+      ],
+      "answer_index": 2,
+      "rationale": "An unchanged upward-sloping curve lets the bond be valued at successively lower yields."
+    },
+    {
+      "id": 10,
+      "code": "c10",
+      "difficulty": "CFA-style exam level",
+      "title": "Swap benchmark selection",
+      "source_ref": "LM1 printed pp. 23-25, PDF pp. 31-33",
+      "stem": "Which institution is most likely to prefer the swap curve as its valuation benchmark?",
+      "options": [
+        "A wholesale bank that hedges its balance sheet with swaps",
+        "A retail bank with little swap exposure",
+        "A treasury office valuing only its own newly issued bills"
+      ],
+      "answer_index": 0,
+      "rationale": "Wholesale banks commonly align their valuation benchmark with swap-based hedging exposures."
+    },
+    {
+      "id": 11,
+      "code": "c11",
+      "difficulty": "CFA-style exam level",
+      "title": "Negative swap spread",
+      "source_ref": "LM1 printed pp. 26-30, PDF pp. 34-38",
+      "stem": "Which statement about swap spreads is consistent with the module's post-2008 discussion?",
+      "options": [
+        "Swap spreads must remain positive by no-arbitrage.",
+        "Long-maturity swap spreads can be negative because of market and regulatory constraints.",
+        "A negative spread proves the government bond has defaulted."
+      ],
+      "answer_index": 1,
+      "rationale": "The source documents persistent negative long-maturity spreads and discusses duration demand and dealer constraints."
+    },
+    {
+      "id": 12,
+      "code": "c12",
+      "difficulty": "CFA-style exam level",
+      "title": "Liquidity preference theory",
+      "source_ref": "LM1 printed pp. 30-32, PDF pp. 38-40",
+      "stem": "An upward-sloping curve under liquidity preference theory most accurately implies:",
+      "options": [
+        "future short rates must rise by exactly the curve's slope.",
+        "each maturity yield is determined independently of every other maturity.",
+        "expected rates may rise, remain flat, or even fall mildly once a positive liquidity premium is included."
+      ],
+      "answer_index": 2,
+      "rationale": "A positive maturity-related liquidity premium biases forward rates above expected future spot rates."
+    },
+    {
+      "id": 13,
+      "code": "c13",
+      "difficulty": "CFA-style exam level",
+      "title": "Segmented markets",
+      "source_ref": "LM1 printed p. 32, PDF p. 40",
+      "stem": "A large increase in long-maturity government issuance raises long yields while other maturities barely move. Which theory most directly explains this result?",
+      "options": [
+        "Segmented markets theory",
+        "Local expectations theory",
+        "Pure expectations theory"
+      ],
+      "answer_index": 0,
+      "rationale": "Segmented markets treats supply and demand in maturity sectors as independent yield determinants."
+    },
+    {
+      "id": 14,
+      "code": "c14",
+      "difficulty": "CFA-style exam level",
+      "title": "Preferred habitat",
+      "source_ref": "LM1 printed pp. 32-34, PDF pp. 40-42",
+      "stem": "Under preferred habitat theory, what induces investors to leave their preferred maturity range?",
+      "options": [
+        "A rule that premiums always rise with maturity",
+        "A premium that compensates for added price or reinvestment risk",
+        "A guarantee of the one-period risk-free return"
+      ],
+      "answer_index": 1,
+      "rationale": "Investors require compensation to move into a less-preferred maturity habitat."
+    },
+    {
+      "id": 15,
+      "code": "c15",
+      "difficulty": "CFA-style exam level",
+      "title": "Shaping risk",
+      "source_ref": "LM1 printed pp. 35-41, PDF pp. 43-49",
+      "stem": "Which measure is least adequate by itself for a nonparallel change in the yield curve?",
+      "options": [
+        "Key rate durations",
+        "Level, steepness, and curvature sensitivities",
+        "Effective duration"
+      ],
+      "answer_index": 2,
+      "rationale": "Effective duration primarily measures a small parallel benchmark-curve shift."
+    },
+    {
+      "id": 16,
+      "code": "c16",
+      "difficulty": "CFA-style exam level",
+      "title": "Volatility drivers",
+      "source_ref": "LM1 printed pp. 38-39, PDF pp. 46-47",
+      "stem": "Which pairing is most consistent with the module's evidence?",
+      "options": [
+        "Short rates—monetary policy; long rates—real economy and inflation",
+        "Short rates—inflation only; long rates—monetary policy only",
+        "Short and long rates—identical drivers and volatility"
+      ],
+      "answer_index": 0,
+      "rationale": "The module associates short-rate volatility with monetary policy and long-rate volatility with real activity and inflation."
+    },
+    {
+      "id": 17,
+      "code": "c17",
+      "difficulty": "Very difficult",
+      "title": "Local expectations theory",
+      "source_ref": "LM1 printed pp. 30-31, PDF pp. 38-39",
+      "stem": "Under local expectations theory, which claim applies over a short holding period?",
+      "options": [
+        "Longer bonds must earn a larger return because liquidity premiums always dominate.",
+        "Bonds of different maturities are expected to earn the same one-period risk-free return.",
+        "Yields at each maturity are independent of other maturities."
+      ],
+      "answer_index": 1,
+      "rationale": "Local expectations preserves risk neutrality only over short holding periods."
+    },
+    {
+      "id": 18,
+      "code": "c18",
+      "difficulty": "Very difficult",
+      "title": "Preferred habitat and QE",
+      "source_ref": "LM1 printed pp. 32-34, PDF pp. 40-42",
+      "stem": "A central bank buys heavily in a targeted maturity sector. Under preferred habitat theory, the most likely immediate effect in that sector is:",
+      "options": [
+        "lower bond prices and higher yields because supply rises.",
+        "no yield effect because maturities are perfect substitutes.",
+        "higher bond prices and lower yields as demand rises."
+      ],
+      "answer_index": 2,
+      "rationale": "Targeted purchases increase demand, raising prices and reducing yields in that habitat."
+    },
+    {
+      "id": 19,
+      "code": "c19",
+      "difficulty": "Very difficult",
+      "title": "Monetary policy and curve shape",
+      "source_ref": "LM1 printed pp. 42-45, PDF pp. 50-53",
+      "stem": "During an expansion, a central bank raises short rates more than long rates. Which curve movement and trade are mutually consistent?",
+      "options": [
+        "Bearish flattening; buy long bonds and short short bonds for a flattening view",
+        "Bullish steepening; short long bonds and buy short bonds",
+        "Bullish flattening; shorten duration across all maturities"
+      ],
+      "answer_index": 0,
+      "rationale": "Rising rates make the move bearish; a larger short-rate rise flattens the curve, favoring long versus short exposure for that view."
+    },
+    {
+      "id": 20,
+      "code": "c20",
+      "difficulty": "Very difficult",
+      "title": "Flight to quality",
+      "source_ref": "LM1 printed pp. 44-45, PDF pp. 52-53",
+      "stem": "During severe market stress, long government yields fall more than short yields. Which description is most accurate?",
+      "options": [
+        "Restrictive policy associated with bearish flattening",
+        "A flight to quality associated with bullish flattening",
+        "A fiscal supply shock associated with bearish steepening"
+      ],
+      "answer_index": 1,
+      "rationale": "A flight to quality can drive long government yields down disproportionately, producing bullish flattening."
+    }
+  ]
+}

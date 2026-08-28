@@ -362,5 +362,733 @@
     },
     "correct_answer": "B",
     "explanation": "<h3>First Principles Thinking: diversification must cover the whole credit-risk map</h3><p><strong>B is correct.</strong> An important aspect of asset quality is diversifying credit risk across the entire asset base, including loans and investments, and among counterparties.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A single counterparty creates credit concentration even if that counterparty currently appears strong. <strong>C:</strong> Diversifying only the loan book leaves a concentration in investments, so it does not diversify the entire asset base.</p>"
+  },
+  {
+    "id": 29,
+    "model": "ChatGPT",
+    "topic": "Effective management balance",
+    "stem": "Which action best reflects effective management of a financial institution?",
+    "options": {
+      "A": "Avoiding every profit opportunity so that the institution takes no risk",
+      "B": "Identifying appropriate profit opportunities while simultaneously managing risk",
+      "C": "Pursuing every profit opportunity and reviewing the risks afterward"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: profit and risk must be handled together</h3><p><strong>B is correct.</strong> Effective management identifies and exploits appropriate profit opportunities while simultaneously managing risk. Neither side of that balance can be ignored.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Avoiding every opportunity fails to identify and exploit appropriate profit opportunities. <strong>C:</strong> Managing risk only afterward is not simultaneous risk management.</p>"
+  },
+  {
+    "id": 30,
+    "model": "ChatGPT",
+    "topic": "Legal and regulatory compliance",
+    "stem": "A bank earns strong profits but repeatedly fails to comply with laws and regulations. What does this indicate about management effectiveness?",
+    "options": {
+      "A": "Management is effective because profits outweigh compliance failures",
+      "B": "Management is not fully effective because compliance is essential",
+      "C": "Compliance matters only when the bank's overall performance is weak"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: profit does not cancel the duty to comply</h3><p><strong>B is correct.</strong> Compliance with laws and regulations is essential for all types of entities, including banks. Strong profits do not make repeated compliance failures consistent with effective management.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Profitability cannot replace an essential compliance requirement. <strong>C:</strong> Compliance is essential regardless of whether overall performance is strong or weak.</p>"
+  },
+  {
+    "id": 31,
+    "model": "ChatGPT",
+    "topic": "Strong governance structure",
+    "stem": "Which board structure provides the strongest evidence of effective governance?",
+    "options": {
+      "A": "A dependent board that permits self-dealing but limits compensation",
+      "B": "An independent board that permits excessive compensation but prohibits self-dealing",
+      "C": "An independent board that avoids both excessive compensation and self-dealing"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: independence must be paired with clean conduct</h3><p><strong>C is correct.</strong> A strong governance structure has an independent board that avoids excessive compensation and self-dealing.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Dependence and self-dealing both conflict with the stated governance attributes. <strong>B:</strong> Independence is positive, but permitting excessive compensation still weakens the governance evidence.</p>"
+  },
+  {
+    "id": 32,
+    "model": "ChatGPT",
+    "topic": "Sound internal controls",
+    "stem": "Which observation is a direct indicator of management effectiveness?",
+    "options": {
+      "A": "The bank maintains sound internal controls",
+      "B": "The bank has no internal controls because its board is independent",
+      "C": "The bank replaces internal controls with strong recent profits"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: controls are evidence of how management operates</h3><p><strong>A is correct.</strong> Sound internal controls are an indicator of management effectiveness.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Board independence does not remove the need for sound internal controls. <strong>C:</strong> Recent profits do not replace controls as an indicator of management effectiveness.</p>"
+  },
+  {
+    "id": 33,
+    "model": "ChatGPT",
+    "topic": "Transparent management communication",
+    "stem": "Two otherwise similar banks differ in how management communicates. Which bank shows the stronger management indicator?",
+    "options": {
+      "A": "The bank whose management communicates transparently",
+      "B": "The bank whose management shares information only after risks produce losses",
+      "C": "The bank whose management keeps risk information opaque while maintaining internal controls"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: transparent communication is visible evidence</h3><p><strong>A is correct.</strong> Transparent management communication is an indicator of management effectiveness.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Delayed disclosure after losses is not transparent communication. <strong>C:</strong> Sound controls are useful, but they do not turn opaque communication into a positive indicator.</p>"
+  },
+  {
+    "id": 34,
+    "model": "ChatGPT",
+    "topic": "Financial reporting quality",
+    "stem": "Which reporting feature supports a favorable assessment of management effectiveness?",
+    "options": {
+      "A": "High reported earnings regardless of how they were measured",
+      "B": "Frequent reporting changes that make periods difficult to compare",
+      "C": "High-quality financial reporting"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the quality of the report matters, not just its headline</h3><p><strong>C is correct.</strong> Financial reporting quality is an indicator of management effectiveness.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A high earnings number alone does not establish financial reporting quality. <strong>B:</strong> Changes that obstruct comparison do not provide the stated positive reporting indicator.</p>"
+  },
+  {
+    "id": 35,
+    "model": "ChatGPT",
+    "topic": "Overall performance indicator",
+    "stem": "Across all types of entities, what is ultimately the most reliable indicator of management effectiveness?",
+    "options": {
+      "A": "Board independence by itself",
+      "B": "Overall performance",
+      "C": "Transparent communication by itself"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: individual signals feed into the final performance test</h3><p><strong>B is correct.</strong> Across all entities, overall performance is ultimately the most reliable indicator of management effectiveness.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Board independence is important governance evidence, but it is not identified as the ultimate indicator. <strong>C:</strong> Transparent communication is also useful evidence, but overall performance is the most reliable final indicator.</p>"
+  },
+  {
+    "id": 36,
+    "model": "ChatGPT",
+    "topic": "Financial institution risk control",
+    "stem": "Which capability is particularly important when assessing management at a financial institution?",
+    "options": {
+      "A": "The ability to identify and control risk",
+      "B": "The ability to identify profit opportunities while leaving risk control entirely to the board",
+      "C": "The ability to maintain legal compliance without measuring or monitoring other risks"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: bank management is especially about seeing and controlling risk</h3><p><strong>A is correct.</strong> For a financial institution, the ability to identify and control risk is a particularly important aspect of management capability.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Directors set guidance and oversight, but senior managers still must implement risk procedures while pursuing appropriate profit opportunities. <strong>C:</strong> Legal compliance is essential, but it does not replace measuring and monitoring credit, market, operating, legal, and other risks.</p>"
+  },
+  {
+    "id": 37,
+    "model": "ChatGPT",
+    "topic": "Risks managed by financial institutions",
+    "stem": "Which set contains only risks that bank management should be able to identify and control?",
+    "options": {
+      "A": "Credit risk, dividend risk, and board-independence risk",
+      "B": "Market risk, compensation risk, and reporting-frequency risk",
+      "C": "Credit risk, market risk, operating risk, and legal risk"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: bank risk control spans several named risk families</h3><p><strong>C is correct.</strong> The curriculum specifically includes credit, market, operating, and legal risks among the risks financial-institution management must identify and control.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Dividend risk and board-independence risk are not part of the stated list. <strong>B:</strong> Compensation and reporting frequency are not identified as the named risk categories in this list.</p>"
+  },
+  {
+    "id": 38,
+    "model": "ChatGPT",
+    "topic": "Board risk exposure guidance",
+    "stem": "Who sets a bank's overall guidance on risk exposure levels?",
+    "options": {
+      "A": "External investors",
+      "B": "The bank's directors",
+      "C": "Only the bank's senior managers"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: the board sets the risk boundaries</h3><p><strong>B is correct.</strong> A bank's directors set overall guidance on risk exposure levels.</p><p>Why the other options are wrong</p><p><strong>A:</strong> External investors do not set the bank's internal risk exposure guidance. <strong>C:</strong> Senior managers implement procedures, but the directors set the overall guidance.</p>"
+  },
+  {
+    "id": 39,
+    "model": "ChatGPT",
+    "topic": "Board implementation policies",
+    "stem": "Which risk-management task belongs to a bank's directors?",
+    "options": {
+      "A": "Setting appropriate implementation policies",
+      "B": "Personally measuring every daily risk exposure",
+      "C": "Replacing all senior-management risk procedures"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: directors establish the policy framework</h3><p><strong>A is correct.</strong> Directors set appropriate implementation policies as part of their overall guidance on bank risk.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Senior managers develop the effective procedures for measuring and monitoring risk. <strong>C:</strong> Directors provide guidance and oversight; they do not replace the procedures senior managers must develop and implement.</p>"
+  },
+  {
+    "id": 40,
+    "model": "ChatGPT",
+    "topic": "Board oversight",
+    "stem": "After setting risk guidance and policies, what additional role do bank directors perform?",
+    "options": {
+      "A": "They personally operate the detailed procedures for measuring every risk",
+      "B": "They transfer responsibility for risk monitoring to external investors",
+      "C": "They provide oversight of bank management"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: policy needs board-level oversight</h3><p><strong>C is correct.</strong> Bank directors provide oversight of bank management in addition to setting overall risk guidance and appropriate implementation policies.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Senior managers develop and implement the detailed risk-measurement procedures; directors oversee them. <strong>B:</strong> External investors may assess management, but they do not take over the directors' oversight role.</p>"
+  },
+  {
+    "id": 41,
+    "model": "ChatGPT",
+    "topic": "Senior management risk procedures",
+    "stem": "What must a bank's senior managers develop and implement?",
+    "options": {
+      "A": "Overall guidance on risk exposure levels and appropriate implementation policies",
+      "B": "Effective procedures for measuring and monitoring risks",
+      "C": "Oversight of bank management on behalf of the board"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: senior managers turn guidance into working procedures</h3><p><strong>B is correct.</strong> Senior managers must develop and implement effective procedures for measuring and monitoring risks.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Directors set the overall risk guidance and appropriate policies. <strong>C:</strong> Directors provide oversight of bank management rather than management overseeing itself on the board's behalf.</p>"
+  },
+  {
+    "id": 42,
+    "model": "ChatGPT",
+    "topic": "Consistency with board risk guidance",
+    "stem": "A bank's senior managers create detailed risk-monitoring procedures. What condition must those procedures satisfy?",
+    "options": {
+      "A": "They must be consistent with the directors' risk guidance",
+      "B": "They must replace the directors' risk guidance",
+      "C": "They must focus on profit opportunities and exclude risk limits"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: procedures operate inside the board's boundaries</h3><p><strong>A is correct.</strong> Senior managers' procedures for measuring and monitoring risk must be consistent with the guidance set by the bank's directors.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Management procedures implement rather than replace board guidance. <strong>C:</strong> Effective management considers profit opportunities while managing risk, so procedures cannot exclude risk limits.</p>"
+  },
+  {
+    "id": 43,
+    "model": "ChatGPT",
+    "topic": "Purpose of bank earnings",
+    "stem": "What should a financial institution's earnings ideally provide to its capital providers?",
+    "options": {
+      "A": "An adequate return on capital",
+      "B": "A return that is unrelated to the capital supplied",
+      "C": "A return only when trading income is positive"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: capital providers expect an adequate return</h3><p><strong>A is correct.</strong> A financial institution should ideally generate enough earnings to provide an adequate return on capital to its capital providers.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The stated objective directly links earnings to the capital supplied by capital providers. <strong>C:</strong> The return objective is not limited to periods with positive trading income.</p>"
+  },
+  {
+    "id": 44,
+    "model": "ChatGPT",
+    "topic": "Stockholder rewards",
+    "stem": "Which pair describes how earnings can reward a bank's stockholders?",
+    "options": {
+      "A": "Only distributions of earnings, never capital appreciation",
+      "B": "Lower loan impairment allowances and higher deposits",
+      "C": "Capital appreciation and distributions of earnings"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: stockholders can benefit through value or distributions</h3><p><strong>C is correct.</strong> Earnings can reward stockholders through capital appreciation, distributions of earnings, or both.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This wrongly excludes capital appreciation. <strong>B:</strong> Allowances and deposits are not the two stated forms of stockholder reward.</p>"
+  },
+  {
+    "id": 45,
+    "model": "ChatGPT",
+    "topic": "High-quality earnings",
+    "stem": "Which earnings profile is highest quality?",
+    "options": {
+      "A": "Biased estimates and earnings from sustainable items",
+      "B": "Unbiased estimates and earnings from sustainable rather than non-recurring items",
+      "C": "Unbiased estimates and earnings mainly from non-recurring items"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: quality requires honest estimates and repeatable sources</h3><p><strong>B is correct.</strong> High-quality earnings use unbiased accounting estimates and come from sustainable rather than non-recurring items.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Sustainable sources do not cure biased estimates. <strong>C:</strong> Unbiased estimates do not make non-recurring earnings sustainable.</p>"
+  },
+  {
+    "id": 46,
+    "model": "ChatGPT",
+    "topic": "Collective loan loss estimates",
+    "stem": "A bank estimates losses for its loan portfolio collectively using historical loss statistics. What should it do next?",
+    "options": {
+      "A": "Use the historical statistics alone because management judgment would reduce quality",
+      "B": "Replace the historical statistics entirely with the value of collateral",
+      "C": "Supplement the historical statistics with judgment about possible future deviations"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: history is a base, not the whole forecast</h3><p><strong>C is correct.</strong> Historical loan-loss statistics can provide a basis for a collective estimate, but management must supplement them with judgment about how the future may deviate from the past.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Historical analysis alone is insufficient under the stated approach. <strong>B:</strong> Collateral assessment is relevant to individual loans and does not replace the collective portfolio analysis.</p>"
+  },
+  {
+    "id": 47,
+    "model": "ChatGPT",
+    "topic": "Individual loan loss estimates",
+    "stem": "When estimating the loss on an individual loan, which pair should the bank assess?",
+    "options": {
+      "A": "The likelihood of borrower default or bankruptcy and the value of collateral",
+      "B": "Historical portfolio losses and the bank's trading income",
+      "C": "The bank's deposit rate and the borrower's original loan rate"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: an individual loan turns on repayment and recovery</h3><p><strong>A is correct.</strong> Estimating loss on an individual loan requires assessing the likelihood of the borrower's default or bankruptcy and the value of any collateral.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Historical portfolio analysis relates to collective loss estimation, and trading income does not determine this individual loan loss. <strong>C:</strong> The two stated assessments concern borrower failure and collateral value, not the two interest rates.</p>"
+  },
+  {
+    "id": 48,
+    "model": "ChatGPT",
+    "topic": "Observable fair values",
+    "stem": "An investment's fair value is based directly on observable market prices. How much valuation judgment is generally required?",
+    "options": {
+      "A": "Extensive judgment because every fair value is Level 3",
+      "B": "Little judgment",
+      "C": "The same judgment as when no observable market price exists"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: direct market evidence reduces estimation</h3><p><strong>B is correct.</strong> When an investment's fair value is based on observable market prices, valuation requires little judgment.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Observable market prices do not make every fair value a Level 3 estimate. <strong>C:</strong> Judgment increases when fair value cannot be based on observable market prices.</p>"
+  },
+  {
+    "id": 49,
+    "model": "ChatGPT",
+    "topic": "Level 1 fair value inputs",
+    "stem": "Which input is Level 1 in the fair value hierarchy?",
+    "options": {
+      "A": "A quoted price for a similar instrument in an active market",
+      "B": "A model using an unobservable estimate of volatility",
+      "C": "A quoted price for the identical instrument in an active market"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: Level 1 is an exact active-market match</h3><p><strong>C is correct.</strong> Level 1 inputs are quoted prices for identical financial assets or liabilities in active markets.</p><p>Why the other options are wrong</p><p><strong>A:</strong> A quoted price for a similar instrument is a Level 2 input. <strong>B:</strong> An unobservable model input is Level 3.</p>"
+  },
+  {
+    "id": 50,
+    "model": "ChatGPT",
+    "topic": "Level 2 fair value inputs",
+    "stem": "A bank values an instrument using the quoted price of a similar instrument in an active market. Which fair value level applies?",
+    "options": {
+      "A": "Level 2",
+      "B": "Level 1",
+      "C": "Level 3"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: observable but not identical points to Level 2</h3><p><strong>A is correct.</strong> A quoted price for a similar instrument in an active market is observable, but it is not the active-market price of the identical instrument, so it is Level 2.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Level 1 requires an identical instrument in an active market. <strong>C:</strong> Level 3 uses significant unobservable inputs, unlike the observable quoted price in the stem.</p>"
+  },
+  {
+    "id": 51,
+    "model": "ChatGPT",
+    "topic": "Level 3 fair value inputs",
+    "stem": "A private equity investment is valued with estimated future cash flows and a discount rate that cannot be objectively observed. Which fair value level applies?",
+    "options": {
+      "A": "Level 1 because the model produces one precise value",
+      "B": "Level 3 because significant inputs are unobservable",
+      "C": "Level 2 because all discounted cash flow models use observable inputs"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: an unobservable model input makes the valuation Level 3</h3><p><strong>B is correct.</strong> A Level 3 valuation relies on one or more significant unobservable inputs. Estimated cash flows and a discount rate determined by the modeler fit that description.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Model precision does not create an active-market price for an identical asset. <strong>C:</strong> The stem explicitly says the inputs cannot be objectively observed, so they do not qualify as Level 2 observable inputs.</p>"
+  },
+  {
+    "id": 52,
+    "model": "ChatGPT",
+    "topic": "Net interest income",
+    "stem": "A bank earns EUR 12 of interest on loans and pays EUR 5 of interest on the deposits supporting those loans. What is net interest income?",
+    "options": {
+      "A": "EUR 5",
+      "B": "EUR 17",
+      "C": "EUR 7"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: net interest income is interest earned minus interest paid</h3><p><strong>C is correct.</strong> Net interest income equals interest earned on loans minus interest paid on the deposits supporting them. EUR 12 minus EUR 5 equals EUR 7.</p><p>Why the other options are wrong</p><p><strong>A:</strong> EUR 5 is only the interest expense on deposits. <strong>B:</strong> EUR 17 adds interest expense instead of subtracting it.</p>"
+  },
+  {
+    "id": 53,
+    "model": "ChatGPT",
+    "topic": "Typical bank earnings sources",
+    "stem": "Which set contains the three general sources that typically comprise a bank's earnings?",
+    "options": {
+      "A": "Net interest income, service income, and trading income",
+      "B": "Loan principal, customer deposits, and regulatory capital",
+      "C": "Service income, loan impairment allowances, and customer deposits"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: separate earnings flows from balance sheet amounts</h3><p><strong>A is correct.</strong> A bank's earnings typically comprise net interest income, service income, and trading income.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Loan principal, deposits, and capital are balance sheet amounts rather than the three stated earnings sources. <strong>C:</strong> A loan impairment allowance and customer deposits are not earnings sources.</p>"
+  },
+  {
+    "id": 54,
+    "model": "ChatGPT",
+    "topic": "Trading income volatility",
+    "stem": "Among net interest income, service income, and trading income, which source is typically the most volatile?",
+    "options": {
+      "A": "Service income",
+      "B": "Trading income",
+      "C": "Net interest income"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: trading income is the least steady of the three</h3><p><strong>B is correct.</strong> Trading income is typically the most volatile of the three general bank earnings sources.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Service income is generally a more sustainable source than trading income. <strong>C:</strong> Net interest income is also generally more sustainable than trading income, although high volatility within it can signal interest rate risk.</p>"
+  },
+  {
+    "id": 55,
+    "model": "ChatGPT",
+    "topic": "Sustainable earnings composition",
+    "stem": "Which change would typically make a bank's earnings composition more sustainable?",
+    "options": {
+      "A": "A greater share of trading income and a smaller share of service income",
+      "B": "Replacing net interest income with non-recurring gains",
+      "C": "A greater share of net interest income and service income relative to trading income"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: steadier sources support sustainability</h3><p><strong>C is correct.</strong> A greater proportion of net interest income and service income is typically more sustainable than a greater proportion of trading income.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This increases the share of the typically most volatile source. <strong>B:</strong> Non-recurring gains reduce rather than improve earnings sustainability.</p>"
+  },
+  {
+    "id": 56,
+    "model": "ChatGPT",
+    "topic": "Net interest income volatility",
+    "stem": "A bank's net interest income becomes highly volatile. What might this indicate?",
+    "options": {
+      "A": "Excessive interest rate risk exposure",
+      "B": "Greater earnings sustainability by definition",
+      "C": "Excessive trading-income risk rather than interest rate risk"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: unstable interest income can reveal rate exposure</h3><p><strong>A is correct.</strong> Lower volatility within net interest income is desirable, and highly volatile net interest income could indicate excessive interest rate risk exposure.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Higher volatility does not make an earnings source more sustainable. <strong>C:</strong> Trading income is typically volatile, but the stem specifically identifies volatility in net interest income, which points to interest rate exposure.</p>"
+  },
+  {
+    "id": 57,
+    "model": "ChatGPT",
+    "topic": "Systemic importance of bank liquidity",
+    "stem": "Why is adequate liquidity especially important for a bank compared with a typical non-bank company?",
+    "options": {
+      "A": "A bank has no current liabilities other than deposits",
+      "B": "A non-bank's liquidity failure always affects the entire economy first",
+      "C": "A bank's failure to honor current liabilities could affect an entire economy"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: a bank's liquidity problem can spread beyond its own chain</h3><p><strong>C is correct.</strong> Banks are systemically important, so a bank's failure to honor a current liability could affect an entire economy rather than primarily its own supply chain.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Deposits are the primary component of bank current liabilities, but the source does not say they are the only component. <strong>B:</strong> A non-bank liquidity failure would primarily affect that entity's own supply chain.</p>"
+  },
+  {
+    "id": 58,
+    "model": "ChatGPT",
+    "topic": "Bank current liabilities",
+    "stem": "What typically constitutes the primary component of a bank's current liabilities?",
+    "options": {
+      "A": "Loans to customers",
+      "B": "Deposits",
+      "C": "Highly liquid assets"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: customer deposits are funding owed back</h3><p><strong>B is correct.</strong> Deposits constitute the primary component of a bank's current liabilities.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Loans to customers are bank assets, not current liabilities. <strong>C:</strong> Highly liquid assets support liquidity but remain assets rather than current liabilities.</p>"
+  },
+  {
+    "id": 59,
+    "model": "ChatGPT",
+    "topic": "Basel III liquidity motivation",
+    "stem": "What lesson from the 2008 financial crisis helped motivate a global liquidity standard?",
+    "options": {
+      "A": "Some banks faced sudden liquidity difficulty despite having adequate capital",
+      "B": "Adequate capital automatically prevented every bank liquidity problem",
+      "C": "Only banks with no insured deposits experienced liquidity pressure"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: capital strength and immediate liquidity are different defenses</h3><p><strong>A is correct.</strong> Sudden illiquidity during the financial crisis caused difficulty for some banks even though they had an adequate capital base, motivating Basel III's global liquidity standards.</p><p>Why the other options are wrong</p><p><strong>B:</strong> The crisis showed that adequate capital did not automatically prevent liquidity difficulty. <strong>C:</strong> The stated motivation was sudden system-wide liquidity pressure, not the absence of insured deposits.</p>"
+  },
+  {
+    "id": 60,
+    "model": "ChatGPT",
+    "topic": "Basel III liquidity standards",
+    "stem": "Which pair names the two Basel III minimum liquidity standards discussed in the CAMELS framework?",
+    "options": {
+      "A": "Common Equity Tier 1 Ratio and Total Capital Ratio",
+      "B": "Liquidity Coverage Ratio and Net Stable Funding Ratio",
+      "C": "Net Interest Margin and Provision Coverage Ratio"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: one ratio covers stress cash needs and one covers stable funding</h3><p><strong>B is correct.</strong> Basel III introduced the Liquidity Coverage Ratio and the Net Stable Funding Ratio as the two minimum liquidity standards discussed here.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Those are capital adequacy ratios rather than the two liquidity standards. <strong>C:</strong> Those are not the named Basel III minimum liquidity standards.</p>"
+  },
+  {
+    "id": 61,
+    "model": "ChatGPT",
+    "topic": "Liquidity Coverage Ratio calculation",
+    "stem": "A bank holds EUR 90 of highly liquid assets and expects EUR 100 of cash outflows during a one-month stress scenario. What is its Liquidity Coverage Ratio?",
+    "options": {
+      "A": "10%",
+      "B": "111%",
+      "C": "90%"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: liquid assets sit over stressed outflows</h3><p><strong>C is correct.</strong> The Liquidity Coverage Ratio is highly liquid assets divided by expected cash outflows in the one-month stress scenario. EUR 90 divided by EUR 100 equals 90%.</p><p>Why the other options are wrong</p><p><strong>A:</strong> 10% is the shortfall relative to 100, not the ratio. <strong>B:</strong> 111% reverses the numerator and denominator by dividing EUR 100 by EUR 90.</p>"
+  },
+  {
+    "id": 62,
+    "model": "ChatGPT",
+    "topic": "Liquidity Coverage Ratio denominator",
+    "stem": "What belongs in the denominator of the Liquidity Coverage Ratio?",
+    "options": {
+      "A": "Anticipated one-month liquidity needs in a stress scenario",
+      "B": "Available stable funding with a term longer than one year",
+      "C": "All assets on the bank's balance sheet"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: LCR asks what cash may leave during one stressed month</h3><p><strong>A is correct.</strong> The denominator of the Liquidity Coverage Ratio is the bank's expected cash outflows, defined as anticipated one-month liquidity needs in a stress scenario.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Available stable funding is the numerator of the Net Stable Funding Ratio. <strong>C:</strong> LCR does not use total balance sheet assets as its denominator.</p>"
+  },
+  {
+    "id": 63,
+    "model": "ChatGPT",
+    "topic": "Liquidity Coverage Ratio numerator",
+    "stem": "Which assets belong in the numerator of the Liquidity Coverage Ratio?",
+    "options": {
+      "A": "Every asset, including those that cannot be sold quickly",
+      "B": "Only long-dated loans funded by short-term deposits",
+      "C": "Highly liquid assets that are easily convertible into cash"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the numerator must be usable cash protection</h3><p><strong>C is correct.</strong> The LCR numerator includes highly liquid assets that are easily convertible into cash.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Assets that cannot be converted easily do not qualify merely because they are assets. <strong>B:</strong> Long-dated loans are not the highly liquid assets used to cover one-month stressed outflows.</p>"
+  },
+  {
+    "id": 64,
+    "model": "ChatGPT",
+    "topic": "Liquidity Coverage Ratio target",
+    "stem": "A bank reports a Liquidity Coverage Ratio of 100%. How does this compare with the stated Basel III target minimum?",
+    "options": {
+      "A": "It is below the target because the ratio must be greater than 100%",
+      "B": "It meets the target minimum exactly",
+      "C": "It is above the target because the target is 95%"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: the LCR floor is exactly 100%</h3><p><strong>B is correct.</strong> The stated target minimum for the Liquidity Coverage Ratio is 100%, so a ratio of 100% meets it exactly.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Greater than 100% is the stated target for the Net Stable Funding Ratio, not the LCR wording used here. <strong>C:</strong> 95% is an available stable funding factor for certain deposits, not the LCR target.</p>"
+  },
+  {
+    "id": 65,
+    "model": "ChatGPT",
+    "topic": "Net Stable Funding Ratio calculation",
+    "stem": "A bank has EUR 120 of available stable funding and EUR 100 of required stable funding. What is its Net Stable Funding Ratio?",
+    "options": {
+      "A": "120%",
+      "B": "20%",
+      "C": "83%"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: available stable funding sits over required stable funding</h3><p><strong>A is correct.</strong> The Net Stable Funding Ratio is available stable funding divided by required stable funding. EUR 120 divided by EUR 100 equals 120%.</p><p>Why the other options are wrong</p><p><strong>B:</strong> 20% is only the excess of available over required funding relative to EUR 100. <strong>C:</strong> 83% reverses the ratio by dividing required funding by available funding.</p>"
+  },
+  {
+    "id": 66,
+    "model": "ChatGPT",
+    "topic": "Required stable funding",
+    "stem": "What determines the required stable funding in the denominator of the Net Stable Funding Ratio?",
+    "options": {
+      "A": "Only the amount of retail deposits",
+      "B": "The composition and maturity of the bank's asset base",
+      "C": "Only the bank's one-month stressed cash outflows"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: assets determine how much stable funding is required</h3><p><strong>B is correct.</strong> Required stable funding is a function of the composition and maturity of the bank's asset base.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Retail deposits are a funding source and therefore relate to available stable funding. <strong>C:</strong> One-month stressed outflows form the LCR denominator, not the NSFR denominator.</p>"
+  },
+  {
+    "id": 67,
+    "model": "ChatGPT",
+    "topic": "Available stable funding",
+    "stem": "Available stable funding in the numerator of the Net Stable Funding Ratio is based on what?",
+    "options": {
+      "A": "The composition and maturity of the bank's loan assets only",
+      "B": "The bank's anticipated cash outflows over one stressed month",
+      "C": "The composition and maturity of capital, deposits, and other liabilities"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: funding sources determine what stable funding is available</h3><p><strong>C is correct.</strong> Available stable funding is a function of the composition and maturity of the bank's funding sources, including capital, deposits, and other liabilities.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Asset composition and maturity determine required stable funding, not the available amount. <strong>B:</strong> One-month stressed outflows belong to the Liquidity Coverage Ratio.</p>"
+  },
+  {
+    "id": 68,
+    "model": "ChatGPT",
+    "topic": "Funding source stability",
+    "stem": "Two deposits have the same maturity. One comes from a retail customer and the other from a different type of counterparty. Which is generally considered more stable?",
+    "options": {
+      "A": "The retail customer deposit",
+      "B": "The other counterparty deposit",
+      "C": "They must receive identical stability treatment because maturity is the same"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: who provides the deposit matters as well as its maturity</h3><p><strong>A is correct.</strong> Deposits from retail customers are considered more stable than deposits with the same maturity from other counterparties.</p><p>Why the other options are wrong</p><p><strong>B:</strong> This reverses the stated stability relation. <strong>C:</strong> Equal maturity does not force equal treatment because the type of funding provider also matters.</p>"
+  },
+  {
+    "id": 69,
+    "model": "ChatGPT",
+    "topic": "Funding concentration",
+    "stem": "Why is obtaining an excessive proportion of funding from one source a liquidity concern?",
+    "options": {
+      "A": "The single source receives a higher stability weight merely because it is large",
+      "B": "The single source could be withdrawn",
+      "C": "The concentration removes any need to monitor maturity mismatches"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: one large funding tap can be turned off</h3><p><strong>B is correct.</strong> Excessive funding concentration exposes a bank to the risk that its single funding source could be withdrawn.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Stability depends on funding type and maturity, not on a source becoming dominant. <strong>C:</strong> Funding concentration and contractual maturity mismatch are separate liquidity risks, so monitoring one does not remove the other.</p>"
+  },
+  {
+    "id": 70,
+    "model": "ChatGPT",
+    "topic": "Contractual maturity mismatch",
+    "stem": "A bank funds long-term loans with short-term deposits. When does this maturity mismatch create liquidity risk?",
+    "options": {
+      "A": "When loan cash is received before any deposit matures",
+      "B": "Only when long-term rates are below short-term rates",
+      "C": "When maturing deposits require cash before borrowers repay the loans"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: funding can mature before the asset pays back</h3><p><strong>C is correct.</strong> Borrowing short and lending long creates liquidity risk when the bank must return cash on maturing deposits before it receives repayment from borrowers.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Receiving loan cash first would not create the timing shortfall described. <strong>B:</strong> The liquidity risk comes from mismatched cash timing, not only from the shape of interest rates.</p>"
+  },
+  {
+    "id": 71,
+    "model": "ChatGPT",
+    "topic": "Sources of market risk",
+    "stem": "Which set contains only market changes to which an entity may be exposed?",
+    "options": {
+      "A": "Interest rates, exchange rates, equity prices, and commodity prices",
+      "B": "Exchange rates, internal controls, and loan underwriting policies",
+      "C": "Interest rates, legal rulings, and board compensation"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: market risk comes from moving market prices and rates</h3><p><strong>A is correct.</strong> The market-risk changes identified are interest rates, exchange rates, equity prices, and commodity prices.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Internal controls and underwriting policies are management matters rather than market price or rate changes. <strong>C:</strong> Legal rulings and board compensation are not among the stated market variables.</p>"
+  },
+  {
+    "id": 72,
+    "model": "ChatGPT",
+    "topic": "Loan and deposit mismatches",
+    "stem": "Which set of loan-and-deposit mismatches can create exposure to market movements?",
+    "options": {
+      "A": "Loan allowances, regulatory capital tiers, or deposit insurance limits",
+      "B": "Board independence, internal controls, or reporting quality",
+      "C": "Maturity, repricing frequency, reference rates, or currency"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: mismatched contract terms transmit market changes</h3><p><strong>C is correct.</strong> Mismatches in maturity, repricing frequency, reference rates, or currency between loans and deposits create exposure to market movements.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Those items do not form the stated set of contractual mismatches. <strong>B:</strong> Those are management-capability indicators, not loan-and-deposit market mismatches.</p>"
+  },
+  {
+    "id": 73,
+    "model": "ChatGPT",
+    "topic": "Off-balance-sheet market risk",
+    "stem": "Which position can expose a bank to market risk even though it is off the balance sheet?",
+    "options": {
+      "A": "A cash balance with no linked market position",
+      "B": "A derivative position linked to exchange rates",
+      "C": "A customer loan with a reported allowance for loan losses"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: market exposure can exist beyond reported loans and deposits</h3><p><strong>B is correct.</strong> Off-balance-sheet exposures include derivatives positions linked to interest rates, exchange rates, equities, or commodities and can expose a bank to market risk.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The stem gives no linked market exposure for the cash balance. <strong>C:</strong> A reported customer loan is an on-balance-sheet asset rather than the requested off-balance-sheet position.</p>"
+  },
+  {
+    "id": 74,
+    "model": "ChatGPT",
+    "topic": "Adverse market changes",
+    "stem": "When assessing a bank's sensitivity to market risk, what effect of an adverse market change is especially important to understand?",
+    "options": {
+      "A": "Its effect on the bank's current Liquidity Coverage Ratio only",
+      "B": "Its effect on the bank's current loan loss allowance only",
+      "C": "Its effect on the bank's earnings"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: sensitivity asks how a market move reaches earnings</h3><p><strong>C is correct.</strong> Analysts should understand how an adverse change in interest rates, exchange rates, equity prices, or commodity prices would affect a bank's earnings.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The Liquidity Coverage Ratio is a liquidity measure and is not the sole focus of market sensitivity. <strong>B:</strong> Loan loss allowances concern credit-loss estimates and are not the sole earnings-focused market sensitivity measure requested.</p>"
+  },
+  {
+    "id": 75,
+    "model": "ChatGPT",
+    "topic": "Market risk management ability",
+    "stem": "Beyond measuring possible earnings effects, what else should an analyst evaluate under sensitivity to market risk?",
+    "options": {
+      "A": "The strength of the bank's ability to manage market risks",
+      "B": "The adequacy of the bank's allowance for expected loan losses",
+      "C": "The stability of the bank's funding sources relative to required stable funding"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: exposure matters together with the ability to manage it</h3><p><strong>A is correct.</strong> An analyst should evaluate the strength of a bank's ability to manage market risks as well as understand the possible earnings effect.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Loan loss allowance adequacy belongs to asset quality and earnings estimates, not the market-risk management test. <strong>C:</strong> Stable funding relative to required funding is assessed through liquidity analysis rather than market-risk management ability.</p>"
+  },
+  {
+    "id": 76,
+    "model": "ChatGPT",
+    "topic": "Market sensitivity disclosures",
+    "stem": "What do banks' market sensitivity disclosures typically show?",
+    "options": {
+      "A": "Only the current market price of every loan",
+      "B": "The earnings impact of a shift up or down in a market",
+      "C": "A guarantee of earnings under every future market condition"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: a sensitivity disclosure moves one market and observes earnings</h3><p><strong>B is correct.</strong> Banks disclose the sensitivity of earnings to different market conditions by showing the earnings impact of a shift up or down in a market.</p><p>Why the other options are wrong</p><p><strong>A:</strong> The disclosure concerns an earnings response to a market shift, not only current prices. <strong>C:</strong> Sensitivity analysis is an assessment under specified conditions, not a guarantee under every future condition.</p>"
+  },
+  {
+    "id": 77,
+    "model": "ChatGPT",
+    "topic": "Interest rates with matched terms",
+    "stem": "A hypothetical bank's assets and liabilities have identical interest rates, maturities, and repricing frequency. If interest rates rise, what happens to net interest income, assuming the bank has more assets than liabilities?",
+    "options": {
+      "A": "It rises because the bank has more assets than liabilities",
+      "B": "It stays unchanged because the contract terms match",
+      "C": "It falls because the liabilities always reprice first"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: equal rate changes act on unequal amounts</h3><p><strong>A is correct.</strong> Even with identical rates, maturities, and repricing frequency, a rate increase raises net interest income because a bank has more assets than liabilities.</p><p>Why the other options are wrong</p><p><strong>B:</strong> Matching terms do not offset the fact that the bank has a larger amount of assets. <strong>C:</strong> The stem states that repricing frequency is identical, so liabilities do not reprice first.</p>"
+  },
+  {
+    "id": 78,
+    "model": "ChatGPT",
+    "topic": "Loan and deposit rates",
+    "stem": "Which interest-rate relationship is generally presumed for a bank?",
+    "options": {
+      "A": "The rate paid to depositors is higher than the yield on loan assets",
+      "B": "The yield on loan assets is always equal to the rate paid to depositors",
+      "C": "The yield on loan assets is higher than the rate paid to depositors"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: the loan yield generally exceeds the funding rate</h3><p><strong>C is correct.</strong> The yield on a bank's loan assets is generally presumed to be higher than the rate it pays depositors, particularly consumer depositors.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This reverses the stated general relationship. <strong>B:</strong> Equal rates are a purely hypothetical setup, not the general presumption.</p>"
+  },
+  {
+    "id": 79,
+    "model": "ChatGPT",
+    "topic": "Term structure and bank yields",
+    "stem": "In a typical yield curve environment, how do longer-dated assets compare with shorter-dated funding sources, all else equal?",
+    "options": {
+      "A": "The longer-dated assets have a lower yield",
+      "B": "The longer-dated assets have a higher yield",
+      "C": "Their yields must be identical"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: a typical curve rewards the longer term</h3><p><strong>B is correct.</strong> In a typical yield curve environment, longer-dated assets have a higher yield than shorter-dated funding sources, all else equal.</p><p>Why the other options are wrong</p><p><strong>A:</strong> This reverses the stated typical term-structure relation. <strong>C:</strong> A typical yield curve does not require equal yields across different terms.</p>"
+  },
+  {
+    "id": 80,
+    "model": "ChatGPT",
+    "topic": "Repricing frequency",
+    "stem": "In a rising interest rate scenario, which structure would benefit a bank's earnings?",
+    "options": {
+      "A": "Liabilities reprice more frequently than assets",
+      "B": "Assets and liabilities never reprice",
+      "C": "Assets reprice more frequently than liabilities"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: faster asset repricing captures rising rates first</h3><p><strong>C is correct.</strong> Assets with greater repricing frequency than liabilities benefit earnings when interest rates rise.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Faster liability repricing would raise funding costs before asset yields adjust. <strong>B:</strong> Instruments that never reprice do not capture the stated benefit from rising rates.</p>"
+  },
+  {
+    "id": 81,
+    "model": "ChatGPT",
+    "topic": "Static sensitivity analysis",
+    "stem": "A bank presents the earnings effect of a rate change while assuming its asset-and-liability structure remains stationary. What kind of presentation is this?",
+    "options": {
+      "A": "A static interest rate sensitivity presentation",
+      "B": "A forecast that includes every future management action",
+      "C": "A liquidity ratio based on one-month cash outflows"
+    },
+    "correct_answer": "A",
+    "explanation": "<h3>First Principles Thinking: static means holding the existing structure still</h3><p><strong>A is correct.</strong> An interest rate sensitivity table is a static presentation when it assumes that the existing relation between assets and liabilities remains stationary.</p><p>Why the other options are wrong</p><p><strong>B:</strong> A static presentation does not incorporate every future management action. <strong>C:</strong> One-month cash outflows belong to the Liquidity Coverage Ratio, not interest rate sensitivity.</p>"
+  },
+  {
+    "id": 82,
+    "model": "ChatGPT",
+    "topic": "Market risk monitoring tools",
+    "stem": "Which set contains only tools used by the bank in the example to monitor and limit market risk exposure?",
+    "options": {
+      "A": "Liquidity Coverage Ratio, deposit insurance, and loan allowances",
+      "B": "Sensitivity analysis, value at risk, and stress testing",
+      "C": "Board independence, self-dealing reviews, and capital distributions"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: use several lenses on market exposure</h3><p><strong>B is correct.</strong> The bank uses sensitivity analysis, value at risk, and stress testing to monitor and limit market risk exposures.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Those items relate to liquidity, depositor protection, and credit losses rather than the stated market-risk toolset. <strong>C:</strong> Those are governance or stockholder matters, not the listed market-risk monitoring tools.</p>"
+  },
+  {
+    "id": 83,
+    "model": "ChatGPT",
+    "topic": "Rate scenario direction",
+    "stem": "A bank expects its assets to reprice more quickly and to a greater extent than its liabilities. What does it expect from a rising-rate scenario?",
+    "options": {
+      "A": "Net interest income will fall",
+      "B": "Net interest income cannot change",
+      "C": "Net interest income will rise"
+    },
+    "correct_answer": "C",
+    "explanation": "<h3>First Principles Thinking: quicker asset repricing lifts income first</h3><p><strong>C is correct.</strong> When assets are expected to reprice more quickly and to a greater extent than liabilities, the bank expects net interest income to rise in a rising-rate scenario.</p><p>Why the other options are wrong</p><p><strong>A:</strong> Falling net interest income is the direction expected in the falling-rate scenario for this structure. <strong>B:</strong> The structural mismatch makes net interest income sensitive to the rate change.</p>"
+  },
+  {
+    "id": 84,
+    "model": "ChatGPT",
+    "topic": "Value at risk purpose",
+    "stem": "What does value at risk estimate?",
+    "options": {
+      "A": "The exact loss that must occur on the next trading day",
+      "B": "An amount of potential loss using simulations with historical pricing information",
+      "C": "The amount of stable funding required for long-dated loans"
+    },
+    "correct_answer": "B",
+    "explanation": "<h3>First Principles Thinking: VaR estimates potential loss from simulated market history</h3><p><strong>B is correct.</strong> Value at risk estimates an amount of potential loss using simulations that incorporate historical pricing information.</p><p>Why the other options are wrong</p><p><strong>A:</strong> VaR is an estimate of potential loss, not a certain next-day loss. <strong>C:</strong> Required stable funding belongs to the Net Stable Funding Ratio, not VaR.</p>"
   }
 ]
