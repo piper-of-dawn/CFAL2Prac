@@ -1,0 +1,1155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="generate-cfa-numerical-workbook">
+  <meta name="workbook-spec-sha256" content="77460020e515f0b4bbbbddc3a4ca15b9ef36c2fba4fb245465bf26e5dfb67ce3">
+  <title>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</title>
+  <style>
+    :root { color-scheme: light; font-family: "Times New Roman", Times, Georgia, serif; color: #111; background: #eee; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 8mm auto; padding: 12mm 13mm 9mm; background: #fff; display: flex; flex-direction: column; break-after: page; page-break-after: always; }
+    .sheet:last-child { break-after: auto; page-break-after: auto; }
+    .page-header { border-bottom: 0.3mm solid #888; padding-bottom: 2.2mm; margin-bottom: 3.2mm; }
+    .header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8mm; }
+    h1 { font-size: 15pt; line-height: 1.15; margin: 0; }
+    .subtitle, .page-progress { color: #555; font-size: 8.5pt; line-height: 1.25; }
+    .subtitle { margin-top: 1mm; }
+    .page-progress { white-space: nowrap; }
+    .questions { flex: 1; display: flex; flex-direction: column; gap: 3mm; min-height: 0; }
+    .question { flex: 1 1 0; min-height: 0; border: 0.3mm solid #aaa; border-radius: 2.5mm; padding: 3mm 3.5mm; display: flex; flex-direction: column; break-inside: avoid; page-break-inside: avoid; overflow: hidden; }
+    .question.full { flex: 1 1 auto; }
+    h2 { font-size: 12.5pt; line-height: 1.15; margin: 0 0 1.3mm; }
+    .difficulty, .answer-line, .working-label { font-size: 8.8pt; font-weight: 700; color: #4d4d4d; }
+    .stem { font-size: 9.6pt; line-height: 1.28; margin: 2mm 0 1.5mm; white-space: pre-line; }
+    .rounding { margin: 1.2mm 0 0.7mm; color: #4d4d4d; font-size: 8.8pt; font-style: italic; }
+    .answer-line { color: #111; display: flex; align-items: flex-end; gap: 3mm; }
+    .answer-rule { flex: 1; border-bottom: 0.25mm solid #333; height: 3.5mm; }
+    .working-label { margin-top: 2.2mm; }
+    .working-space { flex: 1; min-height: 16mm; margin-top: 1.2mm; display: flex; flex-direction: column; }
+    .writing-rule { flex: 1 1 0; min-height: 2mm; border-bottom: 0.2mm solid #c9c9c9; }
+    table { width: 100%; border-collapse: collapse; }
+    .exhibit { margin: 1.2mm 0; font-size: 8.2pt; }
+    th, td { border: 0.2mm solid #aaa; text-align: left; padding: 1mm 1.4mm; vertical-align: top; }
+    th { background: #e8e8e8; font-weight: 700; }
+    .page-footer { display: flex; justify-content: space-between; gap: 6mm; padding-top: 2mm; color: #666; font-size: 7.2pt; }
+    .answer-sheet h1 { font-size: 18pt; margin-bottom: 1.2mm; }
+    .answer-intro { color: #555; font-size: 9pt; margin: 0 0 4mm; }
+    .answer-table { font-size: 8pt; }
+    .answer-table th, .answer-table td { padding: 1.2mm 1.5mm; }
+    .answer-table .q-col { width: 8%; }
+    .answer-table .difficulty-col { width: 23%; }
+    .answer-table .answer-col { width: 22%; }
+    .answer-table tbody tr { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4 portrait; margin: 0; }
+    @media print {
+      :root { background: #fff; }
+      .sheet { margin: 0; width: 210mm; height: 297mm; min-height: 297mm; box-shadow: none; }
+    }
+    @media screen {
+      .sheet { box-shadow: 0 1mm 4mm rgba(0,0,0,.16); }
+    }
+  </style>
+</head>
+<body>
+<section class="sheet question-sheet" aria-label="Question page 1 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 1/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="1" data-difficulty="Easy">
+  <h2>Question 1 - Benchmark return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A benchmark has weights of 40%, 35%, and 25% in assets returning 8%, 5%, and -2%. Calculate its return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="2" data-difficulty="Easy">
+  <h2>Question 2 - Managed return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A managed portfolio has weights of 50%, 30%, and 20% in assets returning 9%, 4%, and 1%. Calculate its return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>1</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 2 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 2/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="3" data-difficulty="Easy">
+  <h2>Question 3 - Active return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A portfolio returns 10.4% while its benchmark returns 8.9%. Calculate value added (active return).</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="4" data-difficulty="CFA-style exam level">
+  <h2>Question 4 - Active-weight value added</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Portfolio weights are 45%, 35%, and 20%; benchmark weights are 35%, 40%, and 25%; asset returns are 12%, 4%, and -3%. Calculate active return using active weights.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>2</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 3 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 3/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="5" data-difficulty="CFA-style exam level">
+  <h2>Question 5 - Allocation contribution</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">For three asset classes, portfolio weights are 55%, 25%, 20%; policy weights are 45%, 35%, 20%; benchmark returns are 9%, 3%, 5%. Calculate allocation value added.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="6" data-difficulty="CFA-style exam level">
+  <h2>Question 6 - Selection contribution</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Portfolio weights are 50%, 30%, 20%. Portfolio sub-returns are 11%, 4%, 7%, versus benchmark sub-returns of 9%, 5%, 6%. Calculate security-selection value added.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>3</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 4 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 4/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="7" data-difficulty="CFA-style exam level">
+  <h2>Question 7 - Total attribution</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Portfolio weights are 60%, 25%, 15%; policy weights 50%, 30%, 20%; portfolio sub-returns 13%, 2%, 8%; benchmark sub-returns 10%, 4%, 6%. Calculate total value added from allocation plus selection.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="8" data-difficulty="CFA-style exam level">
+  <h2>Question 8 - Recover portfolio return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A benchmark returned 7.60% and the managed portfolio added 1.35%. Calculate the managed portfolio return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>4</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 5 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 5/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="9" data-difficulty="Very difficult">
+  <h2>Question 9 - Infer active weight</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">One security&#x27;s active return was 6.0%, and its contribution to portfolio active return was 0.72%. Calculate its active weight.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>5</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 6 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 6/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="10" data-difficulty="Very difficult">
+  <h2>Question 10 - Residual contribution</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">Total active return is 2.15%. Three known active decisions contributed 0.65%, 0.48%, and -0.12%. Calculate the residual contribution needed to reconcile total value added.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>6</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 7 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 7/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="11" data-difficulty="Easy">
+  <h2>Question 11 - Sharpe ratio</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A portfolio&#x27;s return is 9.2%, the risk-free rate is 2.0%, and total risk is 18.0%. Calculate its Sharpe ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="12" data-difficulty="Easy">
+  <h2>Question 12 - Information ratio</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A manager earns active return of 1.8% with active risk of 4.5%. Calculate the information ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>7</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 8 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 8/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="13" data-difficulty="Easy">
+  <h2>Question 13 - Annualized active return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A manager&#x27;s average monthly active return is 0.18%. Calculate the annualized arithmetic mean.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="14" data-difficulty="CFA-style exam level">
+  <h2>Question 14 - Annualized active risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Monthly active-return volatility is 1.25%. Calculate annualized active risk using the square-root-of-time convention.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>8</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 9 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 9/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="15" data-difficulty="CFA-style exam level">
+  <h2>Question 15 - Ex post information ratio</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Over monthly observations, mean active return is 0.22% and its sample standard deviation is 1.10%. Calculate the annualized ex post information ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="16" data-difficulty="CFA-style exam level">
+  <h2>Question 16 - Implied expected active return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy has an ex ante information ratio of 0.45 and expected active risk of 6.2%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>9</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 10 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 10/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="17" data-difficulty="CFA-style exam level">
+  <h2>Question 17 - Implied active risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy is expected to add 2.10% and has an information ratio of 0.35. Calculate active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="18" data-difficulty="CFA-style exam level">
+  <h2>Question 18 - Manager IR advantage</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Manager A expects 1.5% active return at 3.0% active risk; Manager B expects 2.1% at 6.0%. Calculate A&#x27;s information-ratio advantage over B.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>10</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 11 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 11/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="19" data-difficulty="Very difficult">
+  <h2>Question 19 - Scaled active return</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A fund has active return of 2.4%. An investor holds 65% in the fund and 35% in its benchmark. Calculate the combined portfolio&#x27;s active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>11</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 12 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 12/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="20" data-difficulty="Very difficult">
+  <h2>Question 20 - Scaled active risk</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A fund has active risk of 5.2%. An investor takes a 135% position in the fund financed by a -35% benchmark position. Calculate the combined portfolio&#x27;s active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>12</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 13 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 13/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="21" data-difficulty="Easy">
+  <h2>Question 21 - Maximum Sharpe ratio</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A benchmark Sharpe ratio is 0.42 and an active strategy&#x27;s information ratio is 0.30. Calculate the maximum combined Sharpe ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="22" data-difficulty="Easy">
+  <h2>Question 22 - Optimal active risk</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An active strategy has IR 0.30. Its benchmark has Sharpe ratio 0.40 and risk 16%. Calculate optimal active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>13</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 14 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 14/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="23" data-difficulty="Easy">
+  <h2>Question 23 - Active-fund weight</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A fund has active risk of 7.2%. Calculate the fund weight required to target 5.4% active risk, with the balance in its benchmark.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="24" data-difficulty="CFA-style exam level">
+  <h2>Question 24 - Benchmark weight</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A fund has active risk of 6.0%. Calculate the benchmark weight when the fund is levered to target 9.0% active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>14</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 15 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 15/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="25" data-difficulty="CFA-style exam level">
+  <h2>Question 25 - Return at target risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An unconstrained strategy preserves an IR of 0.38 when rescaled. Calculate expected active return at target active risk of 7.5%.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="26" data-difficulty="CFA-style exam level">
+  <h2>Question 26 - Total portfolio risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Assume benchmark and active returns are uncorrelated. Benchmark risk is 15% and active risk is 9%. Calculate total portfolio risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>15</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 16 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 16/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="27" data-difficulty="CFA-style exam level">
+  <h2>Question 27 - Expected total return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A maximum-Sharpe portfolio has risk 20%, Sharpe ratio 0.52, and risk-free rate 2.2%. Calculate expected total return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="28" data-difficulty="CFA-style exam level">
+  <h2>Question 28 - Infer information ratio</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">The maximum combined Sharpe ratio is 0.50 and benchmark Sharpe ratio is 0.40. Calculate the active strategy&#x27;s information ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>16</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 17 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 17/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="29" data-difficulty="Very difficult">
+  <h2>Question 29 - Recover benchmark Sharpe</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A combined maximum Sharpe ratio is 0.58 and the active strategy IR is 0.32. Calculate the benchmark Sharpe ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>17</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 18 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 18/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="30" data-difficulty="Very difficult">
+  <h2>Question 30 - Constrained optimal risk</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An unconstrained strategy IR is 0.50, but constraints impose TC 0.65. Benchmark Sharpe ratio is 0.40 and risk 18%. Calculate constrained optimal active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>18</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 19 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 19/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="31" data-difficulty="Easy">
+  <h2>Question 31 - Security active return</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A security returns 12.4% while the benchmark returns 8.1%. Calculate the security&#x27;s active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="32" data-difficulty="Easy">
+  <h2>Question 32 - Grinold forecast</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A security has active-return volatility 25%, standardized score 1.5, and assumed IC 0.12. Calculate its forecast active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>19</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 20 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 20/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="33" data-difficulty="Easy">
+  <h2>Question 33 - Risk-weighted forecast</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A security&#x27;s forecast active return is 4.2% and active-return volatility is 28%. Calculate its risk-weighted forecast.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="34" data-difficulty="CFA-style exam level">
+  <h2>Question 34 - Optimal-weight ratio</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">With uncorrelated active returns, optimal active weights are proportional to forecast return divided by variance. Security 1 has forecast 3% and risk 20%; Security 2 has forecast 4% and risk 40%. Calculate weight 1 divided by weight 2.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>20</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 21 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 21/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="35" data-difficulty="CFA-style exam level">
+  <h2>Question 35 - Independent active risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Three uncorrelated active positions have weights 12%, -8%, 10% and active-return volatilities 20%, 25%, 30%. Calculate portfolio active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="36" data-difficulty="CFA-style exam level">
+  <h2>Question 36 - Forecast portfolio return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Active weights are 15%, -10%, 5%, -10%, and corresponding forecast active returns are 5%, -2%, 4%, 1%. Calculate expected portfolio active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>21</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 22 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 22/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="37" data-difficulty="CFA-style exam level">
+  <h2>Question 37 - Independent annual breadth</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A manager makes independent forecasts for 35 securities every quarter, with independence across securities and quarters. Calculate annual breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="38" data-difficulty="CFA-style exam level">
+  <h2>Question 38 - Infer information coefficient</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A forecast active return is 3.6%, active-return volatility is 24%, and standardized score is 1.25. Using the Grinold rule, calculate IC.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>22</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 23 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 23/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="39" data-difficulty="Very difficult">
+  <h2>Question 39 - Infer standardized score</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A security forecast is -3.0%, its active-return volatility is 20%, and IC is 0.10. Calculate its standardized score.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>23</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 24 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 24/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="40" data-difficulty="Very difficult">
+  <h2>Question 40 - Scale active weights</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A set of active weights currently produces 6% active risk. If every active weight is multiplied by one constant to reach 9% active risk, calculate that constant.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>24</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 25 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 25/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="41" data-difficulty="Easy">
+  <h2>Question 41 - Basic-law IR</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An unconstrained strategy has IC 0.08 and 100 independent annual decisions. Calculate expected information ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="42" data-difficulty="Easy">
+  <h2>Question 42 - Basic-law value added</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An unconstrained strategy has IC 0.06, breadth 144, and active risk 4%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>25</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 26 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 26/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="43" data-difficulty="Easy">
+  <h2>Question 43 - Infer breadth</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">An unconstrained strategy has expected IR 0.60 and IC 0.10. Calculate breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="44" data-difficulty="CFA-style exam level">
+  <h2>Question 44 - Infer skill</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An unconstrained strategy has expected IR 0.45 and breadth 81. Calculate IC.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>26</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 27 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 27/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="45" data-difficulty="CFA-style exam level">
+  <h2>Question 45 - Infer aggressiveness</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An unconstrained strategy expects 2.4% active return with IC 0.05 and breadth 400. Calculate active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="46" data-difficulty="CFA-style exam level">
+  <h2>Question 46 - IR gain from breadth</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">At unchanged IC 0.06, breadth increases from 100 to 225 independent decisions. Calculate the increase in expected IR.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>27</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 28 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 28/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="47" data-difficulty="CFA-style exam level">
+  <h2>Question 47 - Monthly breadth</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A security-selection process makes independent monthly forecasts on 24 securities, with independence across all observations. Calculate annual breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="48" data-difficulty="CFA-style exam level">
+  <h2>Question 48 - Required securities</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A monthly strategy requires breadth 360, with independent forecasts across securities and months. Calculate the number of securities required.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>28</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 29 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 29/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="49" data-difficulty="Very difficult">
+  <h2>Question 49 - Manager value-added advantage</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">Two unconstrained managers target 5% active risk. Manager A has IC 0.08 and breadth 100; Manager B has IC 0.05 and breadth 225. Calculate A&#x27;s expected active-return advantage over B.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>29</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 30 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 30/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="50" data-difficulty="Very difficult">
+  <h2>Question 50 - Reverse breadth from value added</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">An unconstrained strategy targets 4% active risk and expects 3.2% active return. Its IC is 0.05. Calculate the required breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>30</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 31 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 31/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="51" data-difficulty="Easy">
+  <h2>Question 51 - Expanded-law IR</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A constrained strategy has TC 0.75, IC 0.08, and breadth 100. Calculate expected IR.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="52" data-difficulty="Easy">
+  <h2>Question 52 - Expanded-law value added</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A strategy has TC 0.80, IC 0.06, breadth 144, and active risk 5%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>31</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 32 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 32/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="53" data-difficulty="Easy">
+  <h2>Question 53 - Infer transfer coefficient</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A constrained strategy has IR 0.42, IC 0.07, and breadth 100. Calculate TC.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="54" data-difficulty="CFA-style exam level">
+  <h2>Question 54 - Infer IC from expanded law</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A constrained strategy has IR 0.48, TC 0.80, and breadth 144. Calculate IC.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>32</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 33 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 33/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="55" data-difficulty="CFA-style exam level">
+  <h2>Question 55 - Infer effective breadth</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy has IR 0.45, TC 0.75, and IC 0.05. Calculate implied breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="56" data-difficulty="CFA-style exam level">
+  <h2>Question 56 - Conditional realized value added</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy has TC 0.80, realized IC -0.10, breadth 100, and active risk 4%. Calculate active return conditional on realized skill.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>33</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 34 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 34/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="57" data-difficulty="CFA-style exam level">
+  <h2>Question 57 - Realized noise</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy realized active return of -1.10%. Its TC is 0.80, realized IC is -0.10, breadth is 100, and active risk is 4%. Calculate the noise component.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="58" data-difficulty="CFA-style exam level">
+  <h2>Question 58 - Variation explained</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy&#x27;s transfer coefficient is 0.65. Under the module&#x27;s interpretation, calculate the percentage of risk-weighted active-weight variation explained by risk-weighted forecasts.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>34</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 35 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 35/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="59" data-difficulty="Very difficult">
+  <h2>Question 59 - Constrained optimal aggressiveness</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A strategy&#x27;s unconstrained IR is 0.40 but TC is 0.55. Benchmark Sharpe ratio is 0.32 and risk is 16%. Calculate constrained optimal active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>35</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 36 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 36/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="60" data-difficulty="Very difficult">
+  <h2>Question 60 - Constrained maximum Sharpe</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A constrained strategy has TC 0.70, IC 0.08, and breadth 121; its benchmark Sharpe ratio is 0.36. Calculate the maximum combined Sharpe ratio.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>36</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 37 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 37/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="61" data-difficulty="Easy">
+  <h2>Question 61 - Strategy IR comparison</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A security-selection strategy expects 2.4% active return at 6% active risk; a market-timing strategy expects 1.8% at 3%. Calculate the first strategy&#x27;s IR minus the second&#x27;s.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="62" data-difficulty="Easy">
+  <h2>Question 62 - Timing information coefficient</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A binary market-timing signal is correct 58% of the time and incorrect 42%. Using IC = probability correct minus probability incorrect, calculate IC.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>37</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 38 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 38/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="63" data-difficulty="Easy">
+  <h2>Question 63 - Quarterly timing breadth</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A manager makes one independent duration-timing decision each quarter. Calculate annual breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="64" data-difficulty="CFA-style exam level">
+  <h2>Question 64 - Timing expected return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">An unconstrained quarterly timing strategy has IC 0.16, four independent decisions per year, and active risk 3%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>38</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 39 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 39/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="65" data-difficulty="CFA-style exam level">
+  <h2>Question 65 - Selection expected return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A security-selection strategy has TC 0.65, IC 0.07, breadth 100, and active risk 5%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="66" data-difficulty="CFA-style exam level">
+  <h2>Question 66 - Constraint cost in IR</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Holding IC at 0.06 and TC at 1, effective breadth falls from 144 to 64. Calculate the change in unconstrained IR as new minus old.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>39</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 40 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 40/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="67" data-difficulty="CFA-style exam level">
+  <h2>Question 67 - Fixed-income signal return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A fixed-income strategy has active weights 25%, -15%, 10%, -20% and forecast active returns 1.8%, -1.2%, 2.0%, 0.6%. Calculate expected portfolio active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="68" data-difficulty="CFA-style exam level">
+  <h2>Question 68 - Correlated fixed-income risk</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">Assume three fixed-income active returns are uncorrelated. Active weights are 20%, -15%, 10%, with volatilities 4%, 5%, 6%. Calculate active risk.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>40</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 41 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 41/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="69" data-difficulty="Very difficult">
+  <h2>Question 69 - Reverse timing hit rate</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A binary timing strategy has IC 0.14. The signal is either correct or incorrect. Calculate the probability that the signal is correct.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>41</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 42 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 42/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="70" data-difficulty="Very difficult">
+  <h2>Question 70 - Required transfer efficiency</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A global equity strategy targets IR 0.35 with IC 0.07 and breadth 100. Calculate the minimum transfer coefficient required.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>42</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 43 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 43/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="71" data-difficulty="Easy">
+  <h2>Question 71 - Effective breadth</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A strategy has 100 decisions with equal pairwise correlation 0.05. Calculate effective breadth using N/[1+(N-1)rho].</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="72" data-difficulty="Easy">
+  <h2>Question 72 - Strategy risk</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">Uncertainty in IC is 0.04, the strategy has 100 independent decisions, and risk per decision is 5%. Calculate strategy risk using sigma(IC) times square root of N times risk per decision.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>43</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 44 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 44/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="73" data-difficulty="Easy">
+  <h2>Question 73 - Independent-limit breadth</h2>
+  <div class="difficulty">Difficulty: Easy</div>
+  <p class="stem">A strategy has 60 decisions and zero pairwise correlation. Calculate effective breadth.</p>
+  <p class="rounding">Report to 0 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="74" data-difficulty="CFA-style exam level">
+  <h2>Question 74 - Correlated breadth</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy counts 240 observations, but their equal pairwise correlation is 0.02. Calculate effective breadth.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>44</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 45 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 45/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="75" data-difficulty="CFA-style exam level">
+  <h2>Question 75 - Infer decision correlation</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A strategy has 120 nominal decisions but effective breadth of 30 under the equal-correlation approximation. Calculate pairwise correlation.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="76" data-difficulty="CFA-style exam level">
+  <h2>Question 76 - Naive IR overstatement</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">A naive fundamental-law calculation uses breadth 6,000, while dependence reduces effective breadth to 750. Holding IC and TC fixed, calculate the factor by which naive IR overstates adjusted IR.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>45</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 46 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 46/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question half" data-question-id="77" data-difficulty="CFA-style exam level">
+  <h2>Question 77 - Adjusted expected IR</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">After allowing for constraints and dependence, TC is 0.70, IC is 0.05, and effective breadth is 225. Calculate adjusted expected IR.</p>
+  <p class="rounding">Report to 3 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article>
+<article class="question half" data-question-id="78" data-difficulty="CFA-style exam level">
+  <h2>Question 78 - Adjusted expected return</h2>
+  <div class="difficulty">Difficulty: CFA-style exam level</div>
+  <p class="stem">After allowing for constraints and dependence, TC is 0.70, IC is 0.05, effective breadth is 225, and active risk is 4%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>46</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 47 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 47/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="79" data-difficulty="Very difficult">
+  <h2>Question 79 - Correlation from severe breadth loss</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">A stock-selection process counts 500 decisions but has effective breadth 50 under equal correlation. Calculate the implied pairwise correlation.</p>
+  <p class="rounding">Report to 4 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>47</span></footer>
+</section>
+<section class="sheet question-sheet" aria-label="Question page 48 of 48">
+  <header class="page-header">
+    <div class="header-row"><h1>Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook</h1><span class="page-progress">Question pages: 48/48</span></div>
+    <div class="subtitle">Original numerical practice | Analysis of Active Portfolio Management</div>
+  </header>
+  <main class="questions"><article class="question full" data-question-id="80" data-difficulty="Very difficult">
+  <h2>Question 80 - Combined limitation impact</h2>
+  <div class="difficulty">Difficulty: Very difficult</div>
+  <p class="stem">After accounting for constraints, uncertain skill, and dependent forecasts, a strategy uses TC 0.55, IC 0.04, effective breadth 100, and active risk 3%. Calculate expected active return.</p>
+  <p class="rounding">Report to 2 decimal places.</p>
+  <div class="answer-line"><span>Final numeric answer:</span><span class="answer-rule" aria-hidden="true"></span></div>
+  <div class="working-label">Working / solution space</div>
+  <div class="working-space"><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span><span class="writing-rule" aria-hidden="true"></span></div>
+</article></main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>48</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 1 of 4">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="1"><td>1</td><td>Easy</td><td>Benchmark return</td><td>4.45 %</td></tr><tr data-answer-id="2"><td>2</td><td>Easy</td><td>Managed return</td><td>5.90 %</td></tr><tr data-answer-id="3"><td>3</td><td>Easy</td><td>Active return</td><td>1.50 %</td></tr><tr data-answer-id="4"><td>4</td><td>CFA-style exam level</td><td>Active-weight value added</td><td>1.15 %</td></tr><tr data-answer-id="5"><td>5</td><td>CFA-style exam level</td><td>Allocation contribution</td><td>0.60 %</td></tr><tr data-answer-id="6"><td>6</td><td>CFA-style exam level</td><td>Selection contribution</td><td>0.90 %</td></tr><tr data-answer-id="7"><td>7</td><td>CFA-style exam level</td><td>Total attribution</td><td>2.10 %</td></tr><tr data-answer-id="8"><td>8</td><td>CFA-style exam level</td><td>Recover portfolio return</td><td>8.95 %</td></tr><tr data-answer-id="9"><td>9</td><td>Very difficult</td><td>Infer active weight</td><td>12.00 %</td></tr><tr data-answer-id="10"><td>10</td><td>Very difficult</td><td>Residual contribution</td><td>1.14 %</td></tr><tr data-answer-id="11"><td>11</td><td>Easy</td><td>Sharpe ratio</td><td>0.400</td></tr><tr data-answer-id="12"><td>12</td><td>Easy</td><td>Information ratio</td><td>0.400</td></tr><tr data-answer-id="13"><td>13</td><td>Easy</td><td>Annualized active return</td><td>2.16 %</td></tr><tr data-answer-id="14"><td>14</td><td>CFA-style exam level</td><td>Annualized active risk</td><td>4.33 %</td></tr><tr data-answer-id="15"><td>15</td><td>CFA-style exam level</td><td>Ex post information ratio</td><td>0.693</td></tr><tr data-answer-id="16"><td>16</td><td>CFA-style exam level</td><td>Implied expected active return</td><td>2.79 %</td></tr><tr data-answer-id="17"><td>17</td><td>CFA-style exam level</td><td>Implied active risk</td><td>6.00 %</td></tr><tr data-answer-id="18"><td>18</td><td>CFA-style exam level</td><td>Manager IR advantage</td><td>0.150</td></tr><tr data-answer-id="19"><td>19</td><td>Very difficult</td><td>Scaled active return</td><td>1.56 %</td></tr><tr data-answer-id="20"><td>20</td><td>Very difficult</td><td>Scaled active risk</td><td>7.02 %</td></tr><tr data-answer-id="21"><td>21</td><td>Easy</td><td>Maximum Sharpe ratio</td><td>0.516</td></tr><tr data-answer-id="22"><td>22</td><td>Easy</td><td>Optimal active risk</td><td>12.00 %</td></tr><tr data-answer-id="23"><td>23</td><td>Easy</td><td>Active-fund weight</td><td>75.00 %</td></tr><tr data-answer-id="24"><td>24</td><td>CFA-style exam level</td><td>Benchmark weight</td><td>-50.00 %</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 1/4</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 2 of 4">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="25"><td>25</td><td>CFA-style exam level</td><td>Return at target risk</td><td>2.85 %</td></tr><tr data-answer-id="26"><td>26</td><td>CFA-style exam level</td><td>Total portfolio risk</td><td>17.49 %</td></tr><tr data-answer-id="27"><td>27</td><td>CFA-style exam level</td><td>Expected total return</td><td>12.60 %</td></tr><tr data-answer-id="28"><td>28</td><td>CFA-style exam level</td><td>Infer information ratio</td><td>0.300</td></tr><tr data-answer-id="29"><td>29</td><td>Very difficult</td><td>Recover benchmark Sharpe</td><td>0.484</td></tr><tr data-answer-id="30"><td>30</td><td>Very difficult</td><td>Constrained optimal risk</td><td>14.63 %</td></tr><tr data-answer-id="31"><td>31</td><td>Easy</td><td>Security active return</td><td>4.30 %</td></tr><tr data-answer-id="32"><td>32</td><td>Easy</td><td>Grinold forecast</td><td>4.50 %</td></tr><tr data-answer-id="33"><td>33</td><td>Easy</td><td>Risk-weighted forecast</td><td>0.150</td></tr><tr data-answer-id="34"><td>34</td><td>CFA-style exam level</td><td>Optimal-weight ratio</td><td>3.00</td></tr><tr data-answer-id="35"><td>35</td><td>CFA-style exam level</td><td>Independent active risk</td><td>4.33 %</td></tr><tr data-answer-id="36"><td>36</td><td>CFA-style exam level</td><td>Forecast portfolio return</td><td>1.05 %</td></tr><tr data-answer-id="37"><td>37</td><td>CFA-style exam level</td><td>Independent annual breadth</td><td>140</td></tr><tr data-answer-id="38"><td>38</td><td>CFA-style exam level</td><td>Infer information coefficient</td><td>0.120</td></tr><tr data-answer-id="39"><td>39</td><td>Very difficult</td><td>Infer standardized score</td><td>-1.50</td></tr><tr data-answer-id="40"><td>40</td><td>Very difficult</td><td>Scale active weights</td><td>1.50</td></tr><tr data-answer-id="41"><td>41</td><td>Easy</td><td>Basic-law IR</td><td>0.800</td></tr><tr data-answer-id="42"><td>42</td><td>Easy</td><td>Basic-law value added</td><td>2.88 %</td></tr><tr data-answer-id="43"><td>43</td><td>Easy</td><td>Infer breadth</td><td>36</td></tr><tr data-answer-id="44"><td>44</td><td>CFA-style exam level</td><td>Infer skill</td><td>0.050</td></tr><tr data-answer-id="45"><td>45</td><td>CFA-style exam level</td><td>Infer aggressiveness</td><td>2.40 %</td></tr><tr data-answer-id="46"><td>46</td><td>CFA-style exam level</td><td>IR gain from breadth</td><td>0.300</td></tr><tr data-answer-id="47"><td>47</td><td>CFA-style exam level</td><td>Monthly breadth</td><td>288</td></tr><tr data-answer-id="48"><td>48</td><td>CFA-style exam level</td><td>Required securities</td><td>30</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 2/4</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 3 of 4">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="49"><td>49</td><td>Very difficult</td><td>Manager value-added advantage</td><td>0.25 %</td></tr><tr data-answer-id="50"><td>50</td><td>Very difficult</td><td>Reverse breadth from value added</td><td>256</td></tr><tr data-answer-id="51"><td>51</td><td>Easy</td><td>Expanded-law IR</td><td>0.600</td></tr><tr data-answer-id="52"><td>52</td><td>Easy</td><td>Expanded-law value added</td><td>2.88 %</td></tr><tr data-answer-id="53"><td>53</td><td>Easy</td><td>Infer transfer coefficient</td><td>0.600</td></tr><tr data-answer-id="54"><td>54</td><td>CFA-style exam level</td><td>Infer IC from expanded law</td><td>0.050</td></tr><tr data-answer-id="55"><td>55</td><td>CFA-style exam level</td><td>Infer effective breadth</td><td>144</td></tr><tr data-answer-id="56"><td>56</td><td>CFA-style exam level</td><td>Conditional realized value added</td><td>-3.20 %</td></tr><tr data-answer-id="57"><td>57</td><td>CFA-style exam level</td><td>Realized noise</td><td>2.10 %</td></tr><tr data-answer-id="58"><td>58</td><td>CFA-style exam level</td><td>Variation explained</td><td>42.25 %</td></tr><tr data-answer-id="59"><td>59</td><td>Very difficult</td><td>Constrained optimal aggressiveness</td><td>11.00 %</td></tr><tr data-answer-id="60"><td>60</td><td>Very difficult</td><td>Constrained maximum Sharpe</td><td>0.713</td></tr><tr data-answer-id="61"><td>61</td><td>Easy</td><td>Strategy IR comparison</td><td>-0.200</td></tr><tr data-answer-id="62"><td>62</td><td>Easy</td><td>Timing information coefficient</td><td>0.16</td></tr><tr data-answer-id="63"><td>63</td><td>Easy</td><td>Quarterly timing breadth</td><td>4</td></tr><tr data-answer-id="64"><td>64</td><td>CFA-style exam level</td><td>Timing expected return</td><td>0.96 %</td></tr><tr data-answer-id="65"><td>65</td><td>CFA-style exam level</td><td>Selection expected return</td><td>2.28 %</td></tr><tr data-answer-id="66"><td>66</td><td>CFA-style exam level</td><td>Constraint cost in IR</td><td>-0.240</td></tr><tr data-answer-id="67"><td>67</td><td>CFA-style exam level</td><td>Fixed-income signal return</td><td>0.71 %</td></tr><tr data-answer-id="68"><td>68</td><td>CFA-style exam level</td><td>Correlated fixed-income risk</td><td>1.25 %</td></tr><tr data-answer-id="69"><td>69</td><td>Very difficult</td><td>Reverse timing hit rate</td><td>57.00 %</td></tr><tr data-answer-id="70"><td>70</td><td>Very difficult</td><td>Required transfer efficiency</td><td>0.500</td></tr><tr data-answer-id="71"><td>71</td><td>Easy</td><td>Effective breadth</td><td>16.81</td></tr><tr data-answer-id="72"><td>72</td><td>Easy</td><td>Strategy risk</td><td>2.00 %</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 3/4</span></footer>
+</section>
+<section class="sheet answer-sheet" aria-label="Answer key page 4 of 4">
+  <header><h1>Answer Key</h1><p class="answer-intro">Final numeric answers only. Remove or cover these pages before attempting the workbook.</p></header>
+  <main>
+    <table class="answer-table">
+      <thead><tr><th class="q-col" scope="col">Q</th><th class="difficulty-col" scope="col">Difficulty</th><th scope="col">Topic</th><th class="answer-col" scope="col">Final answer</th></tr></thead>
+      <tbody><tr data-answer-id="73"><td>73</td><td>Easy</td><td>Independent-limit breadth</td><td>60</td></tr><tr data-answer-id="74"><td>74</td><td>CFA-style exam level</td><td>Correlated breadth</td><td>41.52</td></tr><tr data-answer-id="75"><td>75</td><td>CFA-style exam level</td><td>Infer decision correlation</td><td>0.025</td></tr><tr data-answer-id="76"><td>76</td><td>CFA-style exam level</td><td>Naive IR overstatement</td><td>2.83 times</td></tr><tr data-answer-id="77"><td>77</td><td>CFA-style exam level</td><td>Adjusted expected IR</td><td>0.525</td></tr><tr data-answer-id="78"><td>78</td><td>CFA-style exam level</td><td>Adjusted expected return</td><td>2.10 %</td></tr><tr data-answer-id="79"><td>79</td><td>Very difficult</td><td>Correlation from severe breadth loss</td><td>0.0180</td></tr><tr data-answer-id="80"><td>80</td><td>Very difficult</td><td>Combined limitation impact</td><td>0.66 %</td></tr></tbody>
+    </table>
+  </main>
+  <footer class="page-footer"><span>Not official CFA Institute material. Questions are original and numerically validated.</span><span>Answer key 4/4</span></footer>
+</section>
+<script id="workbook-manifest" type="application/json">{"coverage": [{"edge": false, "id": "pm2-001", "topic": "Benchmark return"}, {"edge": false, "id": "pm2-002", "topic": "Managed return"}, {"edge": false, "id": "pm2-003", "topic": "Active return"}, {"edge": false, "id": "pm2-004", "topic": "Active-weight value added"}, {"edge": false, "id": "pm2-005", "topic": "Allocation contribution"}, {"edge": false, "id": "pm2-006", "topic": "Selection contribution"}, {"edge": false, "id": "pm2-007", "topic": "Total attribution"}, {"edge": false, "id": "pm2-008", "topic": "Recover portfolio return"}, {"edge": true, "id": "pm2-009", "topic": "Infer active weight"}, {"edge": true, "id": "pm2-010", "topic": "Residual contribution"}, {"edge": false, "id": "pm2-011", "topic": "Sharpe ratio"}, {"edge": false, "id": "pm2-012", "topic": "Information ratio"}, {"edge": false, "id": "pm2-013", "topic": "Annualized active return"}, {"edge": false, "id": "pm2-014", "topic": "Annualized active risk"}, {"edge": false, "id": "pm2-015", "topic": "Ex post information ratio"}, {"edge": false, "id": "pm2-016", "topic": "Implied expected active return"}, {"edge": false, "id": "pm2-017", "topic": "Implied active risk"}, {"edge": false, "id": "pm2-018", "topic": "Manager IR advantage"}, {"edge": true, "id": "pm2-019", "topic": "Scaled active return"}, {"edge": true, "id": "pm2-020", "topic": "Scaled active risk"}, {"edge": false, "id": "pm2-021", "topic": "Maximum Sharpe ratio"}, {"edge": false, "id": "pm2-022", "topic": "Optimal active risk"}, {"edge": false, "id": "pm2-023", "topic": "Active-fund weight"}, {"edge": false, "id": "pm2-024", "topic": "Benchmark weight"}, {"edge": false, "id": "pm2-025", "topic": "Return at target risk"}, {"edge": false, "id": "pm2-026", "topic": "Total portfolio risk"}, {"edge": false, "id": "pm2-027", "topic": "Expected total return"}, {"edge": false, "id": "pm2-028", "topic": "Infer information ratio"}, {"edge": true, "id": "pm2-029", "topic": "Recover benchmark Sharpe"}, {"edge": true, "id": "pm2-030", "topic": "Constrained optimal risk"}, {"edge": false, "id": "pm2-031", "topic": "Security active return"}, {"edge": false, "id": "pm2-032", "topic": "Grinold forecast"}, {"edge": false, "id": "pm2-033", "topic": "Risk-weighted forecast"}, {"edge": false, "id": "pm2-034", "topic": "Optimal-weight ratio"}, {"edge": false, "id": "pm2-035", "topic": "Independent active risk"}, {"edge": false, "id": "pm2-036", "topic": "Forecast portfolio return"}, {"edge": false, "id": "pm2-037", "topic": "Independent annual breadth"}, {"edge": false, "id": "pm2-038", "topic": "Infer information coefficient"}, {"edge": true, "id": "pm2-039", "topic": "Infer standardized score"}, {"edge": true, "id": "pm2-040", "topic": "Scale active weights"}, {"edge": false, "id": "pm2-041", "topic": "Basic-law IR"}, {"edge": false, "id": "pm2-042", "topic": "Basic-law value added"}, {"edge": false, "id": "pm2-043", "topic": "Infer breadth"}, {"edge": false, "id": "pm2-044", "topic": "Infer skill"}, {"edge": false, "id": "pm2-045", "topic": "Infer aggressiveness"}, {"edge": false, "id": "pm2-046", "topic": "IR gain from breadth"}, {"edge": false, "id": "pm2-047", "topic": "Monthly breadth"}, {"edge": false, "id": "pm2-048", "topic": "Required securities"}, {"edge": true, "id": "pm2-049", "topic": "Manager value-added advantage"}, {"edge": true, "id": "pm2-050", "topic": "Reverse breadth from value added"}, {"edge": false, "id": "pm2-051", "topic": "Expanded-law IR"}, {"edge": false, "id": "pm2-052", "topic": "Expanded-law value added"}, {"edge": false, "id": "pm2-053", "topic": "Infer transfer coefficient"}, {"edge": false, "id": "pm2-054", "topic": "Infer IC from expanded law"}, {"edge": false, "id": "pm2-055", "topic": "Infer effective breadth"}, {"edge": false, "id": "pm2-056", "topic": "Conditional realized value added"}, {"edge": false, "id": "pm2-057", "topic": "Realized noise"}, {"edge": false, "id": "pm2-058", "topic": "Variation explained"}, {"edge": true, "id": "pm2-059", "topic": "Constrained optimal aggressiveness"}, {"edge": true, "id": "pm2-060", "topic": "Constrained maximum Sharpe"}, {"edge": false, "id": "pm2-061", "topic": "Strategy IR comparison"}, {"edge": false, "id": "pm2-062", "topic": "Timing information coefficient"}, {"edge": false, "id": "pm2-063", "topic": "Quarterly timing breadth"}, {"edge": false, "id": "pm2-064", "topic": "Timing expected return"}, {"edge": false, "id": "pm2-065", "topic": "Selection expected return"}, {"edge": false, "id": "pm2-066", "topic": "Constraint cost in IR"}, {"edge": false, "id": "pm2-067", "topic": "Fixed-income signal return"}, {"edge": false, "id": "pm2-068", "topic": "Correlated fixed-income risk"}, {"edge": true, "id": "pm2-069", "topic": "Reverse timing hit rate"}, {"edge": true, "id": "pm2-070", "topic": "Required transfer efficiency"}, {"edge": false, "id": "pm2-071", "topic": "Effective breadth"}, {"edge": false, "id": "pm2-072", "topic": "Strategy risk"}, {"edge": false, "id": "pm2-073", "topic": "Independent-limit breadth"}, {"edge": false, "id": "pm2-074", "topic": "Correlated breadth"}, {"edge": false, "id": "pm2-075", "topic": "Infer decision correlation"}, {"edge": false, "id": "pm2-076", "topic": "Naive IR overstatement"}, {"edge": false, "id": "pm2-077", "topic": "Adjusted expected IR"}, {"edge": false, "id": "pm2-078", "topic": "Adjusted expected return"}, {"edge": true, "id": "pm2-079", "topic": "Correlation from severe breadth loss"}, {"edge": true, "id": "pm2-080", "topic": "Combined limitation impact"}], "coverage_count": 80, "difficulty_counts": {"CFA-style exam level": 40, "Easy": 24, "Very difficult": 16}, "edge_count": 16, "question_count": 80, "questions": [{"answer": "4.45 %", "coverage_ids": ["pm2-001"], "difficulty": "Easy", "id": 1}, {"answer": "5.90 %", "coverage_ids": ["pm2-002"], "difficulty": "Easy", "id": 2}, {"answer": "1.50 %", "coverage_ids": ["pm2-003"], "difficulty": "Easy", "id": 3}, {"answer": "1.15 %", "coverage_ids": ["pm2-004"], "difficulty": "CFA-style exam level", "id": 4}, {"answer": "0.60 %", "coverage_ids": ["pm2-005"], "difficulty": "CFA-style exam level", "id": 5}, {"answer": "0.90 %", "coverage_ids": ["pm2-006"], "difficulty": "CFA-style exam level", "id": 6}, {"answer": "2.10 %", "coverage_ids": ["pm2-007"], "difficulty": "CFA-style exam level", "id": 7}, {"answer": "8.95 %", "coverage_ids": ["pm2-008"], "difficulty": "CFA-style exam level", "id": 8}, {"answer": "12.00 %", "coverage_ids": ["pm2-009"], "difficulty": "Very difficult", "id": 9}, {"answer": "1.14 %", "coverage_ids": ["pm2-010"], "difficulty": "Very difficult", "id": 10}, {"answer": "0.400", "coverage_ids": ["pm2-011"], "difficulty": "Easy", "id": 11}, {"answer": "0.400", "coverage_ids": ["pm2-012"], "difficulty": "Easy", "id": 12}, {"answer": "2.16 %", "coverage_ids": ["pm2-013"], "difficulty": "Easy", "id": 13}, {"answer": "4.33 %", "coverage_ids": ["pm2-014"], "difficulty": "CFA-style exam level", "id": 14}, {"answer": "0.693", "coverage_ids": ["pm2-015"], "difficulty": "CFA-style exam level", "id": 15}, {"answer": "2.79 %", "coverage_ids": ["pm2-016"], "difficulty": "CFA-style exam level", "id": 16}, {"answer": "6.00 %", "coverage_ids": ["pm2-017"], "difficulty": "CFA-style exam level", "id": 17}, {"answer": "0.150", "coverage_ids": ["pm2-018"], "difficulty": "CFA-style exam level", "id": 18}, {"answer": "1.56 %", "coverage_ids": ["pm2-019"], "difficulty": "Very difficult", "id": 19}, {"answer": "7.02 %", "coverage_ids": ["pm2-020"], "difficulty": "Very difficult", "id": 20}, {"answer": "0.516", "coverage_ids": ["pm2-021"], "difficulty": "Easy", "id": 21}, {"answer": "12.00 %", "coverage_ids": ["pm2-022"], "difficulty": "Easy", "id": 22}, {"answer": "75.00 %", "coverage_ids": ["pm2-023"], "difficulty": "Easy", "id": 23}, {"answer": "-50.00 %", "coverage_ids": ["pm2-024"], "difficulty": "CFA-style exam level", "id": 24}, {"answer": "2.85 %", "coverage_ids": ["pm2-025"], "difficulty": "CFA-style exam level", "id": 25}, {"answer": "17.49 %", "coverage_ids": ["pm2-026"], "difficulty": "CFA-style exam level", "id": 26}, {"answer": "12.60 %", "coverage_ids": ["pm2-027"], "difficulty": "CFA-style exam level", "id": 27}, {"answer": "0.300", "coverage_ids": ["pm2-028"], "difficulty": "CFA-style exam level", "id": 28}, {"answer": "0.484", "coverage_ids": ["pm2-029"], "difficulty": "Very difficult", "id": 29}, {"answer": "14.63 %", "coverage_ids": ["pm2-030"], "difficulty": "Very difficult", "id": 30}, {"answer": "4.30 %", "coverage_ids": ["pm2-031"], "difficulty": "Easy", "id": 31}, {"answer": "4.50 %", "coverage_ids": ["pm2-032"], "difficulty": "Easy", "id": 32}, {"answer": "0.150", "coverage_ids": ["pm2-033"], "difficulty": "Easy", "id": 33}, {"answer": "3.00", "coverage_ids": ["pm2-034"], "difficulty": "CFA-style exam level", "id": 34}, {"answer": "4.33 %", "coverage_ids": ["pm2-035"], "difficulty": "CFA-style exam level", "id": 35}, {"answer": "1.05 %", "coverage_ids": ["pm2-036"], "difficulty": "CFA-style exam level", "id": 36}, {"answer": "140", "coverage_ids": ["pm2-037"], "difficulty": "CFA-style exam level", "id": 37}, {"answer": "0.120", "coverage_ids": ["pm2-038"], "difficulty": "CFA-style exam level", "id": 38}, {"answer": "-1.50", "coverage_ids": ["pm2-039"], "difficulty": "Very difficult", "id": 39}, {"answer": "1.50", "coverage_ids": ["pm2-040"], "difficulty": "Very difficult", "id": 40}, {"answer": "0.800", "coverage_ids": ["pm2-041"], "difficulty": "Easy", "id": 41}, {"answer": "2.88 %", "coverage_ids": ["pm2-042"], "difficulty": "Easy", "id": 42}, {"answer": "36", "coverage_ids": ["pm2-043"], "difficulty": "Easy", "id": 43}, {"answer": "0.050", "coverage_ids": ["pm2-044"], "difficulty": "CFA-style exam level", "id": 44}, {"answer": "2.40 %", "coverage_ids": ["pm2-045"], "difficulty": "CFA-style exam level", "id": 45}, {"answer": "0.300", "coverage_ids": ["pm2-046"], "difficulty": "CFA-style exam level", "id": 46}, {"answer": "288", "coverage_ids": ["pm2-047"], "difficulty": "CFA-style exam level", "id": 47}, {"answer": "30", "coverage_ids": ["pm2-048"], "difficulty": "CFA-style exam level", "id": 48}, {"answer": "0.25 %", "coverage_ids": ["pm2-049"], "difficulty": "Very difficult", "id": 49}, {"answer": "256", "coverage_ids": ["pm2-050"], "difficulty": "Very difficult", "id": 50}, {"answer": "0.600", "coverage_ids": ["pm2-051"], "difficulty": "Easy", "id": 51}, {"answer": "2.88 %", "coverage_ids": ["pm2-052"], "difficulty": "Easy", "id": 52}, {"answer": "0.600", "coverage_ids": ["pm2-053"], "difficulty": "Easy", "id": 53}, {"answer": "0.050", "coverage_ids": ["pm2-054"], "difficulty": "CFA-style exam level", "id": 54}, {"answer": "144", "coverage_ids": ["pm2-055"], "difficulty": "CFA-style exam level", "id": 55}, {"answer": "-3.20 %", "coverage_ids": ["pm2-056"], "difficulty": "CFA-style exam level", "id": 56}, {"answer": "2.10 %", "coverage_ids": ["pm2-057"], "difficulty": "CFA-style exam level", "id": 57}, {"answer": "42.25 %", "coverage_ids": ["pm2-058"], "difficulty": "CFA-style exam level", "id": 58}, {"answer": "11.00 %", "coverage_ids": ["pm2-059"], "difficulty": "Very difficult", "id": 59}, {"answer": "0.713", "coverage_ids": ["pm2-060"], "difficulty": "Very difficult", "id": 60}, {"answer": "-0.200", "coverage_ids": ["pm2-061"], "difficulty": "Easy", "id": 61}, {"answer": "0.16", "coverage_ids": ["pm2-062"], "difficulty": "Easy", "id": 62}, {"answer": "4", "coverage_ids": ["pm2-063"], "difficulty": "Easy", "id": 63}, {"answer": "0.96 %", "coverage_ids": ["pm2-064"], "difficulty": "CFA-style exam level", "id": 64}, {"answer": "2.28 %", "coverage_ids": ["pm2-065"], "difficulty": "CFA-style exam level", "id": 65}, {"answer": "-0.240", "coverage_ids": ["pm2-066"], "difficulty": "CFA-style exam level", "id": 66}, {"answer": "0.71 %", "coverage_ids": ["pm2-067"], "difficulty": "CFA-style exam level", "id": 67}, {"answer": "1.25 %", "coverage_ids": ["pm2-068"], "difficulty": "CFA-style exam level", "id": 68}, {"answer": "57.00 %", "coverage_ids": ["pm2-069"], "difficulty": "Very difficult", "id": 69}, {"answer": "0.500", "coverage_ids": ["pm2-070"], "difficulty": "Very difficult", "id": 70}, {"answer": "16.81", "coverage_ids": ["pm2-071"], "difficulty": "Easy", "id": 71}, {"answer": "2.00 %", "coverage_ids": ["pm2-072"], "difficulty": "Easy", "id": 72}, {"answer": "60", "coverage_ids": ["pm2-073"], "difficulty": "Easy", "id": 73}, {"answer": "41.52", "coverage_ids": ["pm2-074"], "difficulty": "CFA-style exam level", "id": 74}, {"answer": "0.025", "coverage_ids": ["pm2-075"], "difficulty": "CFA-style exam level", "id": 75}, {"answer": "2.83 times", "coverage_ids": ["pm2-076"], "difficulty": "CFA-style exam level", "id": 76}, {"answer": "0.525", "coverage_ids": ["pm2-077"], "difficulty": "CFA-style exam level", "id": 77}, {"answer": "2.10 %", "coverage_ids": ["pm2-078"], "difficulty": "CFA-style exam level", "id": 78}, {"answer": "0.0180", "coverage_ids": ["pm2-079"], "difficulty": "Very difficult", "id": 79}, {"answer": "0.66 %", "coverage_ids": ["pm2-080"], "difficulty": "Very difficult", "id": 80}], "spec_sha256": "77460020e515f0b4bbbbddc3a4ca15b9ef36c2fba4fb245465bf26e5dfb67ce3"}</script>
+</body>
+</html>

@@ -1,0 +1,571 @@
+{
+  "title": "Portfolio Management LM2 - Analysis of Active Portfolio Management Concept Companion",
+  "subtitle": "Original conceptual practice | Analysis of Active Portfolio Management",
+  "disclaimer": "Not official CFA Institute material. Questions are original and source-locked.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 B9 PM.pdf",
+    "module": "Learning Module 2: Analysis of Active Portfolio Management, printed pp. 91-153, PDF pp. 99-161"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "title": "Active return",
+      "source_ref": "LM2 printed pp. 92-95, PDF pp. 100-103",
+      "stem": "Which comparison defines active return?",
+      "options": [
+        "Portfolio return minus benchmark return",
+        "Portfolio return minus the risk-free rate",
+        "Benchmark return minus portfolio return"
+      ],
+      "answer_index": 0,
+      "rationale": "Active return is value added relative to the benchmark."
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "title": "Benchmark quality",
+      "source_ref": "LM2 printed pp. 93, PDF pp. 101-101",
+      "stem": "Which feature is required of a useful benchmark?",
+      "options": [
+        "It contains every security worldwide",
+        "It is replicable at low cost",
+        "It guarantees positive active return"
+      ],
+      "answer_index": 1,
+      "rationale": "A valid benchmark must be investable and replicable."
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "title": "Zero-sum property",
+      "source_ref": "LM2 printed pp. 93, PDF pp. 101-101",
+      "stem": "When is active management a zero-sum game before costs?",
+      "options": [
+        "Whenever a narrow style index is used",
+        "Only when all managers hold cash",
+        "When the benchmark represents the total market"
+      ],
+      "answer_index": 2,
+      "rationale": "A total-market portfolio represents the aggregate holdings of investors."
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "title": "Active weights",
+      "source_ref": "LM2 printed pp. 94, PDF pp. 102-102",
+      "stem": "What must a complete set of active weights sum to?",
+      "options": [
+        "Zero",
+        "One",
+        "The portfolio beta"
+      ],
+      "answer_index": 0,
+      "rationale": "Portfolio and benchmark weights each sum to one, so their differences sum to zero."
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "title": "Portfolio alpha",
+      "source_ref": "LM2 printed pp. 94, PDF pp. 102-102",
+      "stem": "Why can portfolio alpha differ from simple active return?",
+      "options": [
+        "Alpha always uses active risk as its denominator",
+        "Alpha adjusts benchmark return for portfolio beta",
+        "Alpha excludes benchmark performance entirely"
+      ],
+      "answer_index": 1,
+      "rationale": "Risk-adjusted alpha allows beta relative to the benchmark to differ from one."
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "title": "Positive value added",
+      "source_ref": "LM2 printed pp. 94-95, PDF pp. 102-103",
+      "stem": "Which relationship supports positive value added?",
+      "options": [
+        "Negative association between portfolio weights and total returns",
+        "Zero active risk regardless of return",
+        "Positive association between active weights and active asset returns"
+      ],
+      "answer_index": 2,
+      "rationale": "Overweights must align with relative winners and underweights with relative losers."
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "title": "Attribution sources",
+      "source_ref": "LM2 printed pp. 95-97, PDF pp. 103-105",
+      "stem": "Value added may be decomposed most directly into:",
+      "options": [
+        "allocation and security-selection effects",
+        "cash return and inflation only",
+        "duration and convexity only"
+      ],
+      "answer_index": 0,
+      "rationale": "Equation 4 separates allocation from within-asset selection."
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "title": "Sharpe ratio",
+      "source_ref": "LM2 printed pp. 97-100, PDF pp. 105-108",
+      "stem": "The Sharpe ratio measures excess return per unit of:",
+      "options": [
+        "active risk",
+        "total risk",
+        "benchmark return"
+      ],
+      "answer_index": 1,
+      "rationale": "Its denominator is portfolio return volatility."
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "title": "Information ratio",
+      "source_ref": "LM2 printed pp. 100-102, PDF pp. 108-110",
+      "stem": "The information ratio measures active return per unit of:",
+      "options": [
+        "total risk",
+        "risk-free return",
+        "active risk"
+      ],
+      "answer_index": 2,
+      "rationale": "It evaluates benchmark-relative reward for benchmark-relative risk."
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "title": "Ex ante versus ex post",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "An ex ante information ratio uses:",
+      "options": [
+        "expected active return and expected active risk",
+        "realized return observations only",
+        "portfolio beta and the risk-free rate"
+      ],
+      "answer_index": 0,
+      "rationale": "Ex ante denotes forecasts made before outcomes are observed."
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "title": "Annualization",
+      "source_ref": "LM2 printed pp. 98, PDF pp. 106-106",
+      "stem": "How is monthly return volatility conventionally annualized?",
+      "options": [
+        "Multiply by 12",
+        "Multiply by the square root of 12",
+        "Divide by the square root of 12"
+      ],
+      "answer_index": 1,
+      "rationale": "Variance scales with time, so volatility scales with its square root."
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "title": "Closet indexing",
+      "source_ref": "LM2 printed pp. 101, PDF pp. 109-109",
+      "stem": "Which pattern is most consistent with closet indexing?",
+      "options": [
+        "High active risk and zero benchmark exposure",
+        "A negative risk-free rate alone",
+        "Very low active risk and portfolio behavior close to the benchmark"
+      ],
+      "answer_index": 2,
+      "rationale": "Closet index portfolios take only small benchmark-relative positions."
+    },
+    {
+      "id": 13,
+      "difficulty": "CFA-style exam level",
+      "title": "Cash and Sharpe",
+      "source_ref": "LM2 printed pp. 98-100, PDF pp. 106-108",
+      "stem": "Under two-fund separation, adding cash to a risky portfolio generally leaves which measure unchanged?",
+      "options": [
+        "Sharpe ratio",
+        "Total return",
+        "Total volatility"
+      ],
+      "answer_index": 0,
+      "rationale": "Return above cash and risk scale proportionally."
+    },
+    {
+      "id": 14,
+      "difficulty": "CFA-style exam level",
+      "title": "Aggressiveness and IR",
+      "source_ref": "LM2 printed pp. 102-103, PDF pp. 110-111",
+      "stem": "For an unconstrained strategy, proportionally scaling every active weight leaves which measure unchanged?",
+      "options": [
+        "Active return",
+        "Information ratio",
+        "Active risk"
+      ],
+      "answer_index": 1,
+      "rationale": "Active return and active risk scale together."
+    },
+    {
+      "id": 15,
+      "difficulty": "CFA-style exam level",
+      "title": "Manager selection",
+      "source_ref": "LM2 printed pp. 102-107, PDF pp. 110-115",
+      "stem": "Which metric is the module's preferred criterion for comparing active managers against the same benchmark?",
+      "options": [
+        "Raw portfolio return",
+        "Portfolio standard deviation alone",
+        "Information ratio"
+      ],
+      "answer_index": 2,
+      "rationale": "IR measures expected or realized benchmark-relative efficiency."
+    },
+    {
+      "id": 16,
+      "difficulty": "CFA-style exam level",
+      "title": "Maximum Sharpe",
+      "source_ref": "LM2 printed pp. 103-106, PDF pp. 111-114",
+      "stem": "A higher information ratio permits what outcome when combined optimally with the benchmark?",
+      "options": [
+        "A higher maximum Sharpe ratio",
+        "A lower benchmark return by definition",
+        "Zero total risk"
+      ],
+      "answer_index": 0,
+      "rationale": "The squared maximum Sharpe ratio adds squared benchmark Sharpe and squared IR."
+    },
+    {
+      "id": 17,
+      "difficulty": "CFA-style exam level",
+      "title": "Optimal active risk",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "Optimal aggressiveness increases when:",
+      "options": [
+        "the strategy information ratio falls to zero",
+        "the strategy information ratio increases, other inputs fixed",
+        "the benchmark volatility is eliminated from the problem"
+      ],
+      "answer_index": 1,
+      "rationale": "Greater benchmark-relative efficiency supports more active risk."
+    },
+    {
+      "id": 18,
+      "difficulty": "CFA-style exam level",
+      "title": "Benchmark mixing",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "How can an outside investor reduce a fund's active risk while preserving its IR?",
+      "options": [
+        "Add unrelated cash only",
+        "Increase every active weight",
+        "Combine the fund with its benchmark"
+      ],
+      "answer_index": 2,
+      "rationale": "Mixing with the benchmark scales active return and active risk together."
+    },
+    {
+      "id": 19,
+      "difficulty": "CFA-style exam level",
+      "title": "Active security return",
+      "source_ref": "LM2 printed pp. 108-109, PDF pp. 116-117",
+      "stem": "A security's active return is generally measured relative to:",
+      "options": [
+        "the benchmark return",
+        "the risk-free rate only",
+        "its own historical average"
+      ],
+      "answer_index": 0,
+      "rationale": "The simple module definition is security return minus benchmark return."
+    },
+    {
+      "id": 20,
+      "difficulty": "CFA-style exam level",
+      "title": "Forecast score",
+      "source_ref": "LM2 printed pp. 110, PDF pp. 118-118",
+      "stem": "In the Grinold rule, a larger positive standardized score implies:",
+      "options": [
+        "a lower active-return volatility by definition",
+        "a larger positive forecast active return, other inputs fixed",
+        "a lower IC"
+      ],
+      "answer_index": 1,
+      "rationale": "Forecast active return equals IC times volatility times score."
+    },
+    {
+      "id": 21,
+      "difficulty": "CFA-style exam level",
+      "title": "Information coefficient",
+      "source_ref": "LM2 printed pp. 109-112, PDF pp. 117-120",
+      "stem": "The ex ante information coefficient represents:",
+      "options": [
+        "portfolio constraints",
+        "active risk tolerance",
+        "forecasting skill"
+      ],
+      "answer_index": 2,
+      "rationale": "IC measures the expected association between forecasts and outcomes."
+    },
+    {
+      "id": 22,
+      "difficulty": "CFA-style exam level",
+      "title": "Breadth",
+      "source_ref": "LM2 printed pp. 111-112, PDF pp. 119-120",
+      "stem": "Breadth is best described as the number of:",
+      "options": [
+        "independent investment decisions per year",
+        "securities listed in the benchmark in every case",
+        "constraints imposed on the manager"
+      ],
+      "answer_index": 0,
+      "rationale": "Dependence can make breadth differ from a raw security count."
+    },
+    {
+      "id": 23,
+      "difficulty": "CFA-style exam level",
+      "title": "Basic law",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "Under the basic fundamental law, expected IR equals:",
+      "options": [
+        "IC times breadth",
+        "IC times the square root of breadth",
+        "active risk divided by IC"
+      ],
+      "answer_index": 1,
+      "rationale": "The square-root breadth term rewards independent opportunities."
+    },
+    {
+      "id": 24,
+      "difficulty": "CFA-style exam level",
+      "title": "Transfer coefficient",
+      "source_ref": "LM2 printed pp. 115-117, PDF pp. 123-125",
+      "stem": "The transfer coefficient measures:",
+      "options": [
+        "how accurately forecasts match realized returns",
+        "the number of independent decisions",
+        "how efficiently forecasts become active weights after risk adjustment"
+      ],
+      "answer_index": 2,
+      "rationale": "TC reflects portfolio-construction efficiency and constraints."
+    },
+    {
+      "id": 25,
+      "difficulty": "CFA-style exam level",
+      "title": "Unconstrained TC",
+      "source_ref": "LM2 printed pp. 115, PDF pp. 123-123",
+      "stem": "What is the transfer coefficient for mean-variance optimal unconstrained active weights?",
+      "options": [
+        "1.0",
+        "0.0",
+        "It must equal IC"
+      ],
+      "answer_index": 0,
+      "rationale": "Optimal weights have perfect risk-weighted alignment with forecasts."
+    },
+    {
+      "id": 26,
+      "difficulty": "CFA-style exam level",
+      "title": "Binding constraints",
+      "source_ref": "LM2 printed pp. 115-117, PDF pp. 123-125",
+      "stem": "Tighter long-only or position constraints generally do what to TC?",
+      "options": [
+        "Increase it above one",
+        "Reduce it",
+        "Leave it mechanically fixed at one"
+      ],
+      "answer_index": 1,
+      "rationale": "Constraints impede full transfer of forecasts into active weights."
+    },
+    {
+      "id": 27,
+      "difficulty": "CFA-style exam level",
+      "title": "Expanded law",
+      "source_ref": "LM2 printed pp. 115-117, PDF pp. 123-125",
+      "stem": "Which four elements determine expected active return in the expanded law?",
+      "options": [
+        "Beta, duration, convexity, and yield",
+        "Return, cash, inflation, and tax",
+        "TC, IC, square-root breadth, and active risk"
+      ],
+      "answer_index": 2,
+      "rationale": "Equation 14 combines construction, skill, opportunity, and aggressiveness."
+    },
+    {
+      "id": 28,
+      "difficulty": "CFA-style exam level",
+      "title": "Realized IC",
+      "source_ref": "LM2 printed pp. 117-118, PDF pp. 125-126",
+      "stem": "A negative realized information coefficient indicates:",
+      "options": [
+        "forecasts were inversely associated with realized active returns",
+        "constraints disappeared",
+        "breadth became negative"
+      ],
+      "answer_index": 0,
+      "rationale": "Realized IC measures forecast-outcome alignment after the fact."
+    },
+    {
+      "id": 29,
+      "difficulty": "CFA-style exam level",
+      "title": "Noise",
+      "source_ref": "LM2 printed pp. 117-118, PDF pp. 125-126",
+      "stem": "In ex post decomposition, noise is:",
+      "options": [
+        "expected active return divided by active risk",
+        "realized active return minus return conditional on realized IC",
+        "the square root of breadth"
+      ],
+      "answer_index": 1,
+      "rationale": "Equation 16 separates conditional skill-related return from residual noise."
+    },
+    {
+      "id": 30,
+      "difficulty": "CFA-style exam level",
+      "title": "Global equity application",
+      "source_ref": "LM2 printed pp. 119-126, PDF pp. 127-134",
+      "stem": "In a global equity strategy, a country maximum-weight constraint most directly affects:",
+      "options": [
+        "the definition of active return",
+        "the risk-free rate",
+        "the transfer coefficient"
+      ],
+      "answer_index": 2,
+      "rationale": "Weight limits prevent forecasts from being fully reflected in positions."
+    },
+    {
+      "id": 31,
+      "difficulty": "CFA-style exam level",
+      "title": "Security selection",
+      "source_ref": "LM2 printed pp. 119-126, PDF pp. 127-134",
+      "stem": "Compared with broad market timing, security selection commonly seeks advantage through:",
+      "options": [
+        "many cross-sectional forecasts",
+        "one guaranteed forecast",
+        "elimination of benchmark risk"
+      ],
+      "answer_index": 0,
+      "rationale": "Selection can offer greater breadth if decisions are sufficiently independent."
+    },
+    {
+      "id": 32,
+      "difficulty": "CFA-style exam level",
+      "title": "Market timing",
+      "source_ref": "LM2 printed pp. 126-128, PDF pp. 134-136",
+      "stem": "Why can frequent timing signals fail to create large breadth?",
+      "options": [
+        "The information coefficient must equal one",
+        "Signals may be correlated through time",
+        "Active risk cannot be measured"
+      ],
+      "answer_index": 1,
+      "rationale": "Repeated dependent decisions are not independent opportunities."
+    },
+    {
+      "id": 33,
+      "difficulty": "Very difficult",
+      "title": "Binary timing skill",
+      "source_ref": "LM2 printed pp. 127, PDF pp. 135-135",
+      "stem": "A timing rule correct exactly half the time has an IC closest to:",
+      "options": [
+        "one",
+        "negative one",
+        "zero"
+      ],
+      "answer_index": 2,
+      "rationale": "Equal correct and incorrect probabilities imply no directional skill."
+    },
+    {
+      "id": 34,
+      "difficulty": "Very difficult",
+      "title": "Fixed-income application",
+      "source_ref": "LM2 printed pp. 127-131, PDF pp. 135-139",
+      "stem": "Fixed-income breadth can be lower than the number of positions when:",
+      "options": [
+        "duration and credit signals are correlated",
+        "all active weights sum to zero",
+        "returns are stated annually"
+      ],
+      "answer_index": 0,
+      "rationale": "Shared risk drivers reduce independence."
+    },
+    {
+      "id": 35,
+      "difficulty": "Very difficult",
+      "title": "Rebalancing frequency",
+      "source_ref": "LM2 printed pp. 129-131, PDF pp. 137-139",
+      "stem": "More frequent rebalancing increases breadth only if:",
+      "options": [
+        "the benchmark is capitalization weighted",
+        "successive forecasts are independent",
+        "TC is zero"
+      ],
+      "answer_index": 1,
+      "rationale": "Frequency alone does not create independent decisions."
+    },
+    {
+      "id": 36,
+      "difficulty": "Very difficult",
+      "title": "Practical limitation",
+      "source_ref": "LM2 printed pp. 132-136, PDF pp. 140-144",
+      "stem": "Which input is especially uncertain before the fact?",
+      "options": [
+        "The identity that active weights sum to zero",
+        "The benchmark's published constituents",
+        "The ex ante information coefficient"
+      ],
+      "answer_index": 2,
+      "rationale": "Forecasting skill must be estimated and may vary."
+    },
+    {
+      "id": 37,
+      "difficulty": "Very difficult",
+      "title": "Naive breadth",
+      "source_ref": "LM2 printed pp. 132-136, PDF pp. 140-144",
+      "stem": "Why may securities times rebalancing periods overstate breadth?",
+      "options": [
+        "Forecasts can be correlated across securities and time",
+        "Active risk is always zero",
+        "TC necessarily exceeds one"
+      ],
+      "answer_index": 0,
+      "rationale": "The raw count ignores dependence."
+    },
+    {
+      "id": 38,
+      "difficulty": "Very difficult",
+      "title": "Strategy risk",
+      "source_ref": "LM2 printed pp. 132-136, PDF pp. 140-144",
+      "stem": "Strategy risk in the module arises partly from uncertainty about:",
+      "options": [
+        "whether portfolio weights sum to one",
+        "the information coefficient",
+        "the sign of the risk-free rate alone"
+      ],
+      "answer_index": 1,
+      "rationale": "Estimated skill can differ from true or future skill."
+    },
+    {
+      "id": 39,
+      "difficulty": "Very difficult",
+      "title": "Fundamental-law strength",
+      "source_ref": "LM2 printed pp. 132-136, PDF pp. 140-144",
+      "stem": "What is a principal strength of the fundamental law?",
+      "options": [
+        "It removes the need for judgment in expected returns",
+        "It guarantees positive realized value added",
+        "It organizes skill, breadth, implementation, and aggressiveness in one framework"
+      ],
+      "answer_index": 2,
+      "rationale": "The framework clarifies drivers but does not eliminate estimation risk."
+    },
+    {
+      "id": 40,
+      "difficulty": "Very difficult",
+      "title": "Policy constraints",
+      "source_ref": "LM2 printed pp. 135-136, PDF pp. 143-144",
+      "stem": "Which fundamental-law element is most directly controlled by a mandate's position limits?",
+      "options": [
+        "Transfer coefficient",
+        "Realized information coefficient",
+        "Benchmark total return"
+      ],
+      "answer_index": 0,
+      "rationale": "Mandate constraints affect how forecasts can be implemented."
+    }
+  ]
+}

@@ -1,0 +1,3299 @@
+{
+  "title": "Portfolio Management LM2 - Analysis of Active Portfolio Management Numerical Workbook",
+  "subtitle": "Original numerical practice | Analysis of Active Portfolio Management",
+  "disclaimer": "Not official CFA Institute material. Questions are original and numerically validated.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 B9 PM.pdf",
+    "module": "Learning Module 2: Analysis of Active Portfolio Management, printed pp. 91-153, PDF pp. 99-161"
+  },
+  "submodules": [
+    "Value Added and Attribution",
+    "Sharpe and Information Ratios",
+    "Optimal Active Risk",
+    "Active Security Forecasts",
+    "Basic Fundamental Law",
+    "Full Fundamental Law",
+    "Strategy Applications",
+    "Breadth and Practical Limits"
+  ],
+  "coverage": [
+    {
+      "id": "pm2-001",
+      "topic": "Benchmark return",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-002",
+      "topic": "Managed return",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-003",
+      "topic": "Active return",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-004",
+      "topic": "Active-weight value added",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-005",
+      "topic": "Allocation contribution",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-006",
+      "topic": "Selection contribution",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-007",
+      "topic": "Total attribution",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-008",
+      "topic": "Recover portfolio return",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": false
+    },
+    {
+      "id": "pm2-009",
+      "topic": "Infer active weight",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": true
+    },
+    {
+      "id": "pm2-010",
+      "topic": "Residual contribution",
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "edge": true
+    },
+    {
+      "id": "pm2-011",
+      "topic": "Sharpe ratio",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-012",
+      "topic": "Information ratio",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-013",
+      "topic": "Annualized active return",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-014",
+      "topic": "Annualized active risk",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-015",
+      "topic": "Ex post information ratio",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-016",
+      "topic": "Implied expected active return",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-017",
+      "topic": "Implied active risk",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-018",
+      "topic": "Manager IR advantage",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": false
+    },
+    {
+      "id": "pm2-019",
+      "topic": "Scaled active return",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": true
+    },
+    {
+      "id": "pm2-020",
+      "topic": "Scaled active risk",
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "edge": true
+    },
+    {
+      "id": "pm2-021",
+      "topic": "Maximum Sharpe ratio",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-022",
+      "topic": "Optimal active risk",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-023",
+      "topic": "Active-fund weight",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-024",
+      "topic": "Benchmark weight",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-025",
+      "topic": "Return at target risk",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-026",
+      "topic": "Total portfolio risk",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-027",
+      "topic": "Expected total return",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-028",
+      "topic": "Infer information ratio",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": false
+    },
+    {
+      "id": "pm2-029",
+      "topic": "Recover benchmark Sharpe",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": true
+    },
+    {
+      "id": "pm2-030",
+      "topic": "Constrained optimal risk",
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "edge": true
+    },
+    {
+      "id": "pm2-031",
+      "topic": "Security active return",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-032",
+      "topic": "Grinold forecast",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-033",
+      "topic": "Risk-weighted forecast",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-034",
+      "topic": "Optimal-weight ratio",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-035",
+      "topic": "Independent active risk",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-036",
+      "topic": "Forecast portfolio return",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-037",
+      "topic": "Independent annual breadth",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-038",
+      "topic": "Infer information coefficient",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-039",
+      "topic": "Infer standardized score",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": true
+    },
+    {
+      "id": "pm2-040",
+      "topic": "Scale active weights",
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "edge": true
+    },
+    {
+      "id": "pm2-041",
+      "topic": "Basic-law IR",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-042",
+      "topic": "Basic-law value added",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-043",
+      "topic": "Infer breadth",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-044",
+      "topic": "Infer skill",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-045",
+      "topic": "Infer aggressiveness",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-046",
+      "topic": "IR gain from breadth",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-047",
+      "topic": "Monthly breadth",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-048",
+      "topic": "Required securities",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": false
+    },
+    {
+      "id": "pm2-049",
+      "topic": "Manager value-added advantage",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": true
+    },
+    {
+      "id": "pm2-050",
+      "topic": "Reverse breadth from value added",
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "edge": true
+    },
+    {
+      "id": "pm2-051",
+      "topic": "Expanded-law IR",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-052",
+      "topic": "Expanded-law value added",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-053",
+      "topic": "Infer transfer coefficient",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-054",
+      "topic": "Infer IC from expanded law",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-055",
+      "topic": "Infer effective breadth",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-056",
+      "topic": "Conditional realized value added",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-057",
+      "topic": "Realized noise",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-058",
+      "topic": "Variation explained",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": false
+    },
+    {
+      "id": "pm2-059",
+      "topic": "Constrained optimal aggressiveness",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": true
+    },
+    {
+      "id": "pm2-060",
+      "topic": "Constrained maximum Sharpe",
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "edge": true
+    },
+    {
+      "id": "pm2-061",
+      "topic": "Strategy IR comparison",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-062",
+      "topic": "Timing information coefficient",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-063",
+      "topic": "Quarterly timing breadth",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-064",
+      "topic": "Timing expected return",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-065",
+      "topic": "Selection expected return",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-066",
+      "topic": "Constraint cost in IR",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-067",
+      "topic": "Fixed-income signal return",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-068",
+      "topic": "Correlated fixed-income risk",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": false
+    },
+    {
+      "id": "pm2-069",
+      "topic": "Reverse timing hit rate",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": true
+    },
+    {
+      "id": "pm2-070",
+      "topic": "Required transfer efficiency",
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "edge": true
+    },
+    {
+      "id": "pm2-071",
+      "topic": "Effective breadth",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-072",
+      "topic": "Strategy risk",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-073",
+      "topic": "Independent-limit breadth",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-074",
+      "topic": "Correlated breadth",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-075",
+      "topic": "Infer decision correlation",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-076",
+      "topic": "Naive IR overstatement",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-077",
+      "topic": "Adjusted expected IR",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-078",
+      "topic": "Adjusted expected return",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": false
+    },
+    {
+      "id": "pm2-079",
+      "topic": "Correlation from severe breadth loss",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": true
+    },
+    {
+      "id": "pm2-080",
+      "topic": "Combined limitation impact",
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "edge": true
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "code": "PM2-001",
+      "title": "Benchmark return",
+      "difficulty": "Easy",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-001"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "A benchmark has weights of 40%, 35%, and 25% in assets returning 8%, 5%, and -2%. Calculate its return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 4.45,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.45,
+        "method": "Independent Python calculation: weighted"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "weighted",
+        "inputs": {
+          "weights": [
+            0.4,
+            0.35,
+            0.25
+          ],
+          "returns": [
+            8,
+            5,
+            -2
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 2,
+      "code": "PM2-002",
+      "title": "Managed return",
+      "difficulty": "Easy",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-002"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "A managed portfolio has weights of 50%, 30%, and 20% in assets returning 9%, 4%, and 1%. Calculate its return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 5.9,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 5.9,
+        "method": "Independent Python calculation: weighted"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "weighted",
+        "inputs": {
+          "weights": [
+            0.5,
+            0.3,
+            0.2
+          ],
+          "returns": [
+            9,
+            4,
+            1
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 3,
+      "code": "PM2-003",
+      "title": "Active return",
+      "difficulty": "Easy",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-003"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "A portfolio returns 10.4% while its benchmark returns 8.9%. Calculate value added (active return).",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.5,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.5,
+        "method": "Independent Python calculation: active_diff"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "active_diff",
+        "inputs": {
+          "portfolio": 10.4,
+          "benchmark": 8.9
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 4,
+      "code": "PM2-004",
+      "title": "Active-weight value added",
+      "difficulty": "CFA-style exam level",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-004"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "Portfolio weights are 45%, 35%, and 20%; benchmark weights are 35%, 40%, and 25%; asset returns are 12%, 4%, and -3%. Calculate active return using active weights.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.15,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.1500000000000001,
+        "method": "Independent Python calculation: active_contrib"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "active_contrib",
+        "inputs": {
+          "pw": [
+            0.45,
+            0.35,
+            0.2
+          ],
+          "bw": [
+            0.35,
+            0.4,
+            0.25
+          ],
+          "returns": [
+            12,
+            4,
+            -3
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 5,
+      "code": "PM2-005",
+      "title": "Allocation contribution",
+      "difficulty": "CFA-style exam level",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-005"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "For three asset classes, portfolio weights are 55%, 25%, 20%; policy weights are 45%, 35%, 20%; benchmark returns are 9%, 3%, 5%. Calculate allocation value added.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.6,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.6000000000000004,
+        "method": "Independent Python calculation: allocation"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "allocation",
+        "inputs": {
+          "pw": [
+            0.55,
+            0.25,
+            0.2
+          ],
+          "bw": [
+            0.45,
+            0.35,
+            0.2
+          ],
+          "br": [
+            9,
+            3,
+            5
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 6,
+      "code": "PM2-006",
+      "title": "Selection contribution",
+      "difficulty": "CFA-style exam level",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-006"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "Portfolio weights are 50%, 30%, 20%. Portfolio sub-returns are 11%, 4%, 7%, versus benchmark sub-returns of 9%, 5%, 6%. Calculate security-selection value added.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.9,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.9,
+        "method": "Independent Python calculation: selection"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "selection",
+        "inputs": {
+          "pw": [
+            0.5,
+            0.3,
+            0.2
+          ],
+          "pr": [
+            11,
+            4,
+            7
+          ],
+          "br": [
+            9,
+            5,
+            6
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 7,
+      "code": "PM2-007",
+      "title": "Total attribution",
+      "difficulty": "CFA-style exam level",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-007"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "Portfolio weights are 60%, 25%, 15%; policy weights 50%, 30%, 20%; portfolio sub-returns 13%, 2%, 8%; benchmark sub-returns 10%, 4%, 6%. Calculate total value added from allocation plus selection.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.1,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.0999999999999996,
+        "method": "Independent Python calculation: total_attr"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "total_attr",
+        "inputs": {
+          "pw": [
+            0.6,
+            0.25,
+            0.15
+          ],
+          "bw": [
+            0.5,
+            0.3,
+            0.2
+          ],
+          "pr": [
+            13,
+            2,
+            8
+          ],
+          "br": [
+            10,
+            4,
+            6
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 8,
+      "code": "PM2-008",
+      "title": "Recover portfolio return",
+      "difficulty": "CFA-style exam level",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-008"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "A benchmark returned 7.60% and the managed portfolio added 1.35%. Calculate the managed portfolio return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 8.95,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 8.95,
+        "method": "Independent Python calculation: missing_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "missing_return",
+        "inputs": {
+          "benchmark": 7.6,
+          "active": 1.35
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 9,
+      "code": "PM2-009",
+      "title": "Infer active weight",
+      "difficulty": "Very difficult",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-009"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "One security's active return was 6.0%, and its contribution to portfolio active return was 0.72%. Calculate its active weight.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 12.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 12.0,
+        "method": "Independent Python calculation: missing_weight"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "missing_weight",
+        "inputs": {
+          "contribution": 0.72,
+          "active_return": 6
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 10,
+      "code": "PM2-010",
+      "title": "Residual contribution",
+      "difficulty": "Very difficult",
+      "module": "Value Added and Attribution",
+      "coverage_ids": [
+        "pm2-010"
+      ],
+      "source_ref": "LM2 printed pp. 92-97, PDF pp. 100-105",
+      "stem": "Total active return is 2.15%. Three known active decisions contributed 0.65%, 0.48%, and -0.12%. Calculate the residual contribution needed to reconcile total value added.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.14,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.14,
+        "method": "Independent Python calculation: residual"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "residual",
+        "inputs": {
+          "total": 2.15,
+          "known": [
+            0.65,
+            0.48,
+            -0.12
+          ]
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 11,
+      "code": "PM2-011",
+      "title": "Sharpe ratio",
+      "difficulty": "Easy",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-011"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A portfolio's return is 9.2%, the risk-free rate is 2.0%, and total risk is 18.0%. Calculate its Sharpe ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.4,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.39999999999999997,
+        "method": "Independent Python calculation: sharpe"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "sharpe",
+        "inputs": {
+          "return": 9.2,
+          "rf": 2.0,
+          "risk": 18
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 12,
+      "code": "PM2-012",
+      "title": "Information ratio",
+      "difficulty": "Easy",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-012"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A manager earns active return of 1.8% with active risk of 4.5%. Calculate the information ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.4,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.4,
+        "method": "Independent Python calculation: ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ir",
+        "inputs": {
+          "active_return": 1.8,
+          "active_risk": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 13,
+      "code": "PM2-013",
+      "title": "Annualized active return",
+      "difficulty": "Easy",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-013"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A manager's average monthly active return is 0.18%. Calculate the annualized arithmetic mean.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.16,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.16,
+        "method": "Independent Python calculation: ann_mean"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ann_mean",
+        "inputs": {
+          "period_mean": 0.18,
+          "periods": 12
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 14,
+      "code": "PM2-014",
+      "title": "Annualized active risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-014"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "Monthly active-return volatility is 1.25%. Calculate annualized active risk using the square-root-of-time convention.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 4.33,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.330127018922193,
+        "method": "Independent Python calculation: ann_vol"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "ann_vol",
+        "inputs": {
+          "period_vol": 1.25,
+          "periods": 12
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 15,
+      "code": "PM2-015",
+      "title": "Ex post information ratio",
+      "difficulty": "CFA-style exam level",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-015"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "Over monthly observations, mean active return is 0.22% and its sample standard deviation is 1.10%. Calculate the annualized ex post information ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.693,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.6928203230275508,
+        "method": "Independent Python calculation: period_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "period_ir",
+        "inputs": {
+          "mean": 0.22,
+          "sd": 1.1,
+          "periods": 12
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 16,
+      "code": "PM2-016",
+      "title": "Implied expected active return",
+      "difficulty": "CFA-style exam level",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-016"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A strategy has an ex ante information ratio of 0.45 and expected active risk of 6.2%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.79,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.79,
+        "method": "Independent Python calculation: implied_ar"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_ar",
+        "inputs": {
+          "ir": 0.45,
+          "risk": 6.2
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 17,
+      "code": "PM2-017",
+      "title": "Implied active risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-017"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A strategy is expected to add 2.10% and has an information ratio of 0.35. Calculate active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 6.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 6.000000000000001,
+        "method": "Independent Python calculation: implied_risk"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_risk",
+        "inputs": {
+          "active_return": 2.1,
+          "ir": 0.35
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 18,
+      "code": "PM2-018",
+      "title": "Manager IR advantage",
+      "difficulty": "CFA-style exam level",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-018"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "Manager A expects 1.5% active return at 3.0% active risk; Manager B expects 2.1% at 6.0%. Calculate A's information-ratio advantage over B.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.15,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.14999999999999997,
+        "method": "Independent Python calculation: difference_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "difference_ir",
+        "inputs": {
+          "ar1": 1.5,
+          "risk1": 3.0,
+          "ar2": 2.1,
+          "risk2": 6.0
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 19,
+      "code": "PM2-019",
+      "title": "Scaled active return",
+      "difficulty": "Very difficult",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-019"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A fund has active return of 2.4%. An investor holds 65% in the fund and 35% in its benchmark. Calculate the combined portfolio's active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.56,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.56,
+        "method": "Independent Python calculation: scaled"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "scaled",
+        "inputs": {
+          "weight": 0.65,
+          "value": 2.4
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 20,
+      "code": "PM2-020",
+      "title": "Scaled active risk",
+      "difficulty": "Very difficult",
+      "module": "Sharpe and Information Ratios",
+      "coverage_ids": [
+        "pm2-020"
+      ],
+      "source_ref": "LM2 printed pp. 97-102, PDF pp. 105-110",
+      "stem": "A fund has active risk of 5.2%. An investor takes a 135% position in the fund financed by a -35% benchmark position. Calculate the combined portfolio's active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 7.02,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 7.0200000000000005,
+        "method": "Independent Python calculation: scaled"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "scaled",
+        "inputs": {
+          "weight": 1.35,
+          "value": 5.2
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 21,
+      "code": "PM2-021",
+      "title": "Maximum Sharpe ratio",
+      "difficulty": "Easy",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-021"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "A benchmark Sharpe ratio is 0.42 and an active strategy's information ratio is 0.30. Calculate the maximum combined Sharpe ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.516,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.5161395160225576,
+        "method": "Independent Python calculation: max_sr"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "max_sr",
+        "inputs": {
+          "srb": 0.42,
+          "ir": 0.3
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 22,
+      "code": "PM2-022",
+      "title": "Optimal active risk",
+      "difficulty": "Easy",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-022"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "An active strategy has IR 0.30. Its benchmark has Sharpe ratio 0.40 and risk 16%. Calculate optimal active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 12.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 11.999999999999998,
+        "method": "Independent Python calculation: optimal_risk"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "optimal_risk",
+        "inputs": {
+          "ir": 0.3,
+          "srb": 0.4,
+          "sigma_b": 16
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 23,
+      "code": "PM2-023",
+      "title": "Active-fund weight",
+      "difficulty": "Easy",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-023"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "A fund has active risk of 7.2%. Calculate the fund weight required to target 5.4% active risk, with the balance in its benchmark.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 75.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 75.0,
+        "method": "Independent Python calculation: fund_weight"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "fund_weight",
+        "inputs": {
+          "target_risk": 5.4,
+          "fund_risk": 7.2
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 24,
+      "code": "PM2-024",
+      "title": "Benchmark weight",
+      "difficulty": "CFA-style exam level",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-024"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "A fund has active risk of 6.0%. Calculate the benchmark weight when the fund is levered to target 9.0% active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": -50.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": -50.0,
+        "method": "Independent Python calculation: bench_weight"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "bench_weight",
+        "inputs": {
+          "target_risk": 9,
+          "fund_risk": 6
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 25,
+      "code": "PM2-025",
+      "title": "Return at target risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-025"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "An unconstrained strategy preserves an IR of 0.38 when rescaled. Calculate expected active return at target active risk of 7.5%.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.85,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.85,
+        "method": "Independent Python calculation: implied_ar"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_ar",
+        "inputs": {
+          "ir": 0.38,
+          "risk": 7.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 26,
+      "code": "PM2-026",
+      "title": "Total portfolio risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-026"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "Assume benchmark and active returns are uncorrelated. Benchmark risk is 15% and active risk is 9%. Calculate total portfolio risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 17.49,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 17.4928556845359,
+        "method": "Independent Python calculation: total_risk"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "total_risk",
+        "inputs": {
+          "sigma_b": 15,
+          "sigma_a": 9
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 27,
+      "code": "PM2-027",
+      "title": "Expected total return",
+      "difficulty": "CFA-style exam level",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-027"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "A maximum-Sharpe portfolio has risk 20%, Sharpe ratio 0.52, and risk-free rate 2.2%. Calculate expected total return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 12.6,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 12.600000000000001,
+        "method": "Independent Python calculation: total_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "total_return",
+        "inputs": {
+          "rf": 2.2,
+          "sr": 0.52,
+          "risk": 20
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 28,
+      "code": "PM2-028",
+      "title": "Infer information ratio",
+      "difficulty": "CFA-style exam level",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-028"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "The maximum combined Sharpe ratio is 0.50 and benchmark Sharpe ratio is 0.40. Calculate the active strategy's information ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.3,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.29999999999999993,
+        "method": "Independent Python calculation: implied_ir_sr"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "implied_ir_sr",
+        "inputs": {
+          "srp": 0.5,
+          "srb": 0.4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 29,
+      "code": "PM2-029",
+      "title": "Recover benchmark Sharpe",
+      "difficulty": "Very difficult",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-029"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "A combined maximum Sharpe ratio is 0.58 and the active strategy IR is 0.32. Calculate the benchmark Sharpe ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.484,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.48373546489791297,
+        "method": "Independent Python calculation: implied_srb"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "implied_srb",
+        "inputs": {
+          "srp": 0.58,
+          "ir": 0.32
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 30,
+      "code": "PM2-030",
+      "title": "Constrained optimal risk",
+      "difficulty": "Very difficult",
+      "module": "Optimal Active Risk",
+      "coverage_ids": [
+        "pm2-030"
+      ],
+      "source_ref": "LM2 printed pp. 103-107, PDF pp. 111-115",
+      "stem": "An unconstrained strategy IR is 0.50, but constraints impose TC 0.65. Benchmark Sharpe ratio is 0.40 and risk 18%. Calculate constrained optimal active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 14.63,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 14.625,
+        "method": "Independent Python calculation: constrained_opt_risk"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "constrained_opt_risk",
+        "inputs": {
+          "tc": 0.65,
+          "ir_star": 0.5,
+          "srb": 0.4,
+          "sigma_b": 18
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 31,
+      "code": "PM2-031",
+      "title": "Security active return",
+      "difficulty": "Easy",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-031"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A security returns 12.4% while the benchmark returns 8.1%. Calculate the security's active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 4.3,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.300000000000001,
+        "method": "Independent Python calculation: security_active"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "security_active",
+        "inputs": {
+          "security": 12.4,
+          "benchmark": 8.1
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 32,
+      "code": "PM2-032",
+      "title": "Grinold forecast",
+      "difficulty": "Easy",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-032"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A security has active-return volatility 25%, standardized score 1.5, and assumed IC 0.12. Calculate its forecast active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 4.5,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.5,
+        "method": "Independent Python calculation: forecast"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "forecast",
+        "inputs": {
+          "ic": 0.12,
+          "sigma": 25,
+          "score": 1.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 33,
+      "code": "PM2-033",
+      "title": "Risk-weighted forecast",
+      "difficulty": "Easy",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-033"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A security's forecast active return is 4.2% and active-return volatility is 28%. Calculate its risk-weighted forecast.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.15,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.15,
+        "method": "Independent Python calculation: risk_weighted"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "risk_weighted",
+        "inputs": {
+          "mu": 4.2,
+          "sigma": 28
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 34,
+      "code": "PM2-034",
+      "title": "Optimal-weight ratio",
+      "difficulty": "CFA-style exam level",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-034"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "With uncorrelated active returns, optimal active weights are proportional to forecast return divided by variance. Security 1 has forecast 3% and risk 20%; Security 2 has forecast 4% and risk 40%. Calculate weight 1 divided by weight 2.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 3.0,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 3.0,
+        "method": "Independent Python calculation: weight_ratio"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "weight_ratio",
+        "inputs": {
+          "mu1": 3,
+          "sig1": 20,
+          "mu2": 4,
+          "sig2": 40
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 35,
+      "code": "PM2-035",
+      "title": "Independent active risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-035"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "Three uncorrelated active positions have weights 12%, -8%, 10% and active-return volatilities 20%, 25%, 30%. Calculate portfolio active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 4.33,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 4.331281565541543,
+        "method": "Independent Python calculation: active_risk_ind"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "active_risk_ind",
+        "inputs": {
+          "weights": [
+            0.12,
+            -0.08,
+            0.1
+          ],
+          "sigmas": [
+            20,
+            25,
+            30
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 36,
+      "code": "PM2-036",
+      "title": "Forecast portfolio return",
+      "difficulty": "CFA-style exam level",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-036"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "Active weights are 15%, -10%, 5%, -10%, and corresponding forecast active returns are 5%, -2%, 4%, 1%. Calculate expected portfolio active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.05,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.05,
+        "method": "Independent Python calculation: portfolio_active"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "portfolio_active",
+        "inputs": {
+          "weights": [
+            0.15,
+            -0.1,
+            0.05,
+            -0.1
+          ],
+          "mus": [
+            5,
+            -2,
+            4,
+            1
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 37,
+      "code": "PM2-037",
+      "title": "Independent annual breadth",
+      "difficulty": "CFA-style exam level",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-037"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A manager makes independent forecasts for 35 securities every quarter, with independence across securities and quarters. Calculate annual breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 140.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 140,
+        "method": "Independent Python calculation: breadth"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "breadth",
+        "inputs": {
+          "securities": 35,
+          "periods": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 38,
+      "code": "PM2-038",
+      "title": "Infer information coefficient",
+      "difficulty": "CFA-style exam level",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-038"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A forecast active return is 3.6%, active-return volatility is 24%, and standardized score is 1.25. Using the Grinold rule, calculate IC.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.12,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.12000000000000001,
+        "method": "Independent Python calculation: infer_ic_forecast"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_ic_forecast",
+        "inputs": {
+          "mu": 3.6,
+          "sigma": 24,
+          "score": 1.25
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 39,
+      "code": "PM2-039",
+      "title": "Infer standardized score",
+      "difficulty": "Very difficult",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-039"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A security forecast is -3.0%, its active-return volatility is 20%, and IC is 0.10. Calculate its standardized score.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": -1.5,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": -1.5,
+        "method": "Independent Python calculation: infer_score"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "infer_score",
+        "inputs": {
+          "mu": -3,
+          "ic": 0.1,
+          "sigma": 20
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 40,
+      "code": "PM2-040",
+      "title": "Scale active weights",
+      "difficulty": "Very difficult",
+      "module": "Active Security Forecasts",
+      "coverage_ids": [
+        "pm2-040"
+      ],
+      "source_ref": "LM2 printed pp. 108-114, PDF pp. 116-122",
+      "stem": "A set of active weights currently produces 6% active risk. If every active weight is multiplied by one constant to reach 9% active risk, calculate that constant.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.5,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 1.5,
+        "method": "Independent Python calculation: scale_weights"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "scale_weights",
+        "inputs": {
+          "target": 9,
+          "current": 6
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 41,
+      "code": "PM2-041",
+      "title": "Basic-law IR",
+      "difficulty": "Easy",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-041"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy has IC 0.08 and 100 independent annual decisions. Calculate expected information ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.8,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.8,
+        "method": "Independent Python calculation: basic_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "basic_ir",
+        "inputs": {
+          "ic": 0.08,
+          "br": 100
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 42,
+      "code": "PM2-042",
+      "title": "Basic-law value added",
+      "difficulty": "Easy",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-042"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy has IC 0.06, breadth 144, and active risk 4%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.88,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.88,
+        "method": "Independent Python calculation: basic_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "basic_return",
+        "inputs": {
+          "ic": 0.06,
+          "br": 144,
+          "risk": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 43,
+      "code": "PM2-043",
+      "title": "Infer breadth",
+      "difficulty": "Easy",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-043"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy has expected IR 0.60 and IC 0.10. Calculate breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 36.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 35.99999999999999,
+        "method": "Independent Python calculation: infer_br"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_br",
+        "inputs": {
+          "ir": 0.6,
+          "ic": 0.1
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 44,
+      "code": "PM2-044",
+      "title": "Infer skill",
+      "difficulty": "CFA-style exam level",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-044"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy has expected IR 0.45 and breadth 81. Calculate IC.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.05,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.05,
+        "method": "Independent Python calculation: infer_ic"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_ic",
+        "inputs": {
+          "ir": 0.45,
+          "br": 81
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 45,
+      "code": "PM2-045",
+      "title": "Infer aggressiveness",
+      "difficulty": "CFA-style exam level",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-045"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy expects 2.4% active return with IC 0.05 and breadth 400. Calculate active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.4,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.4,
+        "method": "Independent Python calculation: infer_fl_risk"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_fl_risk",
+        "inputs": {
+          "return": 2.4,
+          "ic": 0.05,
+          "br": 400
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 46,
+      "code": "PM2-046",
+      "title": "IR gain from breadth",
+      "difficulty": "CFA-style exam level",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-046"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "At unchanged IC 0.06, breadth increases from 100 to 225 independent decisions. Calculate the increase in expected IR.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.3,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.3,
+        "method": "Independent Python calculation: change_basic_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "change_basic_ir",
+        "inputs": {
+          "ic": 0.06,
+          "old_br": 100,
+          "new_br": 225
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 47,
+      "code": "PM2-047",
+      "title": "Monthly breadth",
+      "difficulty": "CFA-style exam level",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-047"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "A security-selection process makes independent monthly forecasts on 24 securities, with independence across all observations. Calculate annual breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 288.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 288,
+        "method": "Independent Python calculation: breadth"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "breadth",
+        "inputs": {
+          "securities": 24,
+          "periods": 12
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 48,
+      "code": "PM2-048",
+      "title": "Required securities",
+      "difficulty": "CFA-style exam level",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-048"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "A monthly strategy requires breadth 360, with independent forecasts across securities and months. Calculate the number of securities required.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 30.0,
+        "method": "Independent Python calculation: required_securities"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "required_securities",
+        "inputs": {
+          "br": 360,
+          "periods": 12
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 49,
+      "code": "PM2-049",
+      "title": "Manager value-added advantage",
+      "difficulty": "Very difficult",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-049"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "Two unconstrained managers target 5% active risk. Manager A has IC 0.08 and breadth 100; Manager B has IC 0.05 and breadth 225. Calculate A's expected active-return advantage over B.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.25,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.2500000000000002,
+        "method": "Independent Python calculation: return_difference"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "return_difference",
+        "inputs": {
+          "ic1": 0.08,
+          "br1": 100,
+          "ic2": 0.05,
+          "br2": 225,
+          "risk": 5
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 50,
+      "code": "PM2-050",
+      "title": "Reverse breadth from value added",
+      "difficulty": "Very difficult",
+      "module": "Basic Fundamental Law",
+      "coverage_ids": [
+        "pm2-050"
+      ],
+      "source_ref": "LM2 printed pp. 112-114, PDF pp. 120-122",
+      "stem": "An unconstrained strategy targets 4% active risk and expects 3.2% active return. Its IC is 0.05. Calculate the required breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 256.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 256.0,
+        "method": "Independent Python calculation: infer_br"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "infer_br",
+        "inputs": {
+          "ir": 0.8,
+          "ic": 0.05
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 51,
+      "code": "PM2-051",
+      "title": "Expanded-law IR",
+      "difficulty": "Easy",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-051"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A constrained strategy has TC 0.75, IC 0.08, and breadth 100. Calculate expected IR.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.6,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.6,
+        "method": "Independent Python calculation: full_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_ir",
+        "inputs": {
+          "tc": 0.75,
+          "ic": 0.08,
+          "br": 100
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 52,
+      "code": "PM2-052",
+      "title": "Expanded-law value added",
+      "difficulty": "Easy",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-052"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy has TC 0.80, IC 0.06, breadth 144, and active risk 5%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.88,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.8800000000000003,
+        "method": "Independent Python calculation: full_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_return",
+        "inputs": {
+          "tc": 0.8,
+          "ic": 0.06,
+          "br": 144,
+          "risk": 5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 53,
+      "code": "PM2-053",
+      "title": "Infer transfer coefficient",
+      "difficulty": "Easy",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-053"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A constrained strategy has IR 0.42, IC 0.07, and breadth 100. Calculate TC.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.6,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.5999999999999999,
+        "method": "Independent Python calculation: infer_tc"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_tc",
+        "inputs": {
+          "ir": 0.42,
+          "ic": 0.07,
+          "br": 100
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 54,
+      "code": "PM2-054",
+      "title": "Infer IC from expanded law",
+      "difficulty": "CFA-style exam level",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-054"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A constrained strategy has IR 0.48, TC 0.80, and breadth 144. Calculate IC.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.05,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.04999999999999999,
+        "method": "Independent Python calculation: infer_full_ic"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_full_ic",
+        "inputs": {
+          "ir": 0.48,
+          "tc": 0.8,
+          "br": 144
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 55,
+      "code": "PM2-055",
+      "title": "Infer effective breadth",
+      "difficulty": "CFA-style exam level",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-055"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy has IR 0.45, TC 0.75, and IC 0.05. Calculate implied breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 144.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 143.99999999999997,
+        "method": "Independent Python calculation: infer_full_br"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_full_br",
+        "inputs": {
+          "ir": 0.45,
+          "tc": 0.75,
+          "ic": 0.05
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 56,
+      "code": "PM2-056",
+      "title": "Conditional realized value added",
+      "difficulty": "CFA-style exam level",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-056"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy has TC 0.80, realized IC -0.10, breadth 100, and active risk 4%. Calculate active return conditional on realized skill.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": -3.2,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": -3.2000000000000006,
+        "method": "Independent Python calculation: conditional_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "conditional_return",
+        "inputs": {
+          "tc": 0.8,
+          "icr": -0.1,
+          "br": 100,
+          "risk": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 57,
+      "code": "PM2-057",
+      "title": "Realized noise",
+      "difficulty": "CFA-style exam level",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-057"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy realized active return of -1.10%. Its TC is 0.80, realized IC is -0.10, breadth is 100, and active risk is 4%. Calculate the noise component.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.1,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.1000000000000005,
+        "method": "Independent Python calculation: noise"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "noise",
+        "inputs": {
+          "realized": -1.1,
+          "tc": 0.8,
+          "icr": -0.1,
+          "br": 100,
+          "risk": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 58,
+      "code": "PM2-058",
+      "title": "Variation explained",
+      "difficulty": "CFA-style exam level",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-058"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy's transfer coefficient is 0.65. Under the module's interpretation, calculate the percentage of risk-weighted active-weight variation explained by risk-weighted forecasts.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 42.25,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 42.25000000000001,
+        "method": "Independent Python calculation: explained"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "explained",
+        "inputs": {
+          "tc": 0.65
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 59,
+      "code": "PM2-059",
+      "title": "Constrained optimal aggressiveness",
+      "difficulty": "Very difficult",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-059"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A strategy's unconstrained IR is 0.40 but TC is 0.55. Benchmark Sharpe ratio is 0.32 and risk is 16%. Calculate constrained optimal active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 11.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 11.000000000000002,
+        "method": "Independent Python calculation: constrained_opt_risk"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "constrained_opt_risk",
+        "inputs": {
+          "tc": 0.55,
+          "ir_star": 0.4,
+          "srb": 0.32,
+          "sigma_b": 16
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 60,
+      "code": "PM2-060",
+      "title": "Constrained maximum Sharpe",
+      "difficulty": "Very difficult",
+      "module": "Full Fundamental Law",
+      "coverage_ids": [
+        "pm2-060"
+      ],
+      "source_ref": "LM2 printed pp. 115-118, PDF pp. 123-126",
+      "stem": "A constrained strategy has TC 0.70, IC 0.08, and breadth 121; its benchmark Sharpe ratio is 0.36. Calculate the maximum combined Sharpe ratio.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.713,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.7134816045281054,
+        "method": "Independent Python calculation: max_sr"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "max_sr",
+        "inputs": {
+          "srb": 0.36,
+          "ir": 0.6159999999999999
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 61,
+      "code": "PM2-061",
+      "title": "Strategy IR comparison",
+      "difficulty": "Easy",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-061"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A security-selection strategy expects 2.4% active return at 6% active risk; a market-timing strategy expects 1.8% at 3%. Calculate the first strategy's IR minus the second's.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": -0.2,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": -0.2,
+        "method": "Independent Python calculation: difference_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "difference_ir",
+        "inputs": {
+          "ar1": 2.4,
+          "risk1": 6,
+          "ar2": 1.8,
+          "risk2": 3
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 62,
+      "code": "PM2-062",
+      "title": "Timing information coefficient",
+      "difficulty": "Easy",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-062"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A binary market-timing signal is correct 58% of the time and incorrect 42%. Using IC = probability correct minus probability incorrect, calculate IC.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.16,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.15999999999999992,
+        "method": "Independent Python calculation: hit_ic"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "hit_ic",
+        "inputs": {
+          "hit_rate": 0.58
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 63,
+      "code": "PM2-063",
+      "title": "Quarterly timing breadth",
+      "difficulty": "Easy",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-063"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A manager makes one independent duration-timing decision each quarter. Calculate annual breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 4.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 4,
+        "method": "Independent Python calculation: breadth"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "breadth",
+        "inputs": {
+          "securities": 1,
+          "periods": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 64,
+      "code": "PM2-064",
+      "title": "Timing expected return",
+      "difficulty": "CFA-style exam level",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-064"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "An unconstrained quarterly timing strategy has IC 0.16, four independent decisions per year, and active risk 3%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.96,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.96,
+        "method": "Independent Python calculation: full_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_return",
+        "inputs": {
+          "tc": 1,
+          "ic": 0.16,
+          "br": 4,
+          "risk": 3
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 65,
+      "code": "PM2-065",
+      "title": "Selection expected return",
+      "difficulty": "CFA-style exam level",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-065"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A security-selection strategy has TC 0.65, IC 0.07, breadth 100, and active risk 5%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.28,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.2750000000000004,
+        "method": "Independent Python calculation: full_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_return",
+        "inputs": {
+          "tc": 0.65,
+          "ic": 0.07,
+          "br": 100,
+          "risk": 5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 66,
+      "code": "PM2-066",
+      "title": "Constraint cost in IR",
+      "difficulty": "CFA-style exam level",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-066"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "Holding IC at 0.06 and TC at 1, effective breadth falls from 144 to 64. Calculate the change in unconstrained IR as new minus old.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": -0.24,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": -0.24,
+        "method": "Independent Python calculation: change_basic_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "change_basic_ir",
+        "inputs": {
+          "ic": 0.06,
+          "old_br": 144,
+          "new_br": 64
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 67,
+      "code": "PM2-067",
+      "title": "Fixed-income signal return",
+      "difficulty": "CFA-style exam level",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-067"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A fixed-income strategy has active weights 25%, -15%, 10%, -20% and forecast active returns 1.8%, -1.2%, 2.0%, 0.6%. Calculate expected portfolio active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.71,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.71,
+        "method": "Independent Python calculation: portfolio_active"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "portfolio_active",
+        "inputs": {
+          "weights": [
+            0.25,
+            -0.15,
+            0.1,
+            -0.2
+          ],
+          "mus": [
+            1.8,
+            -1.2,
+            2.0,
+            0.6
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 68,
+      "code": "PM2-068",
+      "title": "Correlated fixed-income risk",
+      "difficulty": "CFA-style exam level",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-068"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "Assume three fixed-income active returns are uncorrelated. Active weights are 20%, -15%, 10%, with volatilities 4%, 5%, 6%. Calculate active risk.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 1.25,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 1.25,
+        "method": "Independent Python calculation: active_risk_ind"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "active_risk_ind",
+        "inputs": {
+          "weights": [
+            0.2,
+            -0.15,
+            0.1
+          ],
+          "sigmas": [
+            4,
+            5,
+            6
+          ]
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 69,
+      "code": "PM2-069",
+      "title": "Reverse timing hit rate",
+      "difficulty": "Very difficult",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-069"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A binary timing strategy has IC 0.14. The signal is either correct or incorrect. Calculate the probability that the signal is correct.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 57.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 57.00000000000001,
+        "method": "Independent Python calculation: infer_hit_rate"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "infer_hit_rate",
+        "inputs": {
+          "ic": 0.14
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 70,
+      "code": "PM2-070",
+      "title": "Required transfer efficiency",
+      "difficulty": "Very difficult",
+      "module": "Strategy Applications",
+      "coverage_ids": [
+        "pm2-070"
+      ],
+      "source_ref": "LM2 printed pp. 119-131, PDF pp. 127-139",
+      "stem": "A global equity strategy targets IR 0.35 with IC 0.07 and breadth 100. Calculate the minimum transfer coefficient required.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.5,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.49999999999999994,
+        "method": "Independent Python calculation: infer_tc"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "infer_tc",
+        "inputs": {
+          "ir": 0.35,
+          "ic": 0.07,
+          "br": 100
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 71,
+      "code": "PM2-071",
+      "title": "Effective breadth",
+      "difficulty": "Easy",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-071"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A strategy has 100 decisions with equal pairwise correlation 0.05. Calculate effective breadth using N/[1+(N-1)rho].",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 16.81,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 16.80672268907563,
+        "method": "Independent Python calculation: effective_br"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "effective_br",
+        "inputs": {
+          "n": 100,
+          "rho": 0.05
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 72,
+      "code": "PM2-072",
+      "title": "Strategy risk",
+      "difficulty": "Easy",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-072"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "Uncertainty in IC is 0.04, the strategy has 100 independent decisions, and risk per decision is 5%. Calculate strategy risk using sigma(IC) times square root of N times risk per decision.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.0,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.0,
+        "method": "Independent Python calculation: strategy_risk"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "strategy_risk",
+        "inputs": {
+          "sigma_ic": 0.04,
+          "n": 100,
+          "sigma_rm": 5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 73,
+      "code": "PM2-073",
+      "title": "Independent-limit breadth",
+      "difficulty": "Easy",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-073"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A strategy has 60 decisions and zero pairwise correlation. Calculate effective breadth.",
+      "exhibit": null,
+      "rounding": "Report to 0 decimal places.",
+      "answer": {
+        "value": 60.0,
+        "decimals": 0,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 60.0,
+        "method": "Independent Python calculation: effective_br"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "effective_br",
+        "inputs": {
+          "n": 60,
+          "rho": 0
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 74,
+      "code": "PM2-074",
+      "title": "Correlated breadth",
+      "difficulty": "CFA-style exam level",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-074"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A strategy counts 240 observations, but their equal pairwise correlation is 0.02. Calculate effective breadth.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 41.52,
+        "decimals": 2,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 41.522491349480966,
+        "method": "Independent Python calculation: effective_br"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "effective_br",
+        "inputs": {
+          "n": 240,
+          "rho": 0.02
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 75,
+      "code": "PM2-075",
+      "title": "Infer decision correlation",
+      "difficulty": "CFA-style exam level",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-075"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A strategy has 120 nominal decisions but effective breadth of 30 under the equal-correlation approximation. Calculate pairwise correlation.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.025,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.025210084033613446,
+        "method": "Independent Python calculation: infer_rho"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "infer_rho",
+        "inputs": {
+          "n": 120,
+          "br": 30
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 76,
+      "code": "PM2-076",
+      "title": "Naive IR overstatement",
+      "difficulty": "CFA-style exam level",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-076"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A naive fundamental-law calculation uses breadth 6,000, while dependence reduces effective breadth to 750. Holding IC and TC fixed, calculate the factor by which naive IR overstates adjusted IR.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.83,
+        "decimals": 2,
+        "unit": "times"
+      },
+      "verification": {
+        "computed": 2.8284271247461903,
+        "method": "Independent Python calculation: overstatement"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "overstatement",
+        "inputs": {
+          "naive_br": 6000,
+          "effective_br": 750
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 77,
+      "code": "PM2-077",
+      "title": "Adjusted expected IR",
+      "difficulty": "CFA-style exam level",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-077"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "After allowing for constraints and dependence, TC is 0.70, IC is 0.05, and effective breadth is 225. Calculate adjusted expected IR.",
+      "exhibit": null,
+      "rounding": "Report to 3 decimal places.",
+      "answer": {
+        "value": 0.525,
+        "decimals": 3,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.5249999999999999,
+        "method": "Independent Python calculation: full_ir"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_ir",
+        "inputs": {
+          "tc": 0.7,
+          "ic": 0.05,
+          "br": 225
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 78,
+      "code": "PM2-078",
+      "title": "Adjusted expected return",
+      "difficulty": "CFA-style exam level",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-078"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "After allowing for constraints and dependence, TC is 0.70, IC is 0.05, effective breadth is 225, and active risk is 4%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 2.1,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 2.0999999999999996,
+        "method": "Independent Python calculation: full_return"
+      },
+      "layout": "half",
+      "working_lines": 10,
+      "audit": {
+        "formula": "full_return",
+        "inputs": {
+          "tc": 0.7,
+          "ic": 0.05,
+          "br": 225,
+          "risk": 4
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 79,
+      "code": "PM2-079",
+      "title": "Correlation from severe breadth loss",
+      "difficulty": "Very difficult",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-079"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "A stock-selection process counts 500 decisions but has effective breadth 50 under equal correlation. Calculate the implied pairwise correlation.",
+      "exhibit": null,
+      "rounding": "Report to 4 decimal places.",
+      "answer": {
+        "value": 0.018,
+        "decimals": 4,
+        "unit": ""
+      },
+      "verification": {
+        "computed": 0.018036072144288578,
+        "method": "Independent Python calculation: infer_rho"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "infer_rho",
+        "inputs": {
+          "n": 500,
+          "br": 50
+        },
+        "edge": true
+      }
+    },
+    {
+      "id": 80,
+      "code": "PM2-080",
+      "title": "Combined limitation impact",
+      "difficulty": "Very difficult",
+      "module": "Breadth and Practical Limits",
+      "coverage_ids": [
+        "pm2-080"
+      ],
+      "source_ref": "LM2 printed pp. 129-136, PDF pp. 137-144",
+      "stem": "After accounting for constraints, uncertain skill, and dependent forecasts, a strategy uses TC 0.55, IC 0.04, effective breadth 100, and active risk 3%. Calculate expected active return.",
+      "exhibit": null,
+      "rounding": "Report to 2 decimal places.",
+      "answer": {
+        "value": 0.66,
+        "decimals": 2,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.6600000000000001,
+        "method": "Independent Python calculation: full_return"
+      },
+      "layout": "full",
+      "working_lines": 22,
+      "audit": {
+        "formula": "full_return",
+        "inputs": {
+          "tc": 0.55,
+          "ic": 0.04,
+          "br": 100,
+          "risk": 3
+        },
+        "edge": true
+      }
+    }
+  ]
+}
