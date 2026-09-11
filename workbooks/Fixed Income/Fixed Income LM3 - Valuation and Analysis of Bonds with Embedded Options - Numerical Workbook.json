@@ -1,0 +1,4175 @@
+{
+  "title": "Fixed Income LM3 - Valuation and Analysis of Bonds with Embedded Options - Numerical Workbook",
+  "subtitle": "100 original numerical questions",
+  "disclaimer": "Not official CFA Institute material.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 3, printed pp. 119-198, PDF pp. 127-206"
+  },
+  "submodules": [
+    "Option-value relationships",
+    "Zero-volatility callable/putable valuation",
+    "Callable trees",
+    "Putable trees",
+    "Volatility and OAS",
+    "Effective and one-sided duration",
+    "Key-rate duration and convexity",
+    "Capped/floored floaters",
+    "Convertible metrics",
+    "Convertible valuation and arbitrage"
+  ],
+  "coverage": [
+    {
+      "id": "fi3-001",
+      "topic": "Option-value relationships - 1",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-002",
+      "topic": "Option-value relationships - 2",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-003",
+      "topic": "Option-value relationships - 3",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-004",
+      "topic": "Option-value relationships - 4",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-005",
+      "topic": "Option-value relationships - 5",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-006",
+      "topic": "Option-value relationships - 6",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-007",
+      "topic": "Option-value relationships - 7",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-008",
+      "topic": "Option-value relationships - 8",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-009",
+      "topic": "Option-value relationships - 9",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-010",
+      "topic": "Option-value relationships - 10",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "edge": false
+    },
+    {
+      "id": "fi3-011",
+      "topic": "Zero-volatility callable/putable valuation - 1",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-012",
+      "topic": "Zero-volatility callable/putable valuation - 2",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-013",
+      "topic": "Zero-volatility callable/putable valuation - 3",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-014",
+      "topic": "Zero-volatility callable/putable valuation - 4",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-015",
+      "topic": "Zero-volatility callable/putable valuation - 5",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-016",
+      "topic": "Zero-volatility callable/putable valuation - 6",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-017",
+      "topic": "Zero-volatility callable/putable valuation - 7",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-018",
+      "topic": "Zero-volatility callable/putable valuation - 8",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-019",
+      "topic": "Zero-volatility callable/putable valuation - 9",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-020",
+      "topic": "Zero-volatility callable/putable valuation - 10",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "edge": false
+    },
+    {
+      "id": "fi3-021",
+      "topic": "Callable trees - 1",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-022",
+      "topic": "Callable trees - 2",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-023",
+      "topic": "Callable trees - 3",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-024",
+      "topic": "Callable trees - 4",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-025",
+      "topic": "Callable trees - 5",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-026",
+      "topic": "Callable trees - 6",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-027",
+      "topic": "Callable trees - 7",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-028",
+      "topic": "Callable trees - 8",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-029",
+      "topic": "Callable trees - 9",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-030",
+      "topic": "Callable trees - 10",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "edge": false
+    },
+    {
+      "id": "fi3-031",
+      "topic": "Putable trees - 1",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-032",
+      "topic": "Putable trees - 2",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-033",
+      "topic": "Putable trees - 3",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-034",
+      "topic": "Putable trees - 4",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-035",
+      "topic": "Putable trees - 5",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-036",
+      "topic": "Putable trees - 6",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-037",
+      "topic": "Putable trees - 7",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-038",
+      "topic": "Putable trees - 8",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-039",
+      "topic": "Putable trees - 9",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-040",
+      "topic": "Putable trees - 10",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "edge": false
+    },
+    {
+      "id": "fi3-041",
+      "topic": "Volatility and OAS - 1",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-042",
+      "topic": "Volatility and OAS - 2",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-043",
+      "topic": "Volatility and OAS - 3",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-044",
+      "topic": "Volatility and OAS - 4",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-045",
+      "topic": "Volatility and OAS - 5",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-046",
+      "topic": "Volatility and OAS - 6",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-047",
+      "topic": "Volatility and OAS - 7",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-048",
+      "topic": "Volatility and OAS - 8",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-049",
+      "topic": "Volatility and OAS - 9",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-050",
+      "topic": "Volatility and OAS - 10",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "edge": false
+    },
+    {
+      "id": "fi3-051",
+      "topic": "Effective and one-sided duration - 1",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-052",
+      "topic": "Effective and one-sided duration - 2",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-053",
+      "topic": "Effective and one-sided duration - 3",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-054",
+      "topic": "Effective and one-sided duration - 4",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-055",
+      "topic": "Effective and one-sided duration - 5",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-056",
+      "topic": "Effective and one-sided duration - 6",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-057",
+      "topic": "Effective and one-sided duration - 7",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-058",
+      "topic": "Effective and one-sided duration - 8",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-059",
+      "topic": "Effective and one-sided duration - 9",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-060",
+      "topic": "Effective and one-sided duration - 10",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "edge": false
+    },
+    {
+      "id": "fi3-061",
+      "topic": "Key-rate duration and convexity - 1",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-062",
+      "topic": "Key-rate duration and convexity - 2",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-063",
+      "topic": "Key-rate duration and convexity - 3",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-064",
+      "topic": "Key-rate duration and convexity - 4",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-065",
+      "topic": "Key-rate duration and convexity - 5",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-066",
+      "topic": "Key-rate duration and convexity - 6",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-067",
+      "topic": "Key-rate duration and convexity - 7",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-068",
+      "topic": "Key-rate duration and convexity - 8",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-069",
+      "topic": "Key-rate duration and convexity - 9",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-070",
+      "topic": "Key-rate duration and convexity - 10",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "edge": false
+    },
+    {
+      "id": "fi3-071",
+      "topic": "Capped/floored floaters - 1",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-072",
+      "topic": "Capped/floored floaters - 2",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-073",
+      "topic": "Capped/floored floaters - 3",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-074",
+      "topic": "Capped/floored floaters - 4",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-075",
+      "topic": "Capped/floored floaters - 5",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-076",
+      "topic": "Capped/floored floaters - 6",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-077",
+      "topic": "Capped/floored floaters - 7",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-078",
+      "topic": "Capped/floored floaters - 8",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-079",
+      "topic": "Capped/floored floaters - 9",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-080",
+      "topic": "Capped/floored floaters - 10",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "edge": false
+    },
+    {
+      "id": "fi3-081",
+      "topic": "Convertible metrics - 1",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-082",
+      "topic": "Convertible metrics - 2",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-083",
+      "topic": "Convertible metrics - 3",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-084",
+      "topic": "Convertible metrics - 4",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-085",
+      "topic": "Convertible metrics - 5",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-086",
+      "topic": "Convertible metrics - 6",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-087",
+      "topic": "Convertible metrics - 7",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-088",
+      "topic": "Convertible metrics - 8",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-089",
+      "topic": "Convertible metrics - 9",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-090",
+      "topic": "Convertible metrics - 10",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "edge": false
+    },
+    {
+      "id": "fi3-091",
+      "topic": "Convertible valuation and arbitrage - 1",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-092",
+      "topic": "Convertible valuation and arbitrage - 2",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-093",
+      "topic": "Convertible valuation and arbitrage - 3",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-094",
+      "topic": "Convertible valuation and arbitrage - 4",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-095",
+      "topic": "Convertible valuation and arbitrage - 5",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-096",
+      "topic": "Convertible valuation and arbitrage - 6",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-097",
+      "topic": "Convertible valuation and arbitrage - 7",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-098",
+      "topic": "Convertible valuation and arbitrage - 8",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-099",
+      "topic": "Convertible valuation and arbitrage - 9",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    },
+    {
+      "id": "fi3-100",
+      "topic": "Convertible valuation and arbitrage - 10",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "edge": false
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "code": "FI3-001",
+      "title": "Option-value relationships - 1",
+      "difficulty": "Easy",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-001"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 100.00; its embedded call option is worth 2.00. Report the call-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 98.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 98.0,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 100,
+          "call": 2.0,
+          "put": 1.0,
+          "side": "call"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 2,
+      "code": "FI3-002",
+      "title": "Option-value relationships - 2",
+      "difficulty": "Easy",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-002"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 101.00; its embedded put option is worth 1.10. Report the put-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.1,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.1,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 101,
+          "call": 2.1,
+          "put": 1.1,
+          "side": "put"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 3,
+      "code": "FI3-003",
+      "title": "Option-value relationships - 3",
+      "difficulty": "Easy",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-003"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 102.00; its embedded call option is worth 2.20. Report the call-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 99.8,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 99.8,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 102,
+          "call": 2.2,
+          "put": 1.2,
+          "side": "call"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 4,
+      "code": "FI3-004",
+      "title": "Option-value relationships - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-004"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 103.00; its embedded put option is worth 1.30. Report the put-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 104.3,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 104.3,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 103,
+          "call": 2.3,
+          "put": 1.3,
+          "side": "put"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 5,
+      "code": "FI3-005",
+      "title": "Option-value relationships - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-005"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 104.00; its embedded call option is worth 2.40. Report the call-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.6,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.6,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 104,
+          "call": 2.4,
+          "put": 1.4,
+          "side": "call"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 6,
+      "code": "FI3-006",
+      "title": "Option-value relationships - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-006"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 105.00; its embedded put option is worth 1.50. Report the put-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 106.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 106.5,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 105,
+          "call": 2.5,
+          "put": 1.5,
+          "side": "put"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 7,
+      "code": "FI3-007",
+      "title": "Option-value relationships - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-007"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 106.00; its embedded call option is worth 2.60. Report the call-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 103.4,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 103.4,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 106,
+          "call": 2.6,
+          "put": 1.6,
+          "side": "call"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 8,
+      "code": "FI3-008",
+      "title": "Option-value relationships - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-008"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 107.00; its embedded put option is worth 1.70. Report the put-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 108.7,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 108.7,
+        "method": "option"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 107,
+          "call": 2.7,
+          "put": 1.7,
+          "side": "put"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 9,
+      "code": "FI3-009",
+      "title": "Option-value relationships - 9",
+      "difficulty": "Very difficult",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-009"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 108.00; its embedded call option is worth 2.80. Report the call-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 105.2,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 105.2,
+        "method": "option"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 108,
+          "call": 2.8,
+          "put": 1.8,
+          "side": "call"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 10,
+      "code": "FI3-010",
+      "title": "Option-value relationships - 10",
+      "difficulty": "Very difficult",
+      "module": "Option-value relationships",
+      "coverage_ids": [
+        "fi3-010"
+      ],
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "A straight bond is worth 109.00; its embedded put option is worth 1.90. Report the put-adjusted bond value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 110.9,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 110.9,
+        "method": "option"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "option",
+        "inputs": {
+          "straight": 109,
+          "call": 2.9,
+          "put": 1.9,
+          "side": "put"
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 11,
+      "code": "FI3-011",
+      "title": "Zero-volatility callable/putable valuation - 1",
+      "difficulty": "Easy",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-011"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.000% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.78,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.77509103322713,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.04
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 12,
+      "code": "FI3-012",
+      "title": "Zero-volatility callable/putable valuation - 2",
+      "difficulty": "Easy",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-012"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.100% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.49,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.49284920019919,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.041
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 13,
+      "code": "FI3-013",
+      "title": "Zero-volatility callable/putable valuation - 3",
+      "difficulty": "Easy",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-013"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.200% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.21,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.21167244319948,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.042
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 14,
+      "code": "FI3-014",
+      "title": "Zero-volatility callable/putable valuation - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-014"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.300% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.93,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.93155570267321,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.043000000000000003
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 15,
+      "code": "FI3-015",
+      "title": "Zero-volatility callable/putable valuation - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-015"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.400% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.65,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.65249394797323,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.044
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 16,
+      "code": "FI3-016",
+      "title": "Zero-volatility callable/putable valuation - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-016"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.500% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.37,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.37448217716769,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.045
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 17,
+      "code": "FI3-017",
+      "title": "Zero-volatility callable/putable valuation - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-017"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.600% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.1,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.09751541684817,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.046
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 18,
+      "code": "FI3-018",
+      "title": "Zero-volatility callable/putable valuation - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-018"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.700% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 100.82,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 100.82158872194026,
+        "method": "straight"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.047
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 19,
+      "code": "FI3-019",
+      "title": "Zero-volatility callable/putable valuation - 9",
+      "difficulty": "Very difficult",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-019"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.800% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 100.55,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 100.54669717551468,
+        "method": "straight"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.048
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 20,
+      "code": "FI3-020",
+      "title": "Zero-volatility callable/putable valuation - 10",
+      "difficulty": "Very difficult",
+      "module": "Zero-volatility callable/putable valuation",
+      "coverage_ids": [
+        "fi3-020"
+      ],
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "A three-year bond pays USD 5 annually and USD 100 principal at maturity. Its annual yield is 4.900% with annual compounding. Report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 100.27,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 100.27283588860067,
+        "method": "straight"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "straight",
+        "inputs": {
+          "cash": [
+            5,
+            5,
+            105
+          ],
+          "y": 0.049
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 21,
+      "code": "FI3-021",
+      "title": "Callable trees - 1",
+      "difficulty": "Easy",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-021"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 90, 100, and 110; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 94.26,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 94.25959091337543,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            90,
+            100,
+            110
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 22,
+      "code": "FI3-022",
+      "title": "Callable trees - 2",
+      "difficulty": "Easy",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-022"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 91, 101, and 111; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 95.2,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 95.20218682250919,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            91,
+            101,
+            111
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 23,
+      "code": "FI3-023",
+      "title": "Callable trees - 3",
+      "difficulty": "Easy",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-023"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 92, 102, and 112; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 96.14,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 96.14478273164295,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            92,
+            102,
+            112
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 24,
+      "code": "FI3-024",
+      "title": "Callable trees - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-024"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 93, 103, and 113; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 97.09,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 97.08737864077669,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            93,
+            103,
+            113
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 25,
+      "code": "FI3-025",
+      "title": "Callable trees - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-025"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 94, 104, and 114; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 98.03,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 98.02997454991045,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            94,
+            104,
+            114
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 26,
+      "code": "FI3-026",
+      "title": "Callable trees - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-026"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 95, 105, and 115; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 98.97,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 98.9725704590442,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            95,
+            105,
+            115
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 27,
+      "code": "FI3-027",
+      "title": "Callable trees - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-027"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 96, 106, and 116; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 99.92,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 99.91516636817795,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            96,
+            106,
+            116
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 28,
+      "code": "FI3-028",
+      "title": "Callable trees - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-028"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 97, 107, and 117; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 100.86,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 100.8577622773117,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            97,
+            107,
+            117
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 29,
+      "code": "FI3-029",
+      "title": "Callable trees - 9",
+      "difficulty": "Very difficult",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-029"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 98, 108, and 118; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.8,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.80035818644546,
+        "method": "tree"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            98,
+            108,
+            118
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 30,
+      "code": "FI3-030",
+      "title": "Callable trees - 10",
+      "difficulty": "Very difficult",
+      "module": "Callable trees",
+      "coverage_ids": [
+        "fi3-030"
+      ],
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 99, 109, and 119; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.74,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.74295409557922,
+        "method": "tree"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            99,
+            109,
+            119
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 31,
+      "code": "FI3-031",
+      "title": "Putable trees - 1",
+      "difficulty": "Easy",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-031"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 90, 100, and 110; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 94.26,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 94.25959091337543,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            90,
+            100,
+            110
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 32,
+      "code": "FI3-032",
+      "title": "Putable trees - 2",
+      "difficulty": "Easy",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-032"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 91, 101, and 111; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 95.2,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 95.20218682250919,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            91,
+            101,
+            111
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 33,
+      "code": "FI3-033",
+      "title": "Putable trees - 3",
+      "difficulty": "Easy",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-033"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 92, 102, and 112; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 96.14,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 96.14478273164295,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            92,
+            102,
+            112
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 34,
+      "code": "FI3-034",
+      "title": "Putable trees - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-034"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 93, 103, and 113; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 97.09,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 97.08737864077669,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            93,
+            103,
+            113
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 35,
+      "code": "FI3-035",
+      "title": "Putable trees - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-035"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 94, 104, and 114; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 98.03,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 98.02997454991045,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            94,
+            104,
+            114
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 36,
+      "code": "FI3-036",
+      "title": "Putable trees - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-036"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 95, 105, and 115; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 98.97,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 98.9725704590442,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            95,
+            105,
+            115
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 37,
+      "code": "FI3-037",
+      "title": "Putable trees - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-037"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 96, 106, and 116; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 99.92,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 99.91516636817795,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            96,
+            106,
+            116
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 38,
+      "code": "FI3-038",
+      "title": "Putable trees - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-038"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 97, 107, and 117; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 100.86,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 100.8577622773117,
+        "method": "tree"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            97,
+            107,
+            117
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 39,
+      "code": "FI3-039",
+      "title": "Putable trees - 9",
+      "difficulty": "Very difficult",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-039"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 98, 108, and 118; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 101.8,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 101.80035818644546,
+        "method": "tree"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            98,
+            108,
+            118
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 40,
+      "code": "FI3-040",
+      "title": "Putable trees - 10",
+      "difficulty": "Very difficult",
+      "module": "Putable trees",
+      "coverage_ids": [
+        "fi3-040"
+      ],
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "A two-step annual binomial bond tree has terminal values USD 99, 109, and 119; risk-neutral up probability is 50% and one-period discount rate is 3.00%. Roll back to time 0 and report value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 102.74,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 102.74295409557922,
+        "method": "tree"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "tree",
+        "inputs": {
+          "terminal": [
+            99,
+            109,
+            119
+          ],
+          "steps": 2,
+          "p": 0.5,
+          "r": 0.03
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 41,
+      "code": "FI3-041",
+      "title": "Volatility and OAS - 1",
+      "difficulty": "Easy",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-041"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 98.00 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.01,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0147,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 98.0,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 42,
+      "code": "FI3-042",
+      "title": "Volatility and OAS - 2",
+      "difficulty": "Easy",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-042"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 98.50 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.01,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.014775,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 98.5,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 43,
+      "code": "FI3-043",
+      "title": "Volatility and OAS - 3",
+      "difficulty": "Easy",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-043"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 99.00 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.01,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.014849999999999999,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 99.0,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 44,
+      "code": "FI3-044",
+      "title": "Volatility and OAS - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-044"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 99.50 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.01,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.014924999999999999,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 99.5,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 45,
+      "code": "FI3-045",
+      "title": "Volatility and OAS - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-045"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 100.00 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.015,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 100.0,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 46,
+      "code": "FI3-046",
+      "title": "Volatility and OAS - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-046"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 100.50 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.015074999999999998,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 100.5,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 47,
+      "code": "FI3-047",
+      "title": "Volatility and OAS - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-047"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 101.00 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.01515,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 101.0,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 48,
+      "code": "FI3-048",
+      "title": "Volatility and OAS - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-048"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 101.50 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.015224999999999997,
+        "method": "oas"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 101.5,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 49,
+      "code": "FI3-049",
+      "title": "Volatility and OAS - 9",
+      "difficulty": "Very difficult",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-049"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 102.00 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0153,
+        "method": "oas"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 102.0,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 50,
+      "code": "FI3-050",
+      "title": "Volatility and OAS - 10",
+      "difficulty": "Very difficult",
+      "module": "Volatility and OAS",
+      "coverage_ids": [
+        "fi3-050"
+      ],
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "A bond's price is 102.50 per 100 and its supplied option-adjusted spread is 150 bp. Calculate spread value in USD per 100. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.02,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.015374999999999998,
+        "method": "oas"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "oas",
+        "inputs": {
+          "price": 102.5,
+          "spread": 0.015
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 51,
+      "code": "FI3-051",
+      "title": "Effective and one-sided duration - 1",
+      "difficulty": "Easy",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-051"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.00 and USD 101.00. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 2.0,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.0,
+          "down": 101.0,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 52,
+      "code": "FI3-052",
+      "title": "Effective and one-sided duration - 2",
+      "difficulty": "Easy",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-052"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.10 and USD 100.90. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.1,
+          "down": 100.9,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 53,
+      "code": "FI3-053",
+      "title": "Effective and one-sided duration - 3",
+      "difficulty": "Easy",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-053"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.20 and USD 100.80. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1.6,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1.5999999999999943,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.2,
+          "down": 100.8,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 54,
+      "code": "FI3-054",
+      "title": "Effective and one-sided duration - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-054"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.30 and USD 100.70. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.3,
+          "down": 100.7,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 55,
+      "code": "FI3-055",
+      "title": "Effective and one-sided duration - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-055"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.40 and USD 100.60. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1.2,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1.1999999999999886,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.4,
+          "down": 100.6,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 56,
+      "code": "FI3-056",
+      "title": "Effective and one-sided duration - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-056"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.50 and USD 100.50. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.5,
+          "down": 100.5,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 57,
+      "code": "FI3-057",
+      "title": "Effective and one-sided duration - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-057"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.60 and USD 100.40. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.8,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.8000000000000114,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.6,
+          "down": 100.4,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 58,
+      "code": "FI3-058",
+      "title": "Effective and one-sided duration - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-058"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.70 and USD 100.30. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.7,
+          "down": 100.3,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 59,
+      "code": "FI3-059",
+      "title": "Effective and one-sided duration - 9",
+      "difficulty": "Very difficult",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-059"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.80 and USD 100.20. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.4,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.4000000000000057,
+        "method": "duration"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.8,
+          "down": 100.2,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 60,
+      "code": "FI3-060",
+      "title": "Effective and one-sided duration - 10",
+      "difficulty": "Very difficult",
+      "module": "Effective and one-sided duration",
+      "coverage_ids": [
+        "fi3-060"
+      ],
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.90 and USD 100.10. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.9,
+          "down": 100.1,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 61,
+      "code": "FI3-061",
+      "title": "Key-rate duration and convexity - 1",
+      "difficulty": "Easy",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-061"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.00 and USD 101.00. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 2.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 2.0,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.0,
+          "down": 101.0,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 62,
+      "code": "FI3-062",
+      "title": "Key-rate duration and convexity - 2",
+      "difficulty": "Easy",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-062"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.10 and USD 100.90. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.1,
+          "down": 100.9,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 63,
+      "code": "FI3-063",
+      "title": "Key-rate duration and convexity - 3",
+      "difficulty": "Easy",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-063"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.20 and USD 100.80. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1.6,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1.5999999999999943,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.2,
+          "down": 100.8,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 64,
+      "code": "FI3-064",
+      "title": "Key-rate duration and convexity - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-064"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.30 and USD 100.70. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.3,
+          "down": 100.7,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 65,
+      "code": "FI3-065",
+      "title": "Key-rate duration and convexity - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-065"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.40 and USD 100.60. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 1.2,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 1.1999999999999886,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.4,
+          "down": 100.6,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 66,
+      "code": "FI3-066",
+      "title": "Key-rate duration and convexity - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-066"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.50 and USD 100.50. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.5,
+          "down": 100.5,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 67,
+      "code": "FI3-067",
+      "title": "Key-rate duration and convexity - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-067"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.60 and USD 100.40. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.8,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.8000000000000114,
+        "method": "duration"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.6,
+          "down": 100.4,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 68,
+      "code": "FI3-068",
+      "title": "Key-rate duration and convexity - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-068"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.70 and USD 100.30. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.7,
+          "down": 100.3,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 69,
+      "code": "FI3-069",
+      "title": "Key-rate duration and convexity - 9",
+      "difficulty": "Very difficult",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-069"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.80 and USD 100.20. The yield move magnitude is 0.50%. Calculate effective duration in years. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.4,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.4000000000000057,
+        "method": "duration"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "duration",
+        "inputs": {
+          "up": 99.8,
+          "down": 100.2,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 70,
+      "code": "FI3-070",
+      "title": "Key-rate duration and convexity - 10",
+      "difficulty": "Very difficult",
+      "module": "Key-rate duration and convexity",
+      "coverage_ids": [
+        "fi3-070"
+      ],
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "A bond price is USD 100.00; prices after a parallel yield move are USD 99.90 and USD 100.10. The yield move magnitude is 0.50%. Calculate effective convexity in yearssquared. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 0.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 0.0,
+        "method": "convexity"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "convexity",
+        "inputs": {
+          "up": 99.9,
+          "down": 100.1,
+          "p0": 100,
+          "dy": 0.005
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 71,
+      "code": "FI3-071",
+      "title": "Capped/floored floaters - 1",
+      "difficulty": "Easy",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-071"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.000%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.043,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.043,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.03,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 72,
+      "code": "FI3-072",
+      "title": "Capped/floored floaters - 2",
+      "difficulty": "Easy",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-072"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.100%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.044,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.044,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.031,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 73,
+      "code": "FI3-073",
+      "title": "Capped/floored floaters - 3",
+      "difficulty": "Easy",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-073"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.200%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.045,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.045,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.032,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 74,
+      "code": "FI3-074",
+      "title": "Capped/floored floaters - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-074"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.300%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.046,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.046,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.033,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 75,
+      "code": "FI3-075",
+      "title": "Capped/floored floaters - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-075"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.400%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.047,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.047,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.034,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 76,
+      "code": "FI3-076",
+      "title": "Capped/floored floaters - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-076"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.500%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.048,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.047999999999999994,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.034999999999999996,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 77,
+      "code": "FI3-077",
+      "title": "Capped/floored floaters - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-077"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.600%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.049,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.048999999999999995,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.036,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 78,
+      "code": "FI3-078",
+      "title": "Capped/floored floaters - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-078"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.700%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.05,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.049999999999999996,
+        "method": "floater"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.037,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 79,
+      "code": "FI3-079",
+      "title": "Capped/floored floaters - 9",
+      "difficulty": "Very difficult",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-079"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.800%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.051,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.051,
+        "method": "floater"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.038,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 80,
+      "code": "FI3-080",
+      "title": "Capped/floored floaters - 10",
+      "difficulty": "Very difficult",
+      "module": "Capped/floored floaters",
+      "coverage_ids": [
+        "fi3-080"
+      ],
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "A floater has reference rate 3.900%, margin 1.00%, cap adjustment 0.50%, and floor adjustment 0.20%. Calculate its annual coupon rate as a percentage. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 3 decimal places.",
+      "answer": {
+        "value": 0.052,
+        "decimals": 3,
+        "unit": "%"
+      },
+      "verification": {
+        "computed": 0.052,
+        "method": "floater"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "floater",
+        "inputs": {
+          "ref": 0.039,
+          "margin": 0.01,
+          "cap": 0.005,
+          "floor": 0.002
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 81,
+      "code": "FI3-081",
+      "title": "Convertible metrics - 1",
+      "difficulty": "Easy",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-081"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 20 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 90.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 90.0,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 20,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 82,
+      "code": "FI3-082",
+      "title": "Convertible metrics - 2",
+      "difficulty": "Easy",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-082"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 21 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 94.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 94.5,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 21,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 83,
+      "code": "FI3-083",
+      "title": "Convertible metrics - 3",
+      "difficulty": "Easy",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-083"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 22 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 99.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 99.0,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 22,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 84,
+      "code": "FI3-084",
+      "title": "Convertible metrics - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-084"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 23 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 103.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 103.5,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 23,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 85,
+      "code": "FI3-085",
+      "title": "Convertible metrics - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-085"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 24 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 108.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 108.0,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 24,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 86,
+      "code": "FI3-086",
+      "title": "Convertible metrics - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-086"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 25 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 112.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 112.5,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 25,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 87,
+      "code": "FI3-087",
+      "title": "Convertible metrics - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-087"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 26 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 117.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 117.0,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 26,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 88,
+      "code": "FI3-088",
+      "title": "Convertible metrics - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-088"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 27 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 121.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 121.5,
+        "method": "conversion"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 27,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 89,
+      "code": "FI3-089",
+      "title": "Convertible metrics - 9",
+      "difficulty": "Very difficult",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-089"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 28 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 126.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 126.0,
+        "method": "conversion"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 28,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 90,
+      "code": "FI3-090",
+      "title": "Convertible metrics - 10",
+      "difficulty": "Very difficult",
+      "module": "Convertible metrics",
+      "coverage_ids": [
+        "fi3-090"
+      ],
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "A convertible has a conversion ratio of 29 shares per USD 1,000 par and stock price USD 4.50. Calculate conversion value in USD per USD 1,000 par. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 130.5,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 130.5,
+        "method": "conversion"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "conversion",
+        "inputs": {
+          "shares": 29,
+          "stock": 4.5
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 91,
+      "code": "FI3-091",
+      "title": "Convertible valuation and arbitrage - 1",
+      "difficulty": "Easy",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-091"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 950, conversion value is USD 900, and market price is USD 980. Calculate minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 950.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 950,
+        "method": "parity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "parity",
+        "inputs": {
+          "straight": 950,
+          "conversion": 900,
+          "market": 980
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 92,
+      "code": "FI3-092",
+      "title": "Convertible valuation and arbitrage - 2",
+      "difficulty": "Easy",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-092"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 952, conversion value is USD 903, and market price is USD 982. Calculate the market premium above minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 30,
+        "method": "arbitrage"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "arbitrage",
+        "inputs": {
+          "straight": 952,
+          "conversion": 903,
+          "market": 982
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 93,
+      "code": "FI3-093",
+      "title": "Convertible valuation and arbitrage - 3",
+      "difficulty": "Easy",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-093"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 954, conversion value is USD 906, and market price is USD 984. Calculate minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 954.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 954,
+        "method": "parity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "parity",
+        "inputs": {
+          "straight": 954,
+          "conversion": 906,
+          "market": 984
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 94,
+      "code": "FI3-094",
+      "title": "Convertible valuation and arbitrage - 4",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-094"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 956, conversion value is USD 909, and market price is USD 986. Calculate the market premium above minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 30,
+        "method": "arbitrage"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "arbitrage",
+        "inputs": {
+          "straight": 956,
+          "conversion": 909,
+          "market": 986
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 95,
+      "code": "FI3-095",
+      "title": "Convertible valuation and arbitrage - 5",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-095"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 958, conversion value is USD 912, and market price is USD 988. Calculate minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 958.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 958,
+        "method": "parity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "parity",
+        "inputs": {
+          "straight": 958,
+          "conversion": 912,
+          "market": 988
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 96,
+      "code": "FI3-096",
+      "title": "Convertible valuation and arbitrage - 6",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-096"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 960, conversion value is USD 915, and market price is USD 990. Calculate the market premium above minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 30,
+        "method": "arbitrage"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "arbitrage",
+        "inputs": {
+          "straight": 960,
+          "conversion": 915,
+          "market": 990
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 97,
+      "code": "FI3-097",
+      "title": "Convertible valuation and arbitrage - 7",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-097"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 962, conversion value is USD 918, and market price is USD 992. Calculate minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 962.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 962,
+        "method": "parity"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "parity",
+        "inputs": {
+          "straight": 962,
+          "conversion": 918,
+          "market": 992
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 98,
+      "code": "FI3-098",
+      "title": "Convertible valuation and arbitrage - 8",
+      "difficulty": "CFA-style exam level",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-098"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 964, conversion value is USD 921, and market price is USD 994. Calculate the market premium above minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 30,
+        "method": "arbitrage"
+      },
+      "layout": "half",
+      "working_lines": 9,
+      "audit": {
+        "formula": "arbitrage",
+        "inputs": {
+          "straight": 964,
+          "conversion": 921,
+          "market": 994
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 99,
+      "code": "FI3-099",
+      "title": "Convertible valuation and arbitrage - 9",
+      "difficulty": "Very difficult",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-099"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 966, conversion value is USD 924, and market price is USD 996. Calculate minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 966.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 966,
+        "method": "parity"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "parity",
+        "inputs": {
+          "straight": 966,
+          "conversion": 924,
+          "market": 996
+        },
+        "edge": false
+      }
+    },
+    {
+      "id": 100,
+      "code": "FI3-100",
+      "title": "Convertible valuation and arbitrage - 10",
+      "difficulty": "Very difficult",
+      "module": "Convertible valuation and arbitrage",
+      "coverage_ids": [
+        "fi3-100"
+      ],
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "A convertible's straight-bond floor is USD 968, conversion value is USD 927, and market price is USD 998. Calculate the market premium above minimum value in USD. Calculate the single scalar answer.",
+      "exhibit": null,
+      "rounding": "Round to 2 decimal places.",
+      "answer": {
+        "value": 30.0,
+        "decimals": 2,
+        "unit": "USD"
+      },
+      "verification": {
+        "computed": 30,
+        "method": "arbitrage"
+      },
+      "layout": "full",
+      "working_lines": 18,
+      "audit": {
+        "formula": "arbitrage",
+        "inputs": {
+          "straight": 968,
+          "conversion": 927,
+          "market": 998
+        },
+        "edge": false
+      }
+    }
+  ]
+}

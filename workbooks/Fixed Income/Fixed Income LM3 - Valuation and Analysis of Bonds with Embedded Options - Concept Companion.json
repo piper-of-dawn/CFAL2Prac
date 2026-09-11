@@ -1,0 +1,711 @@
+{
+  "title": "Fixed Income LM3 - Valuation and Analysis of Bonds with Embedded Options - Concept Companion",
+  "subtitle": "50 original conceptual questions",
+  "disclaimer": "Not official CFA Institute material.",
+  "source": {
+    "file": "PDF/CFAOfficial/CFA L2 FI.pdf",
+    "module": "Learning Module 3, printed pp. 119-198, PDF pp. 127-206"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "difficulty": "Easy",
+      "title": "Callable bond exercise",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "Which statement best describes callable bond exercise?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "The issuer exercises a call when refinancing makes it economically attractive.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "The issuer exercises a call when refinancing makes it economically attractive."
+    },
+    {
+      "id": 2,
+      "difficulty": "Easy",
+      "title": "Putable bond floor",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "Which statement best describes putable bond floor?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A put feature adds value to the holder and places a floor under the bond."
+      ],
+      "answer_index": 2,
+      "rationale": "A put feature adds value to the holder and places a floor under the bond."
+    },
+    {
+      "id": 3,
+      "difficulty": "Easy",
+      "title": "OAS meaning",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "Which statement best describes oas meaning?",
+      "options": [
+        "OAS is the constant spread over the benchmark curve after option effects are removed.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "OAS is the constant spread over the benchmark curve after option effects are removed."
+    },
+    {
+      "id": 4,
+      "difficulty": "Easy",
+      "title": "Effective duration",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "Which statement best describes effective duration?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Effective duration is appropriate when cash flows change as yields change.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Effective duration is appropriate when cash flows change as yields change."
+    },
+    {
+      "id": 5,
+      "difficulty": "Easy",
+      "title": "One-sided duration",
+      "source_ref": "LM3 printed pp. 119-130, PDF pp. 127-138",
+      "stem": "Which statement best describes one-sided duration?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "One-sided duration isolates price sensitivity to an upward or downward yield move."
+      ],
+      "answer_index": 2,
+      "rationale": "One-sided duration isolates price sensitivity to an upward or downward yield move."
+    },
+    {
+      "id": 6,
+      "difficulty": "Easy",
+      "title": "Convexity",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "Which statement best describes convexity?",
+      "options": [
+        "Convexity captures the curvature missed by a duration-only approximation.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Convexity captures the curvature missed by a duration-only approximation."
+    },
+    {
+      "id": 7,
+      "difficulty": "Easy",
+      "title": "Key-rate duration",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "Which statement best describes key-rate duration?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Key-rate duration measures sensitivity to one maturity point on the curve.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Key-rate duration measures sensitivity to one maturity point on the curve."
+    },
+    {
+      "id": 8,
+      "difficulty": "Easy",
+      "title": "Volatility effect",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "Which statement best describes volatility effect?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Higher interest-rate volatility generally increases both callable and putable option value."
+      ],
+      "answer_index": 2,
+      "rationale": "Higher interest-rate volatility generally increases both callable and putable option value."
+    },
+    {
+      "id": 9,
+      "difficulty": "Easy",
+      "title": "Callable decomposition",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "Which statement best describes callable decomposition?",
+      "options": [
+        "A callable bond equals straight bond value minus call value.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "A callable bond equals straight bond value minus call value."
+    },
+    {
+      "id": 10,
+      "difficulty": "Easy",
+      "title": "Putable decomposition",
+      "source_ref": "LM3 printed pp. 131-142, PDF pp. 139-150",
+      "stem": "Which statement best describes putable decomposition?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A putable bond equals straight bond value plus put value.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A putable bond equals straight bond value plus put value."
+    },
+    {
+      "id": 11,
+      "difficulty": "Easy",
+      "title": "Risk-neutral probability",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "Which statement best describes risk-neutral probability?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A risk-neutral probability is a pricing weight, not a real-world forecast."
+      ],
+      "answer_index": 2,
+      "rationale": "A risk-neutral probability is a pricing weight, not a real-world forecast."
+    },
+    {
+      "id": 12,
+      "difficulty": "Easy",
+      "title": "Tree rollback",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "Which statement best describes tree rollback?",
+      "options": [
+        "A tree value is the discounted risk-neutral expected value of next-node values.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "A tree value is the discounted risk-neutral expected value of next-node values."
+    },
+    {
+      "id": 13,
+      "difficulty": "Easy",
+      "title": "American exercise",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "Which statement best describes american exercise?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "An American option may be exercised at any permitted date.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "An American option may be exercised at any permitted date."
+    },
+    {
+      "id": 14,
+      "difficulty": "Easy",
+      "title": "European exercise",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "Which statement best describes european exercise?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A European option may be exercised only at expiration."
+      ],
+      "answer_index": 2,
+      "rationale": "A European option may be exercised only at expiration."
+    },
+    {
+      "id": 15,
+      "difficulty": "Easy",
+      "title": "Floater cap",
+      "source_ref": "LM3 printed pp. 143-153, PDF pp. 151-161",
+      "stem": "Which statement best describes floater cap?",
+      "options": [
+        "A cap limits the coupon when the reference rate rises.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "A cap limits the coupon when the reference rate rises."
+    },
+    {
+      "id": 16,
+      "difficulty": "CFA-style exam level",
+      "title": "Floater floor",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "Which statement best describes floater floor?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A floor protects the coupon from falling below a minimum.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A floor protects the coupon from falling below a minimum."
+    },
+    {
+      "id": 17,
+      "difficulty": "CFA-style exam level",
+      "title": "Convertible floor",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "Which statement best describes convertible floor?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A convertible cannot rationally be worth less than its straight-bond floor."
+      ],
+      "answer_index": 2,
+      "rationale": "A convertible cannot rationally be worth less than its straight-bond floor."
+    },
+    {
+      "id": 18,
+      "difficulty": "CFA-style exam level",
+      "title": "Conversion value",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "Which statement best describes conversion value?",
+      "options": [
+        "Conversion value equals stock price times conversion ratio.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Conversion value equals stock price times conversion ratio."
+    },
+    {
+      "id": 19,
+      "difficulty": "CFA-style exam level",
+      "title": "Parity",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "Which statement best describes parity?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Convertible parity compares the security with bond-plus-equity alternatives.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Convertible parity compares the security with bond-plus-equity alternatives."
+    },
+    {
+      "id": 20,
+      "difficulty": "CFA-style exam level",
+      "title": "Arbitrage",
+      "source_ref": "LM3 printed pp. 154-163, PDF pp. 162-171",
+      "stem": "Which statement best describes arbitrage?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Arbitrage trades offsetting positions to lock a riskless gain."
+      ],
+      "answer_index": 2,
+      "rationale": "Arbitrage trades offsetting positions to lock a riskless gain."
+    },
+    {
+      "id": 21,
+      "difficulty": "CFA-style exam level",
+      "title": "Credit spread",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "Which statement best describes credit spread?",
+      "options": [
+        "A credit spread compensates for credit risk and liquidity risk.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "A credit spread compensates for credit risk and liquidity risk."
+    },
+    {
+      "id": 22,
+      "difficulty": "CFA-style exam level",
+      "title": "Yield volatility",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "Which statement best describes yield volatility?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Volatility changes the value of embedded optionality.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Volatility changes the value of embedded optionality."
+    },
+    {
+      "id": 23,
+      "difficulty": "CFA-style exam level",
+      "title": "Negative convexity",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "Which statement best describes negative convexity?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Callable bonds can show negative convexity when rates fall."
+      ],
+      "answer_index": 2,
+      "rationale": "Callable bonds can show negative convexity when rates fall."
+    },
+    {
+      "id": 24,
+      "difficulty": "CFA-style exam level",
+      "title": "Positive convexity",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "Which statement best describes positive convexity?",
+      "options": [
+        "Putable bonds generally retain positive convexity around exercise boundaries.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Putable bonds generally retain positive convexity around exercise boundaries."
+    },
+    {
+      "id": 25,
+      "difficulty": "CFA-style exam level",
+      "title": "OAS comparison",
+      "source_ref": "LM3 printed pp. 164-172, PDF pp. 172-180",
+      "stem": "Which statement best describes oas comparison?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Lower OAS, holding risk and structure comparable, usually means a richer price.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Lower OAS, holding risk and structure comparable, usually means a richer price."
+    },
+    {
+      "id": 26,
+      "difficulty": "CFA-style exam level",
+      "title": "Model risk",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "Which statement best describes model risk?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Tree valuation depends on assumptions about rates, volatility, and calibration."
+      ],
+      "answer_index": 2,
+      "rationale": "Tree valuation depends on assumptions about rates, volatility, and calibration."
+    },
+    {
+      "id": 27,
+      "difficulty": "CFA-style exam level",
+      "title": "Call protection",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "Which statement best describes call protection?",
+      "options": [
+        "Call protection delays or prevents issuer call exercise.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Call protection delays or prevents issuer call exercise."
+    },
+    {
+      "id": 28,
+      "difficulty": "CFA-style exam level",
+      "title": "Sinking fund",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "Which statement best describes sinking fund?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A sinking fund requires scheduled principal retirement.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A sinking fund requires scheduled principal retirement."
+    },
+    {
+      "id": 29,
+      "difficulty": "CFA-style exam level",
+      "title": "Make-whole call",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "Which statement best describes make-whole call?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A make-whole call compensates investors using a reference yield plus spread."
+      ],
+      "answer_index": 2,
+      "rationale": "A make-whole call compensates investors using a reference yield plus spread."
+    },
+    {
+      "id": 30,
+      "difficulty": "CFA-style exam level",
+      "title": "Embedded option holder",
+      "source_ref": "LM3 printed pp. 173-181, PDF pp. 181-189",
+      "stem": "Which statement best describes embedded option holder?",
+      "options": [
+        "The option holder benefits from exercise; the other party bears the exposure.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "The option holder benefits from exercise; the other party bears the exposure."
+    },
+    {
+      "id": 31,
+      "difficulty": "CFA-style exam level",
+      "title": "Duration hedge",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "Which statement best describes duration hedge?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A duration hedge offsets first-order price sensitivity.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A duration hedge offsets first-order price sensitivity."
+    },
+    {
+      "id": 32,
+      "difficulty": "CFA-style exam level",
+      "title": "Convexity adjustment",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "Which statement best describes convexity adjustment?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Convexity improves a price-change estimate for larger yield moves."
+      ],
+      "answer_index": 2,
+      "rationale": "Convexity improves a price-change estimate for larger yield moves."
+    },
+    {
+      "id": 33,
+      "difficulty": "CFA-style exam level",
+      "title": "Curve twist",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "Which statement best describes curve twist?",
+      "options": [
+        "A curve twist changes maturities by different amounts.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "A curve twist changes maturities by different amounts."
+    },
+    {
+      "id": 34,
+      "difficulty": "CFA-style exam level",
+      "title": "Parallel shift",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "Which statement best describes parallel shift?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A parallel shift moves all benchmark yields by the same amount.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A parallel shift moves all benchmark yields by the same amount."
+    },
+    {
+      "id": 35,
+      "difficulty": "CFA-style exam level",
+      "title": "Volatility smile",
+      "source_ref": "LM3 printed pp. 182-187, PDF pp. 190-195",
+      "stem": "Which statement best describes volatility smile?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A volatility smile means implied volatility varies by strike or maturity."
+      ],
+      "answer_index": 2,
+      "rationale": "A volatility smile means implied volatility varies by strike or maturity."
+    },
+    {
+      "id": 36,
+      "difficulty": "CFA-style exam level",
+      "title": "Callable yield",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "Which statement best describes callable yield?",
+      "options": [
+        "Yield-to-worst considers relevant call outcomes.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Yield-to-worst considers relevant call outcomes."
+    },
+    {
+      "id": 37,
+      "difficulty": "CFA-style exam level",
+      "title": "Put exercise",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "Which statement best describes put exercise?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "A holder puts when the put exercise value exceeds continuation value.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "A holder puts when the put exercise value exceeds continuation value."
+    },
+    {
+      "id": 38,
+      "difficulty": "CFA-style exam level",
+      "title": "Call exercise",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "Which statement best describes call exercise?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "An issuer calls when call price is below continuation value."
+      ],
+      "answer_index": 2,
+      "rationale": "An issuer calls when call price is below continuation value."
+    },
+    {
+      "id": 39,
+      "difficulty": "CFA-style exam level",
+      "title": "Conversion premium",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "Which statement best describes conversion premium?",
+      "options": [
+        "Conversion premium is market convertible price less conversion value.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Conversion premium is market convertible price less conversion value."
+    },
+    {
+      "id": 40,
+      "difficulty": "CFA-style exam level",
+      "title": "Straight value",
+      "source_ref": "LM3 printed pp. 188-191, PDF pp. 196-199",
+      "stem": "Which statement best describes straight value?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Straight value is the value without the conversion feature.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Straight value is the value without the conversion feature."
+    },
+    {
+      "id": 41,
+      "difficulty": "Very difficult",
+      "title": "Minimum value",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "Which statement best describes minimum value?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "Minimum value is the greater of straight value and conversion value."
+      ],
+      "answer_index": 2,
+      "rationale": "Minimum value is the greater of straight value and conversion value."
+    },
+    {
+      "id": 42,
+      "difficulty": "Very difficult",
+      "title": "Credit quality",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "Which statement best describes credit quality?",
+      "options": [
+        "Deteriorating credit quality tends to lower straight value.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Deteriorating credit quality tends to lower straight value."
+    },
+    {
+      "id": 43,
+      "difficulty": "Very difficult",
+      "title": "Liquidity",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "Which statement best describes liquidity?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Lower liquidity can widen required spread and reduce price.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Lower liquidity can widen required spread and reduce price."
+    },
+    {
+      "id": 44,
+      "difficulty": "Very difficult",
+      "title": "Discount curve",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "Which statement best describes discount curve?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "A discount curve supplies present-value factors by maturity."
+      ],
+      "answer_index": 2,
+      "rationale": "A discount curve supplies present-value factors by maturity."
+    },
+    {
+      "id": 45,
+      "difficulty": "Very difficult",
+      "title": "Spot rates",
+      "source_ref": "LM3 printed pp. 192-196, PDF pp. 200-204",
+      "stem": "Which statement best describes spot rates?",
+      "options": [
+        "Spot rates discount individual cash flows by their dates.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "Spot rates discount individual cash flows by their dates."
+    },
+    {
+      "id": 46,
+      "difficulty": "Very difficult",
+      "title": "Forward rates",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "Which statement best describes forward rates?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Forward rates describe future implied borrowing rates.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Forward rates describe future implied borrowing rates."
+    },
+    {
+      "id": 47,
+      "difficulty": "Very difficult",
+      "title": "Option-adjusted spread",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "Which statement best describes option-adjusted spread?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "OAS allows comparison after accounting for embedded options."
+      ],
+      "answer_index": 2,
+      "rationale": "OAS allows comparison after accounting for embedded options."
+    },
+    {
+      "id": 48,
+      "difficulty": "Very difficult",
+      "title": "Exercise boundary",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "Which statement best describes exercise boundary?",
+      "options": [
+        "The exercise boundary is where exercise and continuation values meet.",
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 0,
+      "rationale": "The exercise boundary is where exercise and continuation values meet."
+    },
+    {
+      "id": 49,
+      "difficulty": "Very difficult",
+      "title": "Replication",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "Which statement best describes replication?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "Replication constructs an equivalent payoff using traded instruments.",
+        "It always equals the coupon rate."
+      ],
+      "answer_index": 1,
+      "rationale": "Replication constructs an equivalent payoff using traded instruments."
+    },
+    {
+      "id": 50,
+      "difficulty": "Very difficult",
+      "title": "No-arbitrage",
+      "source_ref": "LM3 printed pp. 197-198, PDF pp. 205-206",
+      "stem": "Which statement best describes no-arbitrage?",
+      "options": [
+        "It is unrelated to bond valuation.",
+        "It always equals the coupon rate.",
+        "No-arbitrage requires equivalent cash flows to have equivalent prices."
+      ],
+      "answer_index": 2,
+      "rationale": "No-arbitrage requires equivalent cash flows to have equivalent prices."
+    }
+  ]
+}
